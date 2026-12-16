@@ -2,8 +2,8 @@ name: Daily Sync from Google Sheet & Drive (MacauPulse)
 
 on:
   schedule:
-    # Morning sync at 09:15 (Asia/Macau) -> UTC cron "15 1 * * *"
-    - cron: "15 1 * * *"
+    # Morning sync at 10:45 (Asia/Macau) -> UTC cron "45 2 * * *" (after 10:00 Gemini Deep Search)
+    - cron: "45 2 * * *"
     # Evening sync at 17:00 (Asia/Macau) -> UTC cron "0 9 * * *"
     - cron: "0 9 * * *"
   workflow_dispatch:

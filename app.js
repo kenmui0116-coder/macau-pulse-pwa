@@ -42,11 +42,20 @@ const STATUS_LABELS = {
 
 const appState = {
   briefings: [],
+  viewMode: "daily",
   currentDate: "",
   activePillar: "all",
   activeGroup: "all",
   activeStatus: "all",
   searchQuery: "",
+  query: {
+    keyword: "",
+    company: "all",
+    pillar: "all",
+    changeType: "all",
+    fromDate: "",
+    toDate: ""
+  },
   openNoteIds: new Set(),
   modalItem: null,
   editingItem: null,
@@ -553,6 +562,121 @@ function renderAll() {
     totalRendered > 0
       ? html
       : `<div class="empty-state">目前篩選條件下沒有符合的情報。可切換狀態為「全部狀態」或清除搜尋關鍵字。</div>`;
+
+  if (appState.viewMode === "query") {
+    renderQueryView();
+  }
+}
+
+function getAllDatabaseItems() {
+  const rows = [];
+  for (const raw of appState.briefings) {
+    const nb = normalizeBriefing(raw);
+    for (const it of getAllItems(nb)) {
+      const pubDate = (it.launch_date && /^\d{4}-\d{2}-\d{2}$/.test(it.launch_date)) ? it.launch_date : nb.date;
+      rows.push({ ...it, __rowDate: nb.date, __pubDate: pubDate });
+    }
+  }
+  rows.sort((a, b) => String(b.__pubDate || "").localeCompare(String(a.__pubDate || "")));
+  return rows;
+}
+
+function getFilteredQueryItems() {
+  const all = getAllDatabaseItems();
+  const q = appState.query;
+  const kw = q.keyword.trim().toLowerCase();
+
+  return all.filter((it) => {
+    if (q.pillar !== "all" && it.pillarKey !== q.pillar) return false;
+    if (q.changeType !== "all" && (it.change_type || "") !== q.changeType) return false;
+    if (q.company !== "all") {
+      const code = it.company_code || "";
+      const comp = it.company || it.tag || "";
+      if (code !== q.company && !comp.includes(q.company)) return false;
+    }
+    if (q.fromDate && (it.__pubDate || "") < q.fromDate) return false;
+    if (q.toDate && (it.__pubDate || "") > q.toDate) return false;
+    if (kw) {
+      const hay = [
+        it.company, it.company_code, it.tag, it.topic, it.title,
+        it.diff_note, it.price_mop, it.impact, it.apply_to_work,
+        ...(it.highlights || []), ...(it.takeaways || []),
+        appState.local.notes[it.id] || ""
+      ].join(" ").toLowerCase();
+      if (!hay.includes(kw)) return false;
+    }
+    return true;
+  });
+}
+
+function renderQueryView() {
+  const all = getAllDatabaseItems();
+  const dates = all.map((i) => i.__pubDate).filter(Boolean).sort();
+  const minD = dates[0] || "--";
+  const maxD = dates[dates.length - 1] || "--";
+  document.getElementById("queryDbRangeMeta").textContent =
+    `全庫共 ${appState.briefings.length} 個發布日 · ${all.length} 則情報（${minD} 至 ${maxD}）`;
+
+  // Populate company dropdown once with Watchlist + any extra seen codes
+  const qCompanyEl = document.getElementById("qCompany");
+  if (qCompanyEl && qCompanyEl.options.length <= 1) {
+    const seen = new Map();
+    WATCHLIST.forEach((w) => seen.set(w.code, w.name));
+    all.forEach((it) => {
+      if (it.company_code && !seen.has(it.company_code)) {
+        seen.set(it.company_code, it.company || it.company_code);
+      }
+    });
+    for (const [code, label] of seen.entries()) {
+      const opt = document.createElement("option");
+      opt.value = code;
+      opt.textContent = label;
+      qCompanyEl.appendChild(opt);
+    }
+    qCompanyEl.value = appState.query.company;
+  }
+
+  const matched = getFilteredQueryItems();
+  const byType = {};
+  const byCompany = {};
+  for (const it of matched) {
+    const t = it.change_type || it.tag || it.pillarLabel || "其他";
+    byType[t] = (byType[t] || 0) + 1;
+    const c = it.company_code || it.company || it.tag || "其他";
+    byCompany[c] = (byCompany[c] || 0) + 1;
+  }
+
+  const topCompanies = Object.entries(byCompany)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6);
+
+  const statsHtml = `
+    <div class="stat-summary-row">
+      <div class="stat-pill"><strong>${matched.length}</strong> 則符合條件</div>
+      <div class="stat-pill"><strong>${byType["新Plan"] || 0}</strong> 新Plan</div>
+      <div class="stat-pill"><strong>${byType["方案改動"] || 0}</strong> 方案改動</div>
+      <div class="stat-pill"><strong>${byType["活動預告"] || 0}</strong> 活動預告</div>
+      <div class="stat-pill"><strong>${byType["合作/中標"] || 0}</strong> 合作/中標</div>
+    </div>
+    ${topCompanies.length ? `
+      <div class="chip-row">
+        <span style="font-size:12px;color:var(--ink-muted);">分佈統計：</span>
+        ${topCompanies.map(([k, cnt]) => `<span class="chip">${escapeHtml(k)} · ${cnt}</span>`).join("")}
+      </div>
+    ` : ""}
+  `;
+  document.getElementById("queryStatsStrip").innerHTML = statsHtml;
+
+  const root = document.getElementById("queryResultsRoot");
+  if (!matched.length) {
+    root.innerHTML = `<div class="empty-state">沒有符合查詢條件的新聞紀錄，請放寬日期或關鍵字。</div>`;
+    return;
+  }
+  root.innerHTML = `
+    <div class="cards-stack">
+      ${matched.map(renderCard).join("")}
+    </div>
+  `;
 }
 
 // --- Email Draft & Single Report Modal ---
@@ -707,7 +831,131 @@ function renderWatchlistDrawer() {
   }
 }
 
+function setViewMode(mode) {
+  appState.viewMode = mode;
+  const isQuery = mode === "query";
+  document.getElementById("dailyView").classList.toggle("hidden", isQuery);
+  document.getElementById("queryView").classList.toggle("hidden", !isQuery);
+  document.getElementById("dateNavWrap").classList.toggle("hidden", isQuery);
+  document.getElementById("modeDailyBtn").classList.toggle("active", !isQuery);
+  document.getElementById("modeQueryBtn").classList.toggle("active", isQuery);
+  if (isQuery) {
+    renderQueryView();
+  } else {
+    renderAll();
+  }
+}
+
+function handleCardActionClick(e) {
+  const btn = e.target.closest("[data-action]");
+  if (!btn) return;
+  const action = btn.dataset.action;
+  const id = btn.dataset.id;
+  const item = getAllDatabaseItems().find((i) => i.id === id);
+
+  if (action === "status") {
+    setItemStatus(id, btn.dataset.status);
+  } else if (action === "toggle-note") {
+    if (appState.openNoteIds.has(id)) appState.openNoteIds.delete(id);
+    else appState.openNoteIds.add(id);
+    renderAll();
+  } else if (action === "open-report" && item) {
+    openReportModal(item);
+  } else if (action === "edit-item" && item) {
+    openEditModal(item);
+  } else if (action === "dl-xlsx" && item) {
+    exportSingleIntelXlsx(item, {
+      briefingDate: item.__pubDate || appState.currentDate,
+      personalNote: appState.local.notes[item.id] || ""
+    });
+    showToast("已下載單則 .xlsx 競品報告");
+  } else if (action === "delete-custom") {
+    const dKey = item?.__rowDate || appState.currentDate;
+    const list = appState.local.customItems[dKey] || [];
+    appState.local.customItems[dKey] = list.filter((x) => x.id !== id);
+    saveLocalState();
+    renderAll();
+    showToast("已刪除本機快記");
+  }
+}
+
+function handleCardNoteInput(e) {
+  const ta = e.target.closest("textarea[data-note-id]");
+  if (!ta) return;
+  const id = ta.dataset.noteId;
+  if (ta.value.trim()) appState.local.notes[id] = ta.value;
+  else delete appState.local.notes[id];
+  saveLocalState();
+  schedulePrivateStateSync();
+}
+
 function bindEvents() {
+  document.getElementById("modeDailyBtn").addEventListener("click", () => setViewMode("daily"));
+  document.getElementById("modeQueryBtn").addEventListener("click", () => setViewMode("query"));
+
+  document.getElementById("qKeyword").addEventListener("input", (e) => {
+    appState.query.keyword = e.target.value;
+    renderQueryView();
+  });
+  document.getElementById("qCompany").addEventListener("change", (e) => {
+    appState.query.company = e.target.value;
+    renderQueryView();
+  });
+  document.getElementById("qPillar").addEventListener("change", (e) => {
+    appState.query.pillar = e.target.value;
+    renderQueryView();
+  });
+  document.getElementById("qChangeType").addEventListener("change", (e) => {
+    appState.query.changeType = e.target.value;
+    renderQueryView();
+  });
+  document.getElementById("qFromDate").addEventListener("change", (e) => {
+    appState.query.fromDate = e.target.value;
+    renderQueryView();
+  });
+  document.getElementById("qToDate").addEventListener("change", (e) => {
+    appState.query.toDate = e.target.value;
+    renderQueryView();
+  });
+  document.querySelectorAll("[data-qrange]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const days = Number(btn.dataset.qrange);
+      const end = new Date();
+      const start = new Date(end.getTime() - days * 86400000);
+      const toIso = end.toISOString().slice(0, 10);
+      const fromIso = start.toISOString().slice(0, 10);
+      appState.query.fromDate = fromIso;
+      appState.query.toDate = toIso;
+      document.getElementById("qFromDate").value = fromIso;
+      document.getElementById("qToDate").value = toIso;
+      renderQueryView();
+    });
+  });
+  document.getElementById("qResetBtn").addEventListener("click", () => {
+    appState.query = { keyword: "", company: "all", pillar: "all", changeType: "all", fromDate: "", toDate: "" };
+    document.getElementById("qKeyword").value = "";
+    document.getElementById("qCompany").value = "all";
+    document.getElementById("qPillar").value = "all";
+    document.getElementById("qChangeType").value = "all";
+    document.getElementById("qFromDate").value = "";
+    document.getElementById("qToDate").value = "";
+    renderQueryView();
+  });
+  document.getElementById("qExportXlsxBtn").addEventListener("click", () => {
+    const matched = getFilteredQueryItems();
+    if (!matched.length) {
+      showToast("沒有可匯出的查詢結果");
+      return;
+    }
+    exportBatchIntelXlsx(matched, {
+      briefingDate: new Date().toISOString().slice(0, 10),
+      notesMap: appState.local.notes,
+      statusMap: appState.local.statuses,
+      label: "Database_Query"
+    });
+    showToast(`已匯出 ${matched.length} 筆全庫查詢結果至 .xlsx`);
+  });
+
   document.getElementById("themeToggleBtn").addEventListener("click", () => {
     appState.local.theme = appState.local.theme === "dark" ? "light" : "dark";
     saveLocalState();
@@ -778,49 +1026,11 @@ function bindEvents() {
     renderAll();
   });
 
-  // Delegated card actions
-  document.getElementById("feedRoot").addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-action]");
-    if (!btn) return;
-    const action = btn.dataset.action;
-    const id = btn.dataset.id;
-    const briefing = getCurrentBriefing();
-    const item = getAllItems(briefing).find((i) => i.id === id);
-
-    if (action === "status") {
-      setItemStatus(id, btn.dataset.status);
-    } else if (action === "toggle-note") {
-      if (appState.openNoteIds.has(id)) appState.openNoteIds.delete(id);
-      else appState.openNoteIds.add(id);
-      renderAll();
-    } else if (action === "open-report" && item) {
-      openReportModal(item);
-    } else if (action === "edit-item" && item) {
-      openEditModal(item);
-    } else if (action === "dl-xlsx" && item) {
-      exportSingleIntelXlsx(item, {
-        briefingDate: appState.currentDate,
-        personalNote: appState.local.notes[item.id] || ""
-      });
-      showToast("已下載單則 .xlsx 競品報告");
-    } else if (action === "delete-custom") {
-      const list = appState.local.customItems[appState.currentDate] || [];
-      appState.local.customItems[appState.currentDate] = list.filter((x) => x.id !== id);
-      saveLocalState();
-      renderAll();
-      showToast("已刪除本機快記");
-    }
-  });
-
-  document.getElementById("feedRoot").addEventListener("input", (e) => {
-    const ta = e.target.closest("textarea[data-note-id]");
-    if (!ta) return;
-    const id = ta.dataset.noteId;
-    if (ta.value.trim()) appState.local.notes[id] = ta.value;
-    else delete appState.local.notes[id];
-    saveLocalState();
-    schedulePrivateStateSync();
-  });
+  // Delegated card actions for both Daily and Full-Database Query views
+  document.getElementById("feedRoot").addEventListener("click", handleCardActionClick);
+  document.getElementById("queryResultsRoot").addEventListener("click", handleCardActionClick);
+  document.getElementById("feedRoot").addEventListener("input", handleCardNoteInput);
+  document.getElementById("queryResultsRoot").addEventListener("input", handleCardNoteInput);
 
   // Batch Excel Export
   document.getElementById("exportBatchBtn").addEventListener("click", () => {

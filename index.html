@@ -34,7 +34,11 @@
       </div>
 
       <div class="topbar-controls">
-        <div class="date-nav" aria-label="日期切換">
+        <div class="mode-switch" role="group" aria-label="檢視模式">
+          <button id="modeDailyBtn" type="button" class="mode-btn active">每日看板</button>
+          <button id="modeQueryBtn" type="button" class="mode-btn">全庫問數</button>
+        </div>
+        <div id="dateNavWrap" class="date-nav" aria-label="日期切換">
           <button id="prevDateBtn" type="button" title="上一日">‹</button>
           <select id="dateSelect" aria-label="選擇情報日期"></select>
           <button id="nextDateBtn" type="button" title="下一日">›</button>
@@ -50,49 +54,120 @@
   </header>
 
   <main class="container">
-    <section class="brief-banner" aria-label="每日總覽">
-      <div>
-        <div class="brief-kicker">
-          <span class="live-dot"></span>
-          <span id="briefDateLabel">載入中...</span>
-          <span>·</span>
-          <span>每日 09:15 / 17:00 零憑證同步</span>
+    <!-- Daily View -->
+    <div id="dailyView">
+      <section class="brief-banner" aria-label="每日總覽">
+        <div>
+          <div class="brief-kicker">
+            <span class="live-dot"></span>
+            <span id="briefDateLabel">載入中...</span>
+            <span>·</span>
+            <span>按新聞實際發布日歸檔</span>
+          </div>
+          <p id="dailyBriefText" class="brief-text">正在讀取最新情報資料...</p>
         </div>
-        <p id="dailyBriefText" class="brief-text">正在讀取最新情報資料...</p>
-      </div>
-      <div class="kpi-grid">
-        <button class="kpi-tile" type="button" data-kpi="telecom">
-          <div id="kpiTelecom" class="kpi-val accent">0</div>
-          <div class="kpi-label">電信/ICT 動態</div>
-        </button>
-        <button class="kpi-tile" type="button" data-kpi="pending">
-          <div id="kpiPending" class="kpi-val warn">0</div>
-          <div class="kpi-label">待匯報</div>
-        </button>
-        <button class="kpi-tile" type="button" data-kpi="reported">
-          <div id="kpiReported" class="kpi-val">0</div>
-          <div class="kpi-label">已匯報</div>
-        </button>
-        <button class="kpi-tile" type="button" data-kpi="saved">
-          <div id="kpiSaved" class="kpi-val">0</div>
-          <div class="kpi-label">收藏學習</div>
-        </button>
-      </div>
-    </section>
-
-    <section class="nav-panel" aria-label="板塊與篩選">
-      <div id="pillarTabs" class="pillar-tabs" role="tablist"></div>
-      <div class="filter-toolbar">
-        <div id="subFilters" class="chip-row"></div>
-        <div class="search-wrap">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="搜尋公司、Plan、關鍵字..." autocomplete="off" />
+        <div class="kpi-grid">
+          <button class="kpi-tile" type="button" data-kpi="telecom">
+            <div id="kpiTelecom" class="kpi-val accent">0</div>
+            <div class="kpi-label">電信/ICT 動態</div>
+          </button>
+          <button class="kpi-tile" type="button" data-kpi="pending">
+            <div id="kpiPending" class="kpi-val warn">0</div>
+            <div class="kpi-label">待匯報</div>
+          </button>
+          <button class="kpi-tile" type="button" data-kpi="reported">
+            <div id="kpiReported" class="kpi-val">0</div>
+            <div class="kpi-label">已匯報</div>
+          </button>
+          <button class="kpi-tile" type="button" data-kpi="saved">
+            <div id="kpiSaved" class="kpi-val">0</div>
+            <div class="kpi-label">收藏學習</div>
+          </button>
         </div>
-      </div>
-      <div id="statusFilters" class="chip-row"></div>
-    </section>
+      </section>
 
-    <div id="feedRoot" aria-live="polite"></div>
+      <section class="nav-panel" aria-label="板塊與篩選">
+        <div id="pillarTabs" class="pillar-tabs" role="tablist"></div>
+        <div class="filter-toolbar">
+          <div id="subFilters" class="chip-row"></div>
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="搜尋公司、Plan、關鍵字..." autocomplete="off" />
+          </div>
+        </div>
+        <div id="statusFilters" class="chip-row"></div>
+      </section>
+
+      <div id="feedRoot" aria-live="polite"></div>
+    </div>
+
+    <!-- Full-Database Query & Analytics View ("全庫問數") -->
+    <div id="queryView" class="hidden">
+      <section class="query-panel">
+        <div class="section-header" style="margin-bottom:14px;">
+          <h2 class="section-title">全庫問數｜跨日期新聞檢索與統計</h2>
+          <span id="queryDbRangeMeta" class="section-meta">統計範圍：載入中...</span>
+        </div>
+
+        <div class="query-grid">
+          <div class="form-field">
+            <label for="qKeyword">關鍵字 / 問數詞（如：5G、AI-SOC、寬頻、飛書）</label>
+            <input id="qKeyword" type="search" placeholder="輸入關鍵字，即時跨全庫統計..." />
+          </div>
+          <div class="form-field">
+            <label for="qCompany">公司 / 對象</label>
+            <select id="qCompany">
+              <option value="all">全部公司與機構</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="qPillar">板塊</label>
+            <select id="qPillar">
+              <option value="all">全部 5 大板塊</option>
+              <option value="telecom_ict">電信 / ICT / 雲</option>
+              <option value="macau_policy">澳門政策 / CTT</option>
+              <option value="gba_trends">港澳大灣區</option>
+              <option value="global_tech">全球科技與終端</option>
+              <option value="deep_learn">每日精選學習</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="qChangeType">變動類型</label>
+            <select id="qChangeType">
+              <option value="all">全部類型</option>
+              <option value="新Plan">新Plan</option>
+              <option value="方案改動">方案改動</option>
+              <option value="活動預告">活動預告</option>
+              <option value="合作/中標">合作/中標</option>
+              <option value="動態">動態</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="qFromDate">新聞發布日（由）</label>
+            <input id="qFromDate" type="date" />
+          </div>
+          <div class="form-field">
+            <label for="qToDate">新聞發布日（至）</label>
+            <input id="qToDate" type="date" />
+          </div>
+        </div>
+
+        <div class="query-actions">
+          <div class="chip-row">
+            <button type="button" class="chip" data-qrange="7">近 7 日</button>
+            <button type="button" class="chip" data-qrange="30">近 30 日</button>
+            <button type="button" class="chip" data-qrange="90">近 90 日</button>
+            <button type="button" class="chip" data-qrange="365">近 1 年</button>
+            <button type="button" class="chip" id="qResetBtn">重設條件</button>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="qExportXlsxBtn">匯出查詢結果 (.xlsx)</button>
+        </div>
+
+        <div id="queryStatsStrip" class="query-stats"></div>
+      </section>
+
+      <div id="queryResultsRoot" aria-live="polite"></div>
+    </div>
   </main>
 
   <footer class="site-footer">
