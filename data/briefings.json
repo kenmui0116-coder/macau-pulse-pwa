@@ -1,8 +1,1193 @@
 [
   {
+    "date": "2026-09-21",
+    "daily_brief": "郵電局舉辦「網絡安全漏洞管理工作坊（2026）」並同日啟動國家級數據安全認證培訓（NSATP-DSM）報名，全面強化本澳關鍵基建與中小企漏洞防禦能力。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-09-21-p1",
+        "tag": "CTT 網安與數據安全",
+        "launch_date": "2026-09-21",
+        "title": "郵電局辦「網絡安全漏洞管理工作坊（2026）」並啟動國家級數據安全認證培訓報名",
+        "highlights": [
+          "郵電局舉行「網絡安全漏洞管理工作坊（2026）」，涵查漏洞識別技術、評估標準與修復最佳實踐，面向關鍵基礎設施私人營運者及中小企員工。",
+          "同日公布「2026 年關鍵信息基礎設施安全保障能力暨註冊數據安全管理專業人員（NSATP-DSM）認證培訓班」接受報名。"
+        ],
+        "impact": "郵電局從漏洞管理到國家級數據安全認證全面加壓，反映澳門關鍵基建與中小企網安合規正逐步走向專業持證化。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1267528/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-09-22",
+    "daily_brief": "澳娛綜合宣布澳門上葡京成為大中華區首個持續碳中和綜合會展場地並推出零碳會展方案；同期金沙中國辦特奧籃球嘉年華，法國澳門商會宣布 10 月底於澳門美高梅辦慈善晚宴。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-09-22-p1",
+        "tag": "六大博企 / 綠色會展 ESG",
+        "launch_date": "2026-09-22",
+        "title": "澳娛綜合「上葡京」成大中華區首個持續碳中和綜合會展場地，推全澳首個零碳會展方案",
+        "highlights": [
+          "澳娛綜合宣布澳門上葡京綜合度假村成為大中華區首個透過高品質碳信用實現持續碳中和的綜合會展場地，並推出全澳首個標準化零碳會展服務方案。",
+          "同期金沙中國舉辦「2026 特奧金沙盃‧共融籃球嘉年華」（逾 250 人參與），法國澳門商會亦宣布 10 月 30 日於澳門美高梅舉辦年度慈善晚宴。"
+        ],
+        "impact": "博企正把 ESG 與「零碳會展」打造成爭奪國際高端會議與跨國企業年會的新賣點，衍生綠色能源監測與碳管理數碼化方案商機。",
+        "source_name": "新澳門經濟 New Macau",
+        "source_url": "https://new-mac.com/tag/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-09-23",
+    "daily_brief": "郵電局主辦、生產力中心協辦「2026 年澳門網絡安全專業人員考察交流團」赴琴澳交流，逾 30 名來自電信網絡、視聽廣播及科研機構專才參與。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-09-23-p1",
+        "tag": "CTT 琴澳網安交流",
+        "launch_date": "2026-09-23",
+        "title": "郵電局辦琴澳網安專業人員考察團，深化電信與關鍵基建防護交流",
+        "highlights": [
+          "郵電局主辦、生產力中心協辦之「2026 年澳門網絡安全專業人員考察交流團」順利舉行。",
+          "活動組織逾 30 名來自電信網絡、視聽廣播及科研機構的網安專才深入琴澳考察，強化兩地網安技術對接。"
+        ],
+        "impact": "澳琴兩地電信與關鍵基建網安實務交流常態化，有助推動大灣區跨境網安標準與聯防機制趨同。",
+        "source_name": "澳門郵電局 CTT",
+        "source_url": "https://www.ctt.gov.mo/News/Details/TEL/4215"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-09-29",
+    "daily_brief": "澳門六大博企 Q3 末密集落地非博彩文化、教育及海外招商項目，涵蓋金沙國際電影創作營、美高梅獅藝文化週、澳娛綜合花燈展、銀娛捐助澳旅大及新濠東南亞三地推介會。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-09-29-p1",
+        "tag": "六大博企 / 非博彩活動",
+        "launch_date": "2026-09-29",
+        "title": "六大博企 Q3 末密集推非博彩與海外引客：金沙電影創作營、美高梅獅藝週、澳娛花燈展及新濠東南亞推介",
+        "highlights": [
+          "金沙中國贊助之「國際電影創作營 2026」假澳門倫敦人舉行頒獎閉幕禮；美高梅推出「獅藝文化週 2026」結合展覽、對談及國際醒獅賽事；澳娛綜合攜手澳門美術協會呈獻「光藝相承」花燈藝術展（至 11 月 15 日）。",
+          "銀河娛樂向澳門旅遊大學發展基金會捐贈 100 萬澳門元支持教研與國際合作；新濠博亞則隨招商局及旅遊局赴新加坡、印尼雅加達及馬來西亞吉隆坡參與「澳門經貿旅遊投資推介會」拓國際客源。"
+        ],
+        "impact": "六大博企全面落實非博彩投資承諾，活動重心明確向「國際客源拓展（東南亞）＋本土文化 IP＋影視藝文盛事」三大方向傾斜。",
+        "source_name": "新澳門經濟 New Macau",
+        "source_url": "https://new-mac.com/tag/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-07",
+    "daily_brief": "澳門經科局與生產力中心公布「2026 中小企業數字化支援服務」於 10 月 12 日起接受第二期申請，持續資助本澳中小企進行數碼化轉型。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-10-07-p1",
+        "tag": "經科局 / 中小企數字化",
+        "launch_date": "2026-10-07",
+        "title": "「2026 中小企業數字化支援服務」10 月 12 日起接受第二期申請",
+        "highlights": [
+          "經科局委託生產力中心（CPTTM）推行「2026 中小企業數字化支援服務」，並於 10 月 12 日起開放第二期網上申請。",
+          "計劃透過評估、培訓及系統配套資助，協助本澳中小企導入數碼營運工具與線上業務流程。"
+        ],
+        "impact": "政府數碼化資助直接釋放澳門中小企採購 POS、雲端管理、企業寬頻及基礎網安套件的補貼需求。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1271963/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-08",
+    "daily_brief": "MTel 電信贊助第 12 屆澳門工展會全場免費 Wi-Fi 並設展位推光纖寬頻現場限定優惠，同時預告參與 10 月下旬第 31 屆 MIF。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-10-08-t1",
+        "company": "MTel 電信",
+        "company_code": "MTel",
+        "group": "Telecom",
+        "change_type": "活動預告",
+        "title": "MTel 贊助第 12 屆澳門工展會全場免費 Wi-Fi 並設展位推住宅與商業光纖優惠",
+        "launch_date": "2026-10-08",
+        "channel": "官方網站 / 線下展會",
+        "diff_note": "10 月密集參與工展會（10/8–11）及 MIF（10/21–24），以展會免費 Wi-Fi＋現場限定優惠搶佔固網新客",
+        "highlights": [
+          "MTel 贊助第 12 屆澳門工展會（漁人碼頭，10 月 8–11 日）全場免費 Wi-Fi，並於 LA01 展位推出住宅及商業光纖寬頻現場限定優惠。",
+          "翌日（10 月 9 日）官網亦同步預告參與 10 月 21–24 日假威尼斯人舉行的第 31 屆澳門國際貿易投資展覽會（MIF）。"
+        ],
+        "impact": "MTel 藉本地大型展會高頻曝光與即場派單，持續爭奪家庭與中小企光纖寬頻轉網客源。",
+        "price_mop": "",
+        "source_name": "MTel 電信官網",
+        "source_url": "https://www.mtel.mo/news/view/319"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-10",
+    "daily_brief": "阿里雲冠名呈獻「NBA 球迷日 2026」登陸澳門威尼斯人綜藝館，藉大型文體盛事深化在澳品牌滲透與綜合旅遊休閒企業生態連結。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-10-10-t1",
+        "company": "阿里雲（澳門）",
+        "company_code": "Alibaba",
+        "group": "Cloud_Event",
+        "change_type": "動態",
+        "title": "阿里雲冠名呈獻「NBA 球迷日 2026」於澳門威尼斯人綜藝館舉行",
+        "launch_date": "2026-10-10",
+        "channel": "大型活動 / 金光票務",
+        "diff_note": "繼去年在澳舉辦 AI 夥伴工作坊後，透過冠名頂級體育盛事強化在澳門綜合渡假村客群的品牌能見度",
+        "highlights": [
+          "阿里雲冠名呈獻「NBA 球迷日 2026」於 2026 年 10 月 10 日在澳門威尼斯人綜藝館舉辦。",
+          "展現阿里雲結合大型文旅體育 IP 深化與澳門綜合渡假村及本地商業生態的品牌綁定。"
+        ],
+        "impact": "阿里雲透過大型盛事行銷與本地 SI 夥伴（如博維）雙線並進，對澳門博企與大型商企雲端採購具持續影響力。",
+        "price_mop": "",
+        "source_name": "金光票務",
+        "source_url": "https://cn.cotaiticketing.com/shows/fad2026"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-23",
+    "daily_brief": "澳門生產力中心主辦、郵電局協辦「2026 網絡安全新趨勢及如何應對研討會」，匯聚本地業界探討最新網安威脅與企業防護策略。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-10-23-p1",
+        "tag": "CPTTM / 郵電局網安",
+        "launch_date": "2026-10-23",
+        "title": "生產力中心與郵電局合辦「2026 網絡安全新趨勢及如何應對研討會」",
+        "highlights": [
+          "由生產力中心主辦、郵電局協辦之 2026 網安研討會於 10 月 23 日舉行，匯聚本地網安專家與企業代表。",
+          "會議聚焦剖析最新網絡攻擊趨勢及中小企與關鍵機構的實務應對策略。"
+        ],
+        "impact": "澳門官方持續透過免費研討會教育市場，為本地網安託管與弱點掃描服務培育企業端付費意識。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1276451/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-24",
+    "daily_brief": "第 31 屆澳門國際貿易投資展覽會（MIF）聯同 PLPEX 與 MFE 三展於威尼斯人金光會展閉幕，合共吸引逾 9 萬入場人次並促成逾 1,100 場商業配對。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-10-24-p1",
+        "tag": "澳門大型展會 / MIF 三展",
+        "launch_date": "2026-10-24",
+        "title": "第 31 屆 MIF 聯同 PLPEX 及 MFE 三展閉幕，吸客逾 9 萬人次、促成逾 1,100 場商業配對",
+        "highlights": [
+          "由招商投資促進局主辦的第 31 屆 MIF 與 2026 PLPEX、2026 MFE 於 10 月 21 至 24 日假澳門威尼斯人金光會展同期同場舉行，共錄得逾 9 萬入場人次（高於上屆 8.5 萬+）。",
+          "展會聚焦科技創新、中醫藥大健康、現代金融、跨境電商與品牌授權，完成逾 1,100 場商業配對，並安排客商赴澳門、橫琴及大灣區實地考察。"
+        ],
+        "impact": "作為澳門年度最大型經貿綜合展會，MIF 三展人流與配對規模持續擴張，是觀察中葡科技合作、澳琴招商及本地中小企升級需求的重要窗口。",
+        "source_name": "招商投資促進局 / PA Macau",
+        "source_url": "https://www.pamacau.com/news/111"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-25",
+    "daily_brief": "全球顛覆性科技中長期路線圖更新：AI 智能體與數據中心能源成眼前核心預算焦點，3GPP 6G 首版規範定於 2028–2029 年凍結，企業須提早啟動後量子加密資產盤點。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": [
+      {
+        "id": "2026-10-25-l1",
+        "topic": "未來科技與公司管理｜2026–2030 技術投資時程與優先次序",
+        "launch_date": "2026-10-25",
+        "title": "區分短期回報與長期佈局：AI 智能體、數據中心算力、後量子加密與 6G 標準時程全景",
+        "reading_min": 4,
+        "takeaways": [
+          "眼前預算焦點：AI 智能體（廣泛測試、少數規模化）與支撐其運行的數據中心電力／算力成本直接影響今明兩年損益；Gartner 亦預測至 2030 年逾 75% 歐非中東企業將把虛擬工作負載轉移至低地緣風險方案（2025 年不足 5%）。",
+          "連線演進時程明確：Ericsson 數據指 2026 Q1 全球 5G 用戶已達 31 億（料 2031 年底達 64 億）；3GPP 已於 2026 年 6 月拍板 6G 首版標準時程，協議凍結定於 2028 年 12 月、最終代碼凍結為 2029 年 3 月，現階段務實選項仍是 5G SA 與企業專網。",
+          "後量子遷移須提早起跑：容錯量子電腦目標約在 2029 年，但企業現在就應盤點現有公鑰加密資產並要求供應商交代 NIST 後量子加密標準支援路線圖。"
+        ],
+        "apply_to_work": "制定公司 3 年科技路線圖時，應把預算區分為「即年見效（AI 智能體工作流、5G SA/專網）」與「前瞻佈局（後量子加密盤點、6G 觀察）」，避免資源錯配。",
+        "source_name": "Business Tech Innovations (綜合 Gartner、Ericsson、3GPP 2026 數據)",
+        "source_url": "https://businesstechinnovations.com/ai/predicting-the-next-wave-of-disruptive-technologies/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "daily_brief": "澳門經科局更新《科技企業認證計劃》章程並啟動 11 月批次申請；同日中國聯通 CUniq 推澳門 1 日 3GB 旅遊 eSIM 限時半價優惠（HK$11）。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-10-28-t1",
+        "company": "CU（中國聯通澳門）",
+        "company_code": "CU",
+        "group": "Telecom",
+        "change_type": "新Plan",
+        "title": "中國聯通 CUniq 推出澳門 1 日 3GB 高速 eSIM 限時半價優惠（折後 HK$11）",
+        "launch_date": "2026-10-28",
+        "channel": "官方 eSIM 商城 / 旅遊媒體",
+        "diff_note": "建立首次監察基準線：澳門 1 日 3GB 旅遊 eSIM 官方價 HK$22，輸入優惠碼 ESIMOCT 享半價 HK$11（至 10/31）",
+        "highlights": [
+          "中國聯通 CUniq 推出指定旅遊 eSIM 限時五折優惠，其中澳門 1 日 3GB 高速數據 eSIM 由原價 HK$22 減至 HK$11。",
+          "有效期限至啟用當日香港時間 23:59，主打港澳即日來回商務及短途旅客市場。"
+        ],
+        "impact": "CU 積極以高性價比 eSIM 搶佔澳門入境短途旅客數據市場，反映跨境 eSIM 價格戰已進一步壓縮傳統漫遊日費空間。",
+        "price_mop": "約 MOP 11.3（HK$11 折後價）",
+        "source_name": "OpenTour / CUniq eSIM",
+        "source_url": "https://opentour.com.hk/article/128086/cuniq-esim-japan-korea-macau-half-price-202610"
+      }
+    ],
+    "macau_policy": [
+      {
+        "id": "2026-10-28-p1",
+        "tag": "經科局 / 科技企業認證",
+        "launch_date": "2026-10-28",
+        "title": "經科局更新《科技企業認證計劃》章程並啟動 2026 年 11 月批次申請",
+        "highlights": [
+          "澳門經科局發布公告更新《科技企業認證計劃》章程，並開放 2026 年 11 月批次新一輪申請。",
+          "計劃透過分級官方評鑑識別具資質本地科技企業，協助獲認證企業拓展政企與大灣區業務。"
+        ],
+        "impact": "章程更新與定期批次認證持續重塑澳門合資格 ICT 供應商池，為後續追蹤本地新冒起 SI 對手提供官方依據。",
+        "source_name": "澳門經濟及科技發展局 DSEDT",
+        "source_url": "https://www.dsedt.gov.mo/pcet/docs/tc/notice_20261028_tc.pdf"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-29",
+    "daily_brief": "美高梅中國公布 2026 Q3 業績跑贏同業，期內收入按年增長 5% 至約 89 億港元，澳門市場份額攀升至 17.1% 歷史新高。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-10-29-p1",
+        "tag": "六大博企 / Q3 業績",
+        "launch_date": "2026-10-29",
+        "title": "美高梅中國 2026 Q3 收入按年升 5% 至 89 億港元，澳門市佔率創 17.1% 新紀錄",
+        "highlights": [
+          "美高梅中國（MGM）公布 2026 年第三季業績表現優於同業，期內收益按年增長 5% 至約 89 億港元。",
+          "集團在澳門整體市場份額攀升至 17.1% 新紀錄，其中美獅美高梅佔 10.5%、澳門美高梅佔 6.6%。"
+        ],
+        "impact": "在澳門整體 Q3 博彩服務出口放緩背景下，美高梅憑高質素中場營運與文化演藝 IP 逆勢搶佔市佔，顯示六大博企內部競爭格局正加速洗牌。",
+        "source_name": "Taiwan News",
+        "source_url": "https://www.taiwannews.com.tw/zh/news/6467637"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-10-31",
+    "daily_brief": "全球電信 AI 邁入「實網數據與問責階段」：Virgin Media O2 與 T-Mobile 實測 AI-RAN 錄得 16%–20% 效益，Nokia Q3 AI 與雲端營收飆 123% 至 6.31 億歐元；惟 TM Forum 揭僅 14% 電信商能驗證其 AI 可信度。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [
+      {
+        "id": "2026-10-31-w1",
+        "tag": "AI-RAN 實測 / Nokia 業績",
+        "launch_date": "2026-10-31",
+        "title": "全球電信 AI-RAN 實網捷報頻傳；Nokia Q3 AI 與雲端營收按年大增 123% 至 6.31 億歐元",
+        "highlights": [
+          "Virgin Media O2 聯手 Nokia 於倫敦 Paddington 實網錄得約 20% 頻譜效率提升；T-Mobile 聯手 Ericsson 於紐約實測 AI 波束賦形，下行吞吐量升 16%、頻譜效率升 12%。",
+          "Nokia 2026 Q3 來自 AI 與雲端客戶之營收按年暴增 123% 達 6.31 億歐元；CrowdStrike 同期追蹤到 4 個新威脅組織開始利用 Agentic AI 發動入侵。"
+        ],
+        "impact": "AI-RAN 商用實測效益獲歐美一線營運商驗證，同時 AI 智能體已被黑客武器化，推升電信網絡與企業安全雙向升級需求。",
+        "source_name": "TeckNexus",
+        "source_url": "https://tecknexus.com/ai-automation-insights-october-2026/"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "2026-10-31-l1",
+        "topic": "應用與落地｜全球電信商 AI 智能體規模化實戰數據",
+        "launch_date": "2026-10-31",
+        "title": "電信營運商部署 AI 智能體的真實回報與管治盲點：1,000+ 智能體落地 vs 僅 14% 可驗證可信度",
+        "reading_min": 4,
+        "takeaways": [
+          "一線電信與科技大企已跨越試點期：Orange Spain 部署逾 1,000 個自訂 AI 智能體，Bouygues Telecom 向 6,000 名客服推出 Iris 助手，AT&T 落地 1,100 個 AI 用例，Fujitsu 則藉 AI 智能體自動化處理 75% 服務台初篩與分流。",
+          "商業定價模式正由席位制轉向「按交易／按消耗計費」：Meta 六週內錄得逾 1,000 萬個 Muse 智能體設定並計劃按交易收費，Amdocs 亦開始按 AI 消耗量調整電信軟件商務條款。",
+          "管治落差巨大：TM Forum 研究指出，72% 電信營運商自認其 AI 能力可信，但僅 14% 具備實際驗證機制，促使 TM Forum 聯手 Accenture 推出業界首個可信 AI 管治認證。"
+        ],
+        "apply_to_work": "推動電信客服、IT 服務台或內部流程導入 AI 智能體時，可參考 Bouygues 與 Fujitsu 以「初篩分流＋人工兜底」切入，並同步建立可量化的 AI 輸出抽檢與合規驗證指標。",
+        "source_name": "TeckNexus (October 2026 AI & Automation Insights)",
+        "source_url": "https://tecknexus.com/ai-automation-insights-october-2026/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "daily_brief": "MTel 電信公布 15 週年慶優惠大放送延長至 2026 年 12 月 31 日，同日發布國華門市喬遷通知（營業至 11 月 19 日，新門市籌備中）。",
+    "alert_count": "2",
+    "telecom_ict": [
+      {
+        "id": "2026-11-01-t1",
+        "company": "MTel 電信",
+        "company_code": "MTel",
+        "group": "Telecom",
+        "change_type": "方案改動",
+        "title": "MTel 宣布「15 週年慶優惠大放送」加碼延長至 2026 年 12 月 31 日",
+        "launch_date": "2026-11-01",
+        "channel": "官方網站",
+        "diff_note": "15 週年慶優惠活動延期至年底（2026/12/31），延續光纖寬頻促銷力度",
+        "highlights": [
+          "MTel 官網最新優惠頁宣布「15 週年慶優惠大放送」驚喜加碼並延長優惠期至 2026 年 12 月 31 日。",
+          "顯示 MTel 在年底前持續透過週年慶促銷鞏固澳門住宅及商務光纖寬頻上客動能。"
+        ],
+        "impact": "MTel 將週年慶優惠一路延續至年底，對本地住宅及中小企光纖寬頻新客爭奪形成持續價格壓力。",
+        "price_mop": "",
+        "source_name": "MTel 電信官網",
+        "source_url": "https://www.mtel.mo/discount"
+      },
+      {
+        "id": "2026-11-01-t2",
+        "company": "MTel 電信",
+        "company_code": "MTel",
+        "group": "Telecom",
+        "change_type": "動態",
+        "title": "MTel 發布國華門市喬遷通知，營業至 11 月 19 日並籌備新門市",
+        "launch_date": "2026-11-01",
+        "channel": "官方網站",
+        "diff_note": "線下門市網點調整：國華門市 11/19 結束營運並籌備新點，暫保留亞豐素、望廈及氹仔花城 3 間門市",
+        "highlights": [
+          "MTel 公布國華門市營業至 2026 年 11 月 19 日結束，新門市正籌備中並將另行公布地址。",
+          "搬遷期間客戶分流至亞豐素門市、望廈門市及氹仔花城門市辦理業務。"
+        ],
+        "impact": "可持續追蹤 MTel 新門市選址是否轉向新城 A 區或新興民生區，反映其線下固網拓客重心轉移。",
+        "price_mop": "",
+        "source_name": "MTel 電信官網",
+        "source_url": "https://www.mtel.mo/news/view/323"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-03",
+    "daily_brief": "「香港金融科技周 x StartmeupHK 2026」於灣仔會展舉行，匯聚全球政策制定者、金融機構與科技初創，聚焦數字基礎設施融資與跨境金融科技合作。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [
+      {
+        "id": "2026-11-03-g1",
+        "tag": "香港大型展會 / 金融科技周",
+        "launch_date": "2026-11-03",
+        "title": "「香港金融科技周 x StartmeupHK 2026」登場，聚焦數字基礎設施融資與跨境創新",
+        "highlights": [
+          "年度旗艦盛會「香港金融科技周 x StartmeupHK 2026」於 11 月 2 至 6 日舉行（主論壇 11 月 2–3 日假香港會展中心），以「金融科技樞紐連結世界共建未來」為主題。",
+          "財經事務及庫務局局長許正宇指出，展會緊扣 APEC 財長會「數字基礎設施融資」議題，吸引全球監管機構、金融界及科創生態共探 AI 金融與數碼基建落地。"
+        ],
+        "impact": "香港金融科技周成為大灣區數字基建與 AI 金融風向標，其跨境合規、代幣化及雲端安全議程往往迅速外溢至澳門銀行及現代金融業。",
+        "source_name": "香港會議展覽中心 / Now 新聞",
+        "source_url": "https://centrepoint.hkcec.com/zh/%E6%B4%BB%E5%8B%95%E9%A0%90%E5%91%8A/%E9%A6%99%E6%B8%AF%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%91%A8-x-startmeuphk-2026"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-05",
+    "daily_brief": "新濠博亞 2026 Q3 總營收按年跌 10.4% 至 11.7 億美元，惟新酒店「REM 幻宇」開業；同日 HKCERT 發布 Q3 香港網安報告指事故按年升 15%、釣魚佔六成。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-11-05-p1",
+        "tag": "六大博企 / Q3 業績",
+        "launch_date": "2026-11-05",
+        "title": "新濠博亞 2026 Q3 營收按年跌 10.4% 至 11.7 億美元，新酒店「REM 幻宇」開業",
+        "highlights": [
+          "新濠博亞（Melco）截至 2026 年 9 月 30 日止第三季總營收 11.7 億美元（按年跌 10.4%、按季跌 6.4%），經調整物業 EBITDA 按年跌 24.4% 至 2.876 億美元，受澳門貴賓廳、中場及非博彩業務放緩影響。",
+          "集團同時推進產品升級，包括全新品牌酒店「REM 幻宇」開業及新濠天地商舖區域完成翻新。"
+        ],
+        "impact": "博企業績分化加劇，部分營運商在營收受壓下更審慎控管開支，但翻新物業與新酒店開業仍帶來剛性智慧酒店與通訊基建升級機會。",
+        "source_name": "亞博匯 IAG",
+        "source_url": "https://zh.asgam.com/2026/11/05/macau-headwinds-see-melco-ggr-fall-to-us9-million-loss-in-3q26-on-10-decline-in-ggr-to-us1-17-billion-zh/"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-11-05-g1",
+        "tag": "HKCERT Q3 網安報告",
+        "launch_date": "2026-11-05",
+        "title": "HKCERT 2026 Q3 統計：香港網安事故按年升 15%，釣魚佔六成且 AI 資料外洩成缺口",
+        "highlights": [
+          "HKCERT 報告顯示 2026 年第三季香港網絡保安事故按年升約 15%，當中釣魚攻擊佔整體約 60%，電商、科技與支付品牌成主要冒充誘餌。",
+          "報告直指「雲端身分治理」及「員工把企業資料直接輸入公開 AI 工具」為企業核心控管缺口，另有網購外洩於一週內衍生 6 宗假冒客服騙案涉款逾 30 萬港元。"
+        ],
+        "impact": "HKCERT 點出的「AI 工具資料外洩」與「邊界 VPN/路由器未修補漏洞」正是澳門企業推動內部 AI 管治與採購 DLP/SOC 方案的直接切入點。",
+        "source_name": "香港電腦保安事故協調中心 HKCERT",
+        "source_url": "https://www.hkcert.org/tc/blog/hkcert-security-incident-statistics-and-cybersecurity-trends-in-hong-kong-for-q3-2026"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-09",
+    "daily_brief": "澳門網絡安全事故預警及應急中心舉辦 2026 年度網絡安全事故演習，聯同各行業監管實體與關鍵基礎設施營運者檢驗跨部門應變能力。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-11-09-p1",
+        "tag": "澳門網安中心 / 演習",
+        "launch_date": "2026-11-09",
+        "title": "澳門網安中心舉辦 2026 年度網絡安全事故演習，支撐「三五」規劃安全底線",
+        "highlights": [
+          "司法警察局轄下網安中心聯同不同領域監管實體及關鍵基礎設施營運者舉辦 2026 年度網絡安全事故演習。",
+          "當局強調將持續透過實戰演練築牢澳門網安防線，為「三五」規劃各項施政目標提供網絡空間安全支撐。"
+        ],
+        "impact": "澳門年度網安演習常態化，強化本地電信營運商與關鍵基建企業對自動化威脅偵測（AI-SOC）及事故應變演練的剛性投入。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1280681/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-11",
+    "daily_brief": "澳門教青局與騰訊移動（澳門）達成 AI 人才培育合作，將騰訊雲培訓認證課程正式納入澳門「持續進修發展計劃」及「學校發展資助計劃」。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-11-11-t1",
+        "company": "騰訊雲（澳門）",
+        "company_code": "Tencent",
+        "group": "Cloud_Event",
+        "change_type": "合作/中標",
+        "title": "騰訊移動（澳門）與教青局達成 AI 人才培育合作，騰訊雲認證納入持續進修資助",
+        "launch_date": "2026-11-11",
+        "channel": "政府新聞 / 澳廣視 TDM",
+        "diff_note": "騰訊雲切入澳門官方資助培訓體系的關鍵里程碑，亦為 12 月 CPTTM WorkBuddy 認證課爆滿的前置合作",
+        "highlights": [
+          "澳門教育及青年發展局於 11 月 11 日與騰訊移動（澳門）達成校企協同育人合作，推動本地 AI 人才培育計劃。",
+          "騰訊雲相關培訓與認證課程獲正式納入澳門「持續進修發展計劃」及「學校發展資助計劃」。"
+        ],
+        "impact": "騰訊雲率先打通澳門政府教育與持續進修雙資助渠道，大幅降低本地職場人士與學生學習騰訊雲生態的門檻，搶佔長線開發者與企業心智。",
+        "price_mop": "納入持續進修及學校資助計劃",
+        "source_name": "澳廣視 TDM / 教青局",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1259973"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-13",
+    "daily_brief": "澳門立法會三常會初步完成《電信法》全部條文細則性討論，確立「網絡／服務」兩類牌照與半年過渡期；同日 DSEC 公布澳門首三季 GDP 實質增 2.9%、Q3 會展帶動 17.1 億非博彩收入，香港 Q3 GDP 則在 AI 出口帶動下飆升 5.2%。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-11-13-p1",
+        "tag": "電信法立法 / 牌照制度",
+        "launch_date": "2026-11-13",
+        "title": "立法會三常會完成《電信法》全部條文討論，設「網絡15年／服務8年」兩類牌照及半年過渡期",
+        "highlights": [
+          "立法會第三常設委員會與運輸工務司司長譚偉文等完成《電信法》全部條文初步討論，採「技術中立」匯流框架，改設「公共電信網絡牌照」（最長 15 年）及「提供電信服務牌照」（最長 8 年），不設年期下限、均可續期且同一澳門公司可兼持。",
+          "條文明定擬放棄牌照須至少提前 1 年申請、5 年內 4 次違規可廢止牌照；法案將預留半年待生效期處理現有牌照過渡。",
+          "現行公共電信服務特許合同及收費電視批給合同將於 2027 年 9 月 30 日屆滿，相關公司可於法案生效後 90 天內提交續營聲明，獲發牌照須至少持續經營原服務 2 年。"
+        ],
+        "impact": "《電信法》進入立法最後直路，將徹底重塑澳門 2027 年後固網、流動與匯流市場准入門檻、牌照續期與特許資產管理格局，屬全行業最核心戰略變數。",
+        "source_name": "澳廣視 TDM",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1260678"
+      },
+      {
+        "id": "2026-11-13-p2",
+        "tag": "澳門宏觀數據 / GDP",
+        "launch_date": "2026-11-13",
+        "title": "DSEC 公布澳門 2026 首三季 GDP 3,162.2 億澳門元（實質增 2.9%），涉澳橫琴投資飆 215%",
+        "highlights": [
+          "統計暨普查局詳細結果顯示，2026 首三季澳門實質 GDP 按年增 2.9% 至 3,162.2 億澳門元（恢復至 2019 年同期 89.9%）；單計 Q3 實質微增 0.1%，因博彩服務出口按年跌 4.7% 抵銷其他旅遊服務出口 6.8% 升幅。",
+          "固定資本形成首三季升 4.6%（私人建築升 5.5%、私人設備投資升 8.9%）；值得留意的是，Q3 涉澳主體於橫琴合作區的固定資本形成達 5.4 億澳門元，按年名義暴升 215.3%。"
+        ],
+        "impact": "澳門經濟呈現「博彩放緩、非博彩旅遊與私人設備投資支撐、澳資加速投入橫琴」的結構分化，企業資本開支正明顯向橫琴延伸。",
+        "source_name": "澳門統計暨普查局 DSEC / gov.mo",
+        "source_url": "https://www.gov.mo/zh-hant/news/1281865/"
+      },
+      {
+        "id": "2026-11-13-p3",
+        "tag": "澳門會展統計 / MICE",
+        "launch_date": "2026-11-13",
+        "title": "澳門 2026 Q3 共辦 363 項會展活動吸客 46.7 萬人次，帶動非博彩收入約 17.1 億澳門元",
+        "highlights": [
+          "DSEC 公布 2026 年第三季澳門共舉辦 363 項會展活動（含 336 項會議、16 項展覽及 11 項獎勵活動），與會者及入場觀眾達 46.7 萬人次。",
+          "期內會展活動帶動本澳非博彩行業收入約 17.1 億澳門元，獎勵活動按年增 10 項至 46 項、參與者大增 26.8%。"
+        ],
+        "impact": "澳門會展經濟展現強勁非博彩拉動力，為大型會展場館及博企會議中心帶來穩定的高速網絡、雲端簽到與商務通訊需求。",
+        "source_name": "澳門特區政府入口網站 / DSEC",
+        "source_url": "https://www.gov.mo/zh-hant/news/1281863/"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-11-13-g1",
+        "tag": "香港宏觀數據 / GDP",
+        "launch_date": "2026-11-13",
+        "title": "香港 2026 Q3 實質 GDP 按年強勁增長 5.2%（首三季 5.1% 創五年最快），AI 出口飆 30.3%",
+        "highlights": [
+          "香港政府統計處公布 2026 Q3 實質 GDP 按年加速至 5.2%（Q2 為 4.2%），首三季合計增 5.1% 創五年同期最快；受全球 AI 電子產品需求殷切帶動，Q3 貨物出口按年飆升 30.3%。",
+          "私營機構投資開支按年實質升 11.6%（連續四季雙位數增長），股市集資總額按年大漲 118% 至 3,661 億港元，通脹維持溫和（全年基本通脹預測下調至 1.9%）。"
+        ],
+        "impact": "香港受惠全球 AI 硬件貿易與資本市場回暖呈現強勁復甦，與澳門 Q3 GDP 0.1% 增速形成鮮明對比，大灣區跨境金融與科技企業活躍度顯著提升。",
+        "source_name": "香港特區政府新聞公報",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/13/P2026111300294.htm"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-14",
+    "daily_brief": "2026 全球智能製造及電子產品博覽會（2026 AIE）公布將於 12 月 3–5 日以「一展兩地」模式於澳門與珠海同步舉行，總展覽面積達 7 萬平方米。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [
+      {
+        "id": "2026-11-14-g1",
+        "tag": "澳珠會展 / 智能製造",
+        "launch_date": "2026-11-14",
+        "title": "2026 全球智能製造及電子產品博覽會定檔 12 月澳珠「一展兩地」同步舉行",
+        "highlights": [
+          "2026 AIE 將於 12 月 3 至 5 日在澳門及珠海同步舉辦，總展覽面積達 7 萬平方米，主打「一展兩地、論壇對接、科技首發」。",
+          "呼應 2026 年首三季澳門會展活動近半數屬於「1+4」產業主題的結構轉型趨勢。"
+        ],
+        "impact": "大型科技展會落地澳珠兩地，直接增加會展場館高速光纖專線、5G 臨時覆蓋及參展商跨境數碼化服務需求。",
+        "source_name": "濠江日報",
+        "source_url": "https://www.houkongdailynews.com/instantNews/161125"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-16",
+    "daily_brief": "行政長官岑浩輝發表《2027 年財政年度施政報告》聚焦「三五」規劃與橫琴合作區；同日郵電局開辦國家級數據安全專才培訓班（NSATP-DSM），強化關鍵基礎設施防護。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-11-16-p1",
+        "tag": "CTT 數據安全培訓",
+        "launch_date": "2026-11-16",
+        "title": "郵電局主辦國家級數據安全專才培訓班（NSATP-DSM），築牢本澳關鍵基建網安防線",
+        "highlights": [
+          "由郵電局主辦、澳門網絡創意發展協會承辦的「2026 年關鍵信息基礎設施安全保障能力暨註冊數據安全管理專業人員（NSATP-DSM）認證培訓班」於 11 月 16 至 20 日在澳門舉行。",
+          "培訓旨在提升本澳關鍵基礎設施營運者在數據安全管理與合規防護方面的實戰能力。"
+        ],
+        "impact": "澳門監管機構把國家級數據安全認證引入本地關鍵基建營運商，未來政企 ICT 項目對數據安全合規認證人員的門檻將持續提高。",
+        "source_name": "澳門郵電局 CTT",
+        "source_url": "https://telecommunications.ctt.gov.mo/zh/News/Details/4221"
+      },
+      {
+        "id": "2026-11-16-p2",
+        "tag": "施政報告 / 橫琴政策",
+        "launch_date": "2026-11-16",
+        "title": "行政長官岑浩輝發表《2027 年財政年度施政報告》，推進「三五」規劃與澳琴一體化",
+        "highlights": [
+          "行政長官岑浩輝於 2026 年 11 月 16 日發表任內第三份施政報告，聚焦「三五」規劃開局實施、「1+4」產業適度多元及深化橫琴粵澳深度合作區建設。",
+          "社會及業界重點關注行政審批數碼化改革、科創人才培育及澳琴跨境政務與醫療教育協同。"
+        ],
+        "impact": "新年度施政方針確立「1+4」高新科技與橫琴聯動為主軸，將牽動 2027 年政府電子政務與跨境數碼基建預算投放。",
+        "source_name": "澳門特區政府 / 維基百科紀錄",
+        "source_url": "https://zh.wikipedia.org/zh-mo/%E6%BE%B3%E9%96%80%E7%89%B9%E5%88%A5%E8%A1%8C%E6%94%BF%E5%8D%80%E6%94%BF%E5%BA%9C2027%E5%B9%B4%E8%B2%A1%E5%85%83%E5%B9%B4%E5%BA%A6%E6%96%BD%E6%94%BF%E5%A0%B1%E5%91%8A"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-17",
+    "daily_brief": "港澳大模型合規版圖現分歧：Google 於 2026 年向香港用戶開放 Gemini，Anthropic 則於 11 月 12 日正式生效地區新規明確限制身處香港人士使用 Claude。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [
+      {
+        "id": "2026-11-17-g1",
+        "tag": "港澳 AI 模型合規",
+        "launch_date": "2026-11-17",
+        "title": "香港 AI 地區限制分化：Google 開放 Gemini，Anthropic 新規明確封鎖香港使用 Claude",
+        "highlights": [
+          "Google 於 2026 年向香港用戶開放 Gemini 應用，為當地企業與個人提供合規國際大模型入口。",
+          "與此同時，Anthropic 釐清地區條款並於 2026 年 11 月 12 日生效，明確禁止任何身處香港人士透過任何渠道使用 Claude。"
+        ],
+        "impact": "港澳企業選型 AI 工具時面臨嚴峻的地緣合規風險，進一步推升本地私有化部署、國產大模型（如阿里雲、騰訊雲）及合規多模型閘道方案的需求。",
+        "source_name": "Hong Kong AI Podcast",
+        "source_url": "https://hongkongaipodcast.com/zh-Hant/blog/hk-ai-wall-november-2026"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-23",
+    "daily_brief": "第 73 屆澳門格蘭披治大賽車圓滿閉幕，4 天賽事總入場人次達 11.8 萬（按年升 1.9%），紀念品銷情理想，為 11 月傳統淡季注入強勁體育旅遊動能。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-11-23-p1",
+        "tag": "澳門大型盛事 / 體育旅遊",
+        "launch_date": "2026-11-23",
+        "title": "第 73 屆澳門格蘭披治大賽車閉幕，4 天錄 11.8 萬入場人次按年升 1.9%",
+        "highlights": [
+          "文化體育局公布第 73 屆澳門格蘭披治大賽車 4 天賽事共吸引 11.8 萬人次入場，較去年增長 1.9%，整體收益預計與往年相若。",
+          "賽事周邊紀念品銷情暢旺，顯示「旅遊＋體育」旗艦 IP 持續帶動海內外客流及品牌贊助投入。"
+        ],
+        "impact": "大賽車等國際級賽事保持穩定增長，帶動東望洋跑道沿線 5G 專網直播、媒體中心高頻寬專線及場地智慧安保需求。",
+        "source_name": "澳廣視 TDM / 澳門平台",
+        "source_url": "https://www.plataformamedia.com/zh-hant/2026/11/23/%E7%AC%AC73%E5%B1%86%E6%BE%B3%E9%96%80%E5%A4%A7%E8%B3%BD%E8%BB%8A%E9%96%89%E5%B9%95-%E5%9B%9B%E6%97%A5%E9%8C%8411-8%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%85%A5%E5%A0%B4%E6%8C%89%E5%B9%B4%E5%8D%871-9/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-24",
+    "daily_brief": "HKBN JOS 於澳門舉辦「Solution Day 2026」，聯手渠道夥伴向澳門政府與企業展示 AI 驅動軟件研發及企業 IT 運維方案。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-11-24-t1",
+        "company": "HKBN JOS（澳門）",
+        "company_code": "HKBN_JOS",
+        "group": "SI_ICT",
+        "change_type": "活動預告",
+        "title": "HKBN JOS 舉辦「澳門 Solution Day 2026」，攜手夥伴展示 AI 驅動 IT 運維方案",
+        "launch_date": "2026-11-24",
+        "channel": "企業活動 / 夥伴新聞稿",
+        "diff_note": "年度旗艦企業解決方案展示活動，聚焦 AI 軟件交付與 IT 運維",
+        "highlights": [
+          "HKBN JOS 在澳門舉辦 Solution Day 2026，邀請嘉為藍鯨（CanWay）等國際品牌及渠道夥伴 ACW 參展。",
+          "現場面向澳門及鄰近市場的政府及企業客戶，重點展示 AI 驅動的軟件研發交付與自動化 IT 運維方案。"
+        ],
+        "impact": "HKBN JOS 持續透過大型線下方案日綁定澳門政企 IT 決策者並引入內地/國際 AI 運維工具鏈，值得跟進其明年 Q1 落地項目。",
+        "price_mop": "",
+        "source_name": "嘉為藍鯨 CanWay 新聞",
+        "source_url": "https://www.canway.net/news/hkbn-jos-solution-day-2026-macao.html"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-25",
+    "daily_brief": "澳門經科局公布 2026 年 11 月批次《科技企業認證計劃》結果，HKBN JOS（澳門）及用友軟件（澳門）等本地核心 ICT 企業入列認證名單。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-11-25-t1",
+        "company": "HKBN JOS（澳門）",
+        "company_code": "HKBN_JOS",
+        "group": "SI_ICT",
+        "change_type": "動態",
+        "title": "HKBN JOS（澳門）獲澳門經科局《科技企業認證計劃》最新批次認證",
+        "launch_date": "2026-11-25",
+        "channel": "經科局官方公告",
+        "diff_note": "首次收錄基準線：入列經科局 2026 年 11 月 24 日批次認證科技企業名單",
+        "highlights": [
+          "經科局公布《科技企業認證計劃》最新名單，HKBN JOS（澳門）有限公司名列榜首，同批亦包括用友軟件（澳門）等企業。",
+          "取得官方科技企業認證有助提升其在澳門政府、金融及大型綜合渡假村 ICT 標案中的資質認可度。"
+        ],
+        "impact": "HKBN JOS 藉官方認證強化澳門本地化深耕部署，預期在企業系統整合、雲網安及大灣區跨境 IT 標案上將更積極搶單。",
+        "price_mop": "",
+        "source_name": "澳門經濟及科技發展局 DSEDT",
+        "source_url": "https://www.dsedt.gov.mo/pcet/docs/tc/notice_20261124_tc.pdf"
+      }
+    ],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-11-28",
+    "daily_brief": "2026 年橫琴粵澳深度合作區人工智能大賽暨第八屆粵港澳青少年機器人大賽於珠海開幕；同期香港 11 月爆發跨行業資料外洩浪潮，突顯供應鏈與雲端防護漏洞。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [
+      {
+        "id": "2026-11-28-g1",
+        "tag": "橫琴深合區 / AI 賽事",
+        "launch_date": "2026-11-28",
+        "title": "2026 橫琴深合區人工智能大賽暨第八屆粵港澳青少年機器人大賽開幕",
+        "highlights": [
+          "賽事於 11 月 28 日在珠海國際會展中心開幕，獲澳門大學、香港資優教育學苑及大灣區多地教育與科協部門支持。",
+          "活動深化粵港澳青少年 AI 與機器人科創交流，展現橫琴合作區打造大灣區科創人才高地的持續投入。"
+        ],
+        "impact": "橫琴與澳門高校及教育機構科創聯動日趨頻密，帶動跨境教育科技與算力教學資源需求。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1285533/"
+      },
+      {
+        "id": "2026-11-28-g2",
+        "tag": "香港網安警示",
+        "launch_date": "2026-11-28",
+        "title": "2026 年 11 月跨行業資料外洩浪潮警示香港及澳門企業檢視雲端與外判防線",
+        "highlights": [
+          "網安分析指 2026 年 11 月短短兩週內，軍方雲端、密碼管理器、企業軟件、保險公司、政府及中小企接連爆出資料外洩事故。",
+          "事件突顯攻擊面已全面擴展至第三方 SaaS 與密碼管理工具，企業不能僅依賴傳統邊界防火牆。"
+        ],
+        "impact": "港澳企業採購雲端協作與託管安全服務（MSSP/AI-SOC）的急迫性顯著上升。",
+        "source_name": "CC Concept HK",
+        "source_url": "https://www.ccconcepthk.com/zh-HK/post/recent-data-breaches-what-hong-kong-businesses-can-learn-from-november-2026"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-01",
+    "daily_brief": "澳門 11 月博彩毛收入 187.74 億澳門元（按年跌 11%、連跌六個月），首 11 月累計 2,275.7 億料達全年目標；和記電話 12 月 1 日正式終止 4G 服務；香港推 18 招強化網安。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-01-p1",
+        "tag": "CTT 電信監管",
+        "launch_date": "2026-12-01",
+        "title": "和記電話（澳門）12 月 1 日正式終止流動通訊服務，郵電局督促維持客服至 12 月 15 日",
+        "highlights": [
+          "和記電話（澳門）於 2026 年 12 月 1 日正式終止 4G 流動通訊網絡運作及服務，整體退場按計劃有序推進。",
+          "郵電局督促和記於終止服務後維持 1118 熱線及水坑尾門市運作至 12 月 15 日，專責處理未完成過渡用戶之查詢。"
+        ],
+        "impact": "澳門流動電信市場正式完成三強（CTM、CT、MTel 等生態）整合過渡，存量用戶轉網後的留存與 ARPU 經營成為關鍵。",
+        "source_name": "澳門郵電局 CTT",
+        "source_url": "https://www.ctt.gov.mo/News/Details/TEL/4223"
+      },
+      {
+        "id": "2026-12-01-p2",
+        "tag": "澳門宏觀數據 / 博彩毛收入",
+        "launch_date": "2026-12-01",
+        "title": "澳門 11 月賭收 187.74 億澳門元按年跌 11%（連跌六個月），首 11 月累計 2,275.7 億料達全年目標",
+        "highlights": [
+          "博監局公布 2026 年 11 月幸運博彩毛收入為 187.74 億澳門元（日均約 6.26 億），按月回落 13.4%、按年跌 11%，已是連續第六個月按年下跌（去年 11 月受全運會高基數影響）。",
+          "2026 年 1 至 11 月累計賭收達 2,275.70 億澳門元（按年升 0.5%、較 2024 年同期升 9%），當局料可穩達全年 2,360 億目標。"
+        ],
+        "impact": "賭收高基數下呈現連續按年回落，顯示澳門經濟正處於博彩增速放緩、需靠非博彩盛事與「1+4」產業補位的轉型壓力期。",
+        "source_name": "澳廣視 TDM / 澳門日報",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1267920"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-12-01-g1",
+        "tag": "香港網安 18 招 / 修例",
+        "launch_date": "2026-12-01",
+        "title": "香港推 18 招強化網安免費為中小企「AI 體檢」，今年黑客外洩事故飆逾倍",
+        "highlights": [
+          "香港私隱公署今年首 11 個月接獲 339 宗資料外洩通報（較去年同期 225 宗升逾五成），當中黑客入侵佔 165 宗按年升逾一倍，僅 10 月後新呈報已達 77 宗。",
+          "香港數字辦推出免費一次性 AI 保安掃描（擬 3 個月支援約 3,000 機構），政府並擬修訂《私隱條例》強制通報外洩及直接向第三方外判服務商施加行政罰款。"
+        ],
+        "impact": "大灣區對第三方 IT 外判商的網安法定問責大幅收緊，澳門 SI 與電信託管服務商承接政企合約時須強化合規與免責邊界。",
+        "source_name": "香港文匯報",
+        "source_url": "https://www.wenweipo.com/a/202612/01/AP6b0ddd8ae4b028ec019643dc.html"
+      }
+    ],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-03",
+    "daily_brief": "Deloitte 發布《TMT Predictions 2027》，預測 AI 網安支出明年飆升 45%–50%、企業 SaaS 併購潮逾千宗（4,650 億美元），並拆解電信商邊緣 AI 基建五層投資模式與變現挑戰。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [],
+    "gba_trends": [],
+    "global_tech": [
+      {
+        "id": "2026-12-03-w1",
+        "tag": "TMT 2027 趨勢",
+        "launch_date": "2026-12-03",
+        "title": "Deloitte TMT 2027 預測：企業 SaaS 併購料逾千宗達 4,650 億美元，AI 記憶體短缺延至 2028 年",
+        "highlights": [
+          "Deloitte 預測 AI 原生軟件與傳統 SaaS 巨頭博弈將催生逾 1,000 宗企業 SaaS 併購，總值約 4,650 億美元。",
+          "DRAM 記憶體供應緊絀將於 2027 年惡化並延續至 2028 年，整體記憶體市場要到 2029 年初才望逐步紓緩。"
+        ],
+        "impact": "SaaS 整合與記憶體長期缺貨將推高 2027–2028 年企業軟硬件採購與私有雲建置成本。",
+        "source_name": "Deloitte Insights",
+        "source_url": "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions.html"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "2026-12-03-l1",
+        "topic": "未來科技與電信變現｜Deloitte 邊緣 AI 基建分層",
+        "launch_date": "2026-12-03",
+        "title": "電信邊緣 AI 變現考驗：從低成本 AI for RAN 到百萬級 AI Grid 的五層投資路線圖",
+        "reading_min": 4,
+        "takeaways": [
+          "Deloitte《TMT Predictions 2027》指出，部分電信邊緣 AI 早期投入面臨變現緩慢風險，營運商需區分五種基建層級而非盲目重倉硬件。",
+          "五層成本結構差異巨大：AI for RAN 可純軟件升級（硬件升級每站數千美元）；AI on RAN 需每站數萬美元；AI and RAN 共享加速平台提升利用率；AI Grid 於數十至數百都會節點投入數百萬美元；On-premise AI 則集中於少數核心機房自用。",
+          "報告建議電信商優先選擇能直接改善網絡效率或綁定現有政企網安需求的項目，避免單純靠外部租用算力回本。"
+        ],
+        "apply_to_work": "評估公司 2027 年 AI 基建或邊緣節點投資案時，可套用 Deloitte 五層框架做資本開支分級審查，優先批出軟件化網絡優化與託管網安項目。",
+        "source_name": "Deloitte Center for TMT",
+        "source_url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/edge-ai-monetization.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "daily_brief": "旅遊局主辦「2026 澳門國際光影節」開幕，展期長達 37 天（至 2027 年 1 月 10 日），橫跨南灣、北區、NAPE 及 ZAPE 四大展區，全力拉動社區旅遊與夜間經濟。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-05-p1",
+        "tag": "澳門大型盛事 / 夜間經濟",
+        "launch_date": "2026-12-05",
+        "title": "「2026 澳門國際光影節」開幕，為期 37 天覆蓋四大社區展區促夜間經濟",
+        "highlights": [
+          "由旅遊局主辦、經科局及市政署等協辦的「2026 澳門國際光影節」於 12 月 5 日至 2027 年 1 月 10 日舉行，主題為「星光・蛻變澳門光影之旅」。",
+          "活動覆蓋南灣區、北區、新口岸新填海區（NAPE）及新口岸區（ZAPE）四大展區，並結合 18 枚互動印記打卡與社區商會聯動，引導客流進入舊區消費。"
+        ],
+        "impact": "政府刻意將跨年盛事客流引導至北區及新口岸等民生社區，為社區中小商戶電子支付、互動打卡系統及夜間人流熱力分析提供落地場景。",
+        "source_name": "澳門旅遊局 DST",
+        "source_url": "https://www.dst.gov.mo/zh-hant/about-us/press-release/02f8563ab6ae44939283b33db0d541ed.html"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-08",
+    "daily_brief": "文化體育局聯同六大博企公布「樂動濠江」澳門國際音樂文化嘉年華於澳門戶外表演區舉行，加上銀河娛樂呈獻回歸 27 周年音樂會，年底演藝盛事排期密集。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-08-p1",
+        "tag": "六大博企 / 演藝盛事",
+        "launch_date": "2026-12-08",
+        "title": "六大博企聯手文體局預告「樂動濠江」音樂嘉年華；銀娛呈獻回歸 27 周年音樂會",
+        "highlights": [
+          "新華澳報報道，文化體育局聯同銀娛、永利、金沙、美高梅、澳娛綜合及新濠六大博企，於澳門戶外表演區舉辦大型「樂動濠江」澳門國際音樂文化嘉年華。",
+          "同期銀河娛樂集團亦呈獻 12 月 19 日澳門文化中心回歸 27 周年音樂會《音樂與運動的對話》，展現博企持續加碼「演藝之都」與體育文化跨界活動。"
+        ],
+        "impact": "六大博企與政府合力做大年底戶外及場館演藝盛事，有助推高 12 月旅客留宿率及商企活動通訊配套需求。",
+        "source_name": "新華澳報 / 澳門樂團",
+        "source_url": "https://www.waou.com.mo/2026/12/08/%E6%BE%B3%E9%96%80%E5%9C%8B%E9%9A%9B%E9%9F%B3%E6%A8%82%E6%96%87%E5%8C%96%E5%98%89%E5%B9%B4%E8%8F%AF%E5%91%A8%E4%BA%94%E5%91%A8%E5%85%AD%E6%88%B6%E5%A4%96%E8%A1%A8%E6%BC%94%E5%8D%80%E8%88%89%E8%A1%8C/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-11",
+    "daily_brief": "澳門政府聯同六大博企合辦「樂動濠江」國際音樂文化嘉年華，展示年底非博彩盛事陣容；全球方面，Ericsson 宣布 AI-RAN 於逾 6 萬站點上線，美國 FCC 推進 7 GHz 頻譜拍賣提案。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-11-p1",
+        "tag": "六大博企 / 大型盛事",
+        "launch_date": "2026-12-11",
+        "title": "政府文化體育局聯同澳門六大博企合辦「樂動濠江」國際音樂文化嘉年華",
+        "highlights": [
+          "文化體育局聯同銀河娛樂、永利澳門、金沙中國、美高梅、澳娛綜合及新濠博亞六大綜合旅遊休閒企業，於澳門戶外表演區合辦「樂動濠江」澳門國際音樂文化嘉年華。",
+          "反映特區政府與六大博企正以大型戶外演藝盛事拉動年底旅遊及非博彩消費動能。"
+        ],
+        "impact": "大型戶外表演區與六大博企聯動盛事常態化，直接拉動活動場地 5G 高密度覆蓋、直播專線及智慧票務人流管理需求。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1288535/"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [
+      {
+        "id": "2026-12-11-w1",
+        "tag": "AI-RAN 商業落地",
+        "launch_date": "2026-12-11",
+        "title": "Ericsson 宣布 AI-RAN 已於全球逾 60,000 站點實網運行，涵蓋歐亞美及中東營運商",
+        "highlights": [
+          "Ericsson 正式發布新聞稿指出，其 AI-RAN 軟件已於多區域超過 60,000 個商業站點上線，與 AT&T、Verizon、T-Mobile、SoftBank、Singtel、SK Telecom 等多間營運商推進自治網絡與 AI 排程。",
+          "展現全球電信設備商正由 5G-A 向 6G 演進期間，全面以軟件化 AI 提升無線接入網效率。"
+        ],
+        "impact": "AI-RAN 已成全球一線電信營運商標配路線，未來澳門及大灣區 5G 網絡擴容與節能調優將更依賴軟件級 AI 升級。",
+        "source_name": "Ericsson Official Press Release",
+        "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions"
+      },
+      {
+        "id": "2026-12-11-w2",
+        "tag": "頻譜政策 / 7 GHz",
+        "launch_date": "2026-12-11",
+        "title": "美國 FCC 推進 7 GHz 頻段拍賣提案，NTIA 釋出 275 MHz 商用頻譜",
+        "highlights": [
+          "美國聯邦通訊委員會（FCC）宣布就 7 GHz 頻段拍賣提案展開表決準備，NTIA 確認可騰出 7.125–7.4 GHz 共 275 MHz 作商業用途。",
+          "7 GHz 中高頻段被視為 5G-A 及未來 6G 黃金容量頻段，成為全球電信監管機構爭奪焦點。"
+        ],
+        "impact": "全球 6G/5G-A 中頻段頻譜規劃提速，對亞太及澳門長遠流動通訊頻譜重耕與基站投資週期具前瞻參考意義。",
+        "source_name": "Broadband Breakfast",
+        "source_url": "https://broadbandbreakfast.com/fcc-to-vote-on-7-ghz-auction-proposal/"
+      }
+    ],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-14",
+    "daily_brief": "澳科大與澳門電訊成立量子通訊聯合研發中心並正式啟動澳門量子網試點，瞄準金融、醫療、政務及琴澳大灣區高敏感跨境數據加密連線。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-14-p1",
+        "tag": "澳門量子通訊 / 產研基建",
+        "launch_date": "2026-12-14",
+        "title": "澳科大與澳門電訊成立量子通訊聯合研發中心，正式啟動澳門量子網並規劃大灣區跨域連線",
+        "highlights": [
+          "澳門科技大學與澳門電訊推進產學研合作，成立量子通訊聯合研發中心並正式啟動澳門量子網，率先以試點模式建立澳科大科研數據安全加密連線。",
+          "量子加密技術旨在防禦黑客竊取、篡改資訊及 AI 攻擊，未來計劃把試點擴展至智慧金融、醫療、政務、公共基礎設施及教育領域。",
+          "項目長遠目標打造琴澳及大灣區跨域量子通訊連線，保障跨境金融及高敏感價值數據安全流通。"
+        ],
+        "impact": "澳門正式邁入量子安全通訊基建試點階段，配合大灣區跨境數據合規趨勢，高安全等級專線將成為政企、銀行及科研機構的新世代基建標準。",
+        "source_name": "澳廣視 TDM",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1272720?category=all&isvideo=false"
+      }
+    ],
+    "gba_trends": [],
+    "global_tech": [],
+    "deep_learn": []
+  },
+  {
+    "date": "2026-12-15",
+    "daily_brief": "中央經濟工作會議定調 2027 年續行積極財政與適度寬鬆貨幣（2026 GDP 料增 4.6%）；香港駐港公司與初創數目齊創新高；澳門「商社通」增兩項援助線上申請、新城 A 區天橋開標，大摩警示博企 2027 現金流受壓；全球 Ericsson AI-RAN 破 6 萬站點。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-15-p1",
+        "tag": "經科局 / 電子政務",
+        "launch_date": "2026-12-15",
+        "title": "經科局「商社通」新增中小企業援助及青年創業援助兩項網上申請服務",
+        "highlights": [
+          "澳門經濟及科技發展局持續擴展「商社通」電子政務功能，新增「中小企業援助計劃」及「青年創業援助計劃」全流程線上申請。",
+          "措施旨在簡化中小企及創業青年申辦手續，提升本澳營商環境與公共服務數碼化效率。"
+        ],
+        "impact": "澳門政務平台「商社通」功能持續加密，反映政府數碼化與中小企無紙化進程提速，有助帶動中小企對基礎雲端辦公與寬頻數碼化配套需求。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/15/c633766.html"
+      },
+      {
+        "id": "2026-12-15-p2",
+        "tag": "澳門媒體評論 / AI 落地",
+        "launch_date": "2026-12-15",
+        "title": "澳門日報專題：2026 年 AI 進入「交付時代」，競爭重心由模型展示轉向系統級落地",
+        "highlights": [
+          "澳門日報評論指出，2026 年 AI 產業已跨越純粹展示模型參數的階段，全面進入講求「可運行能力」與實幹交付的系統級落地時代。",
+          "市場主流獲獎軟硬件均強調直接替用戶處理實際事務，顯示企業與消費者採購決策更看重可量化的效率交付。"
+        ],
+        "impact": "澳門本地輿論與企業客戶對 AI 的期待已由「概念嘗鮮」轉向「實際業務交付」，ICT 供應商推銷方案時須突出落地案例與 ROI。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/content/202612/15/c633943.html"
+      },
+      {
+        "id": "2026-12-15-p3",
+        "tag": "新城 A 區基建",
+        "launch_date": "2026-12-15",
+        "title": "公共建設局就新城 A 區連接 A3 至 B1 地段行人天橋建造工程公開開標",
+        "highlights": [
+          "澳門公共建設局於 12 月 15 日就新城 A 區連接 A3 地段至 B1 地段綠化區行人天橋建造工程進行公開開標。",
+          "反映新城 A 區配套交通與社區基建正按節奏加速推進，迎接後續經屋及人口遷入潮。"
+        ],
+        "impact": "新城 A 區工程與入伙進度加快，為澳門固網光纖、5G 室外覆蓋及智慧社區系統帶來持續增量市場。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1289053/"
+      },
+      {
+        "id": "2026-12-15-p4",
+        "tag": "六大博企 / 投行報告",
+        "launch_date": "2026-12-15",
+        "title": "摩根士丹利警示澳門博彩承批商 2027 年股息率受壓，EBITDA 及自由現金流回落",
+        "highlights": [
+          "摩根士丹利發表最新報告警示，受博彩收入增速放緩及營運成本影響，澳門六大博彩承批商 2027 年股息收益率將面對壓力，EBITDA 及自由現金流呈回落態勢。",
+          "同日業界亦關注澳門訪客量雖較 2025 年提早 26 天突破 4,000 萬人次，但旅客消費轉趨理性令博企盈利彈性收窄。"
+        ],
+        "impact": "六大博企若面臨現金流與利潤率壓力，2027 年在 IT／電信與非博彩投資上將更強調降本增效與精準 ROI。",
+        "source_name": "亞博匯 IAG",
+        "source_url": "https://zh.asgam.com/2026/11/05/macau-headwinds-see-melco-ggr-fall-to-us9-million-loss-in-3q26-on-10-decline-in-ggr-to-us1-17-billion-zh/"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-12-15-g1",
+        "tag": "大灣區 AI 生態 / 算力",
+        "launch_date": "2026-12-15",
+        "title": "2026 大灣區 AI 應用生態×數字基礎設施大會舉行，香港推進「AI 產業化、產業 AI 化」",
+        "highlights": [
+          "香港創科及工業局常任秘書長蔡傑銘於 12 月 15 日大會致辭指出，數據與智能算力是 AI 規模化應用的兩大基石，香港正對接國家「十五五」規劃深化「人工智能+」行動。",
+          "香港已成立「AI+與產業發展策略委員會」（初期聚焦生命健康與具身智能），金融業「生成式 AI 沙盒++」及醫療多模態大模型已陸續落地，並推進河套香港園區跨境協同。"
+        ],
+        "impact": "大灣區正以「數據互聯＋智能算力＋行業沙盒」加速 AI 商業化，澳門金融及醫療等行業可借鏡香港沙盒與跨境數據協同模式。",
+        "source_name": "香港特區政府新聞公報",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500312.htm"
+      },
+      {
+        "id": "2026-12-15-g2",
+        "tag": "橫琴科創 / 粵港澳 AI",
+        "launch_date": "2026-12-15",
+        "title": "橫琴深合區人工智能與粵港澳青少年機器人大賽吸近 5.2 萬人選拔，澳門近 800 人參賽創新高",
+        "highlights": [
+          "賽事於珠海國際會展中心開幕，吸引全球 7 個國家和地區近 5.2 萬人參與選拔，涵蓋 AI 編程、機器人項目及創意展示等六大板塊。",
+          "澳門共有 27 間學校及機構近 800 人參賽，人數創歷屆新高，展現澳琴科創教育與 AI 普及度顯著提升。"
+        ],
+        "impact": "澳琴兩地 AI 教育與大型科創活動升溫，有利於長期培育本地科技人才庫，並為教育界雲端算力與 AI 教學平台帶來商機。",
+        "source_name": "澳廣視 TDM",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1266798?lang=zh-han&isvideo=false&shortvideo=0"
+      },
+      {
+        "id": "2026-12-15-g3",
+        "tag": "內地宏觀 / 中央經濟工作會議",
+        "launch_date": "2026-12-15",
+        "title": "2026 中央經濟工作會議定調 2027 年續行適度寬鬆貨幣，深入整治「內卷式」競爭",
+        "highlights": [
+          "中央經濟工作會議（12 月 9–10 日召開）預期 2026 年中國經濟增長約 4.6%（人均 GDP 破 10 萬元）、新動能貢獻率逾 40%、前 11 月貨物貿易增 20.8%。",
+          "會議部署 2027 年實施更積極財政政策及連續第三年「適度寬鬆」貨幣政策（靈活降準降息），將擴大內需擺在突出位置，並提出整治「內卷式」惡性壓價、治理大企拖欠中小企賬款及監測人工智能對就業影響。"
+        ],
+        "impact": "內地 2027 年延續寬鬆貨幣與促消費基調有助支撐訪澳客流與大灣區企業融資環境，整治內卷亦利好優質 ICT 服務商擺脫純低價競標。",
+        "source_name": "人民日報 / 新華社",
+        "source_url": "https://cpc.people.com.cn/BIG5/n1/2026/1215/c64387-40851579.html"
+      },
+      {
+        "id": "2026-12-15-g4",
+        "tag": "香港商業數據 / 初創",
+        "launch_date": "2026-12-15",
+        "title": "香港 2026 年駐港公司總僱員達 52.2 萬人、初創升 8% 至 5,654 間齊創新高",
+        "highlights": [
+          "香港特區政府公布最新調查，內地駐港公司達 3,530 間居首（其次為美 1,640 間、日 1,550 間、英 780 間、星 680 間），所有駐港公司總僱用人數達 52.2 萬人（按年升約 3%）。",
+          "香港初創企業按年升 8% 至 5,654 間歷史新高（五年增 42%，僱員逾 2 萬人），當中金融科技（685 間）及資訊電腦科技（473 間）佔比最多。"
+        ],
+        "impact": "外資與內地出海企業加速落戶香港，帶動港澳及大灣區跨境專線、企業雲網及金融科技合作需求。",
+        "source_name": "香港政府新聞網",
+        "source_url": "https://www.news.gov.hk/chi/2026/12/20261215/20261215_101523_055.html"
+      }
+    ],
+    "global_tech": [
+      {
+        "id": "2026-12-15-w1",
+        "tag": "AI-RAN 商用規模",
+        "launch_date": "2026-12-15",
+        "title": "Ericsson 宣布 AI-RAN 軟件已於全球逾 6 萬商業站點上線，BT 實測吞吐量升 26%",
+        "highlights": [
+          "Ericsson 公布其 AI-in-RAN 軟件已在北美、歐洲、亞洲及中東超過 60,000 個商業 5G 站點正式運作，無須更換現有基站硬件即可見效。",
+          "營運商實測數據亮眼：日本 SoftBank 錄得約 10% 平均頻譜效率提升，英國 BT 則錄得高達 26% 的平均吞吐量增長。"
+        ],
+        "impact": "在現有 5G 網絡透過純軟件導入 AI 調度即可顯著提升頻譜效率與吞吐量，證明 AI-RAN 已從概念驗證邁向低資本開支的實質商用階段。",
+        "source_name": "RCR Wireless / Ericsson",
+        "source_url": "https://rcrwireless.com/20261214/ai/ericsson-ai-ran-commercial-sites"
+      },
+      {
+        "id": "2026-12-15-w2",
+        "tag": "抗量子加密 / 光纖傳輸",
+        "launch_date": "2026-12-15",
+        "title": "英國 BT 採用 Ciena 設備完成 510 公里光纖抗量子加密測試，提前防禦量子計算攻擊",
+        "highlights": [
+          "英國電訊商 BT 宣布在長達 510 公里的光纖骨幹網路由上，成功運用 Ciena 設備測試抗量子加密技術（Quantum-Resistant Encryption）。",
+          "方案旨在回應英國國家網絡安全中心（NCSC）呼籲，防範未來量子電腦破解現有密鑰及「先竊取、後解密」的長線數據安全威脅。"
+        ],
+        "impact": "與澳門電訊及澳科大剛啟動的澳門量子通訊網試點互相呼應，抗量子加密正成為高敏感金融、政務及跨境專線的下一代差異化賣點。",
+        "source_name": "Broadband Breakfast",
+        "source_url": "https://broadbandbreakfast.com/bt-trials-quantum-resistant-encryption-on-510-kilometer-fiber-route/"
+      },
+      {
+        "id": "2026-12-15-w3",
+        "tag": "衛星直連 / 數據中心算力",
+        "launch_date": "2026-12-15",
+        "title": "美國 FCC 批准 80 億美元 Rocket Lab–Iridium 交易；數據中心記憶體漲價推升零件營收飆 202%",
+        "highlights": [
+          "FCC 批准 Rocket Lab 以 80 億美元收購 Iridium，Iridium 的手機直連（Direct-to-Device）衛星頻譜將讓火箭發射商垂直整合自有衛星通訊服務。",
+          "同日 Dell'Oro 報告指記憶體與儲存價格攀升推動第三季數據中心零件營收大增 202%，退休基金 APG 亦注資 6 億美元支持 Digital Realty 逾 350MW 數據中心組合。"
+        ],
+        "impact": "低軌衛星直連整合加速，而數據中心記憶體與基建成本暴漲，將直接影響 2027 年全球雲端服務與企業伺服器採購報價。",
+        "source_name": "Broadband Breakfast",
+        "source_url": "https://broadbandbreakfast.com/"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "2026-12-15-l1",
+        "topic": "公司管理與統計數據｜企業 AI ROI 與管治鴻溝",
+        "launch_date": "2026-12-15",
+        "title": "企業 AI 採用與變現真相：88% 機構已用 AI 但僅 37% 見 EBIT 貢獻，管治成熟度成勝負分水嶺",
+        "reading_min": 4,
+        "takeaways": [
+          "綜合 Stanford HAI 與 McKinsey 2026 數據，88% 受訪機構已使用 AI 且 80% 員工自覺個人生產力提升，但僅 37% 企業看到實質 EBIT 財務貢獻（僅約 6% 貢獻達 5% 以上），主因是僅 12% 機構持續衡量 AI 成本效益（KPMG Q3）。",
+          "AI 管治風險急升：Deloitte 與 IBM 數據顯示，僅五分之一（20%）企業對自主 AI 智能體具備成熟管治模型，而曾發生 AI 相關資料外洩的機構中，高達 63% 缺乏或仍在制訂 AI 管治政策，逾 50% 企業甚至沒有完整的生產環境 AI 系統清單。",
+          "73% 企業高層將數據私隱與安全列為首要 AI 風險，Gartner 預計 2026 年 AI 管治支出達 4.92 億美元並於 2030 年突破 10 億美元（年複合增長率 36%）。"
+        ],
+        "apply_to_work": "推動公司內部 AI 工作小組或商業化落地時，不應只追蹤「使用率」，而應建立「AI 資產清單＋數據權限分級＋單項流程成本/產出 KPI」，並優先重塑核心工作流而非僅堆疊工具。",
+        "source_name": "Prefactor / ArticSledge (綜合 McKinsey、Deloitte、Gartner、KPMG 2026 統計)",
+        "source_url": "https://prefactor.tech/learn/ai-governance-compliance-statistics"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
-    "daily_brief": "今日基準版上線：騰訊雲聯手 CPTTM 推出 WorkBuddy AI 認證課迅速滿額並加開 1 月班；天網聯手 Nyxlab 共建澳門 AI-SOC；郵電局更新電信範圍搬遷及和記退場監督安排，全球電信界則加速將本地機房轉型為邊緣 AI 算力節點。",
-    "alert_count": "5",
+    "daily_brief": "今日重點更新：騰訊雲×CPTTM WorkBuddy AI 認證課爆滿並加開 1 月班、天網聯手 Nyxlab 共建澳門 AI-SOC；保安司長陳子勁強調以科技賦能智慧通關與反電訊詐騙；香港網安威脅情報按年升 17% 並擬修例罰款外判商，Deloitte 預測 2027 年 AI 網安支出將飆升 45%–50%。",
+    "alert_count": "6",
     "telecom_ict": [
       {
         "id": "2026-12-16-t1",
@@ -75,7 +1260,7 @@
         "channel": "官方網站",
         "diff_note": "建立首次監察基準線：5G 帶機月費 MOP 138 起；三地通 30GB 共享數據 MOP 198（24 個月合約）",
         "highlights": [
-          "主打「一卡跨三地」澳珠跨境、琴澳生活與灣區通勤場景，5G 帶機計劃月費 MOP 138 起（24 個月合約）。",
+          "主打「一卡跨三地」澳珠跨境、琴澳生活與灣式通勤場景，5G 帶機計劃月費 MOP 138 起（24 個月合約）。",
           "三地通帶機 5G 計劃參考價 MOP 198，包 30GB 三地共享數據及 500 分鐘三地通話。",
           "後續 Gemini 每日 Deep Search 將以此作為基準線，追蹤任何減價、加量或新春／聖誕限定新 Plan。"
         ],
@@ -103,6 +1288,26 @@
         "price_mop": "",
         "source_name": "JobsCall / 經科局認證名單",
         "source_url": "https://www.boardware.com/"
+      },
+      {
+        "id": "2026-12-16-t6",
+        "company": "CMHK（澳門／跨境／企業向）",
+        "company_code": "CMHK",
+        "group": "Telecom",
+        "change_type": "動態",
+        "title": "CMHK 5G 中國內地及澳門 3 日數據卡推雙倍流量優惠至年底，建立跨境預付基準線",
+        "launch_date": "2026-12-16",
+        "channel": "官方網站",
+        "diff_note": "建立首次監察基準線：5G 中國內地及澳門 3 日儲值卡（原 3GB 共用，期後限速 512Kbps）新激活享雙倍數據優惠至 2026/12/31",
+        "highlights": [
+          "CMHK 官網「5G 中國內地及澳門 3 日數據卡」推出新激活雙倍數據量優惠，推廣期至 2026 年 12 月 31 日，支援數據共享及內地 5G 網絡。",
+          "條款列明自 2026 年 6 月 17 日起全線儲值卡不支持在中國內地激活，須於香港或非內地漫遊地啟用。",
+          "後續將以此與其 5.5G 灣區月費作為基準線，追蹤任何跨境數據加量或減價異動。"
+        ],
+        "impact": "CMHK 於年底旅遊及商務旺季以「雙倍流量」搶佔港澳跨境短期數據客群，反映大灣區漫遊預付卡價格與流量競爭持續升溫。",
+        "price_mop": "",
+        "source_name": "中國移動香港官網",
+        "source_url": "https://www.hk.chinamobile.com/tc/home/prepaid-card/detail?commodityId=21202408071821080717823184896&commodityType=604&commodityName=5G%20%E4%B8%AD%E5%9C%8B%E5%85%A7%E5%9C%B0%E5%8F%8A%E6%BE%B3%E9%96%803%E6%97%A5%E6%95%B8%E6%93%9A%E5%8D%A1"
       }
     ],
     "macau_policy": [
@@ -129,6 +1334,19 @@
         "impact": "掌握經科局認證名單變動，可提早識別在澳門冒起的新進 ICT／雲服務對手。",
         "source_name": "澳門經濟及科技發展局",
         "source_url": "https://www.dsedt.gov.mo/pcet/zh-hant/ent_detail.jsp?id=12"
+      },
+      {
+        "id": "2026-12-16-p3",
+        "tag": "保安司 / 智慧通關與反詐",
+        "launch_date": "2026-12-16",
+        "title": "保安司長陳子勁：以科技賦能精準預警，推進智慧通關與防範電訊網絡詐騙",
+        "highlights": [
+          "保安司司長陳子勁於 12 月 16 日接受澳廣視專訪，強調將在極端天氣民防調度、防範電訊網絡詐騙及推進智慧通關方面尋求更大突破。",
+          "當局明確提出以科技賦能前瞻研判與精準預警，讓安全工作做到「治未病」，提前消除各類風險隱患。"
+        ],
+        "impact": "澳門保安體系持續加碼智慧通關、反電訊詐騙與應急預警系統建設，對本地電信商的反詐協作機制及政企 AI 安防標案帶來直接需求。",
+        "source_name": "澳廣視 TDM",
+        "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1273359?category=all&isvideo=false"
       }
     ],
     "gba_trends": [
@@ -155,6 +1373,32 @@
         "impact": "內地與香港母公司已將 5G-A 與 AI 通話／翻譯功能商品化，值得觀察 CT（澳門）與 CMHK 幾時將同類增值包引入澳門市場。",
         "source_name": "中國電信集團 / CMHK 官網",
         "source_url": "https://www.hk.chinamobile.com/tc/home/plan"
+      },
+      {
+        "id": "2026-12-16-g3",
+        "tag": "香港網安法規 / AI 掃描",
+        "launch_date": "2026-12-16",
+        "title": "香港網安威脅情報按年升 17%，政府推 18 招強化網安並擬修例罰款第三方服務商",
+        "highlights": [
+          "香港政務司副司長卓永興披露，警方今年 1 至 11 月處理約 3,628 萬項全球網絡威脅情報，其中針對香港約 167 萬項（按年升 17%）；政府免費 AI 保安掃描已接逾 650 宗申請。",
+          "香港數字辦明年上半年推「網絡安全防禦計劃」並要求政府 IT 承辦商參加攻防演練，表現擬納入日後甄選評審；12 月 21 日將就修訂《私隱條例》（含強制外洩通報及向第三方資料處理者罰款）諮詢立法會。"
+        ],
+        "impact": "香港把攻防演練納入 IT 承辦商評審並擬將外判商納入行政罰款範圍，對澳門政府及綜合渡假村未來的 ICT 招標合規條款與網安託管需求具高度風向標意義。",
+        "source_name": "澳門日報 / 香港文匯報",
+        "source_url": "https://www.macaodaily.com/content/202612/16/c634218.html"
+      },
+      {
+        "id": "2026-12-16-g4",
+        "tag": "橫琴芯片 / 灣區交流",
+        "launch_date": "2026-12-16",
+        "title": "珠海凌煙閣芯片攜手澳琴機構舉辦大灣區青年橫琴科技交流",
+        "highlights": [
+          "由珠海凌煙閣芯片科技主辦、橫琴逸神妙科技及澳門機構協辦的「大灣區青年橫琴交流學習之旅」舉行，深化澳琴芯片與科技人才互動。",
+          "活動反映橫琴集成電路與科創企業持續對接澳門青年及本地生態，加速澳琴科技產業協同。"
+        ],
+        "impact": "橫琴集成電路與科創企業落地加快，帶動澳琴兩地企業跨境專線、研發雲端協作及園區 ICT 基建長線需求。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/content/202612/16/c634264.html"
       }
     ],
     "global_tech": [
@@ -181,6 +1425,19 @@
         "impact": "消費者對「純硬件 AI 噱頭」趨於理性，但隨身語音／視覺 AI 穿戴設備增長迅猛，海外電信商已開始提前佈局 AI 眼鏡合約捆綁銷售。",
         "source_name": "Business Standard / Omdia",
         "source_url": "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html"
+      },
+      {
+        "id": "2026-12-16-w3",
+        "tag": "全球網安立法 / AI 攻擊",
+        "launch_date": "2026-12-16",
+        "title": "法國國民議會通過新網安法案，因應 AI 網攻將嚴格合規範圍由 500 家擴至逾 1.5 萬家機構",
+        "highlights": [
+          "法國國民議會於 12 月 15 日通過立法，因應近期 AI 驅動網絡攻擊，將國家級嚴格網絡韌性義務由約 500 家實體擴大至超過 15,000 家企業與地方機構。",
+          "標誌歐洲正把強制網安合規由少數關鍵基建營運商，全面下沉至中型企業與地方公共部門。"
+        ],
+        "impact": "全球監管機構因 AI 攻擊而大幅擴大強制網安覆蓋面，將直接推升託管式 AI-SOC 與合規審計的企業級剛性開支。",
+        "source_name": "The News International",
+        "source_url": "https://www.thenews.com.pk/latest/1427845-france-passes-cybersecurity-bill-covering-15000-organizations-after-ai-hacking-attempts"
       }
     ],
     "deep_learn": [
@@ -211,6 +1468,21 @@
         "apply_to_work": "分析澳門本地營運商或企業 ICT 方案時，可從「機房/專線資產 × 企業 AI 託管」嘅角度切入，而不止比較純頻寬單價。",
         "source_name": "TelecomTV Weekly Analysis",
         "source_url": "https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-5-11-dec-2026-56872/"
+      },
+      {
+        "id": "2026-12-16-l3",
+        "topic": "市場監測｜Deloitte TMT 2027 預測：AI 網安與電信邊緣算力",
+        "launch_date": "2026-12-16",
+        "title": "Deloitte TMT 2027 深度拆解：AI 網安支出將飆升 45%–50%，電信邊緣 AI 投資的五種分層模式",
+        "reading_min": 4,
+        "takeaways": [
+          "Deloitte《TMT Predictions 2027》預測，2027 年全球 AI 賦能網絡安全解決方案支出將按年大增 45%–50%，增速為整體網安市場約 4 倍，預算正由單點工具轉向整合平台、自動化響應與託管服務。",
+          "報告將電信商邊緣 AI 基建劃分為五層：AI for RAN（軟件升級成本極低，硬件每站數千美元）、AI on RAN（每站數萬美元，兼顧低延遲算力）、AI and RAN（共享加速平台）、AI Grid（數百萬美元部署於都會節點）及 On-premise AI。",
+          "供應鏈方面，Deloitte 警告 AI 記憶體晶片（尤其 DRAM）短缺將於 2027 年加劇並持續至 2028 年，企業規劃伺服器與 AI 基建須提早鎖定產能與預算。"
+        ],
+        "apply_to_work": "規劃 2027 年澳門政企 ICT 產品線與資本開支時，應優先聚焦「託管式 AI 網安服務」及低成本軟件化 AI for RAN 優化，對重資產邊緣算力機櫃須嚴控 ROI 並防範記憶體漲價推高設備成本。",
+        "source_name": "Deloitte Center for TMT (TMT Predictions 2027)",
+        "source_url": "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions.html"
       }
     ]
   }
