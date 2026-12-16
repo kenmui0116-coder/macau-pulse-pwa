@@ -49,6 +49,8 @@ const appState = {
   searchQuery: "",
   openNoteIds: new Set(),
   modalItem: null,
+  editingItem: null,
+  liveSyncAt: "",
   local: loadLocalState()
 };
 
@@ -59,7 +61,9 @@ function loadLocalState() {
     notes: {},
     customItems: {},
     fbCheckedByDate: {},
-    customFbUrls: {}
+    customFbUrls: {},
+    webAppUrl: "",
+    webAppToken: ""
   };
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -76,6 +80,117 @@ function saveLocalState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.local));
   } catch {
     showToast("本機儲存空間不足，請先匯出備份");
+  }
+}
+
+function isWebAppConnected() {
+  return Boolean(appState.local.webAppUrl && appState.local.webAppToken);
+}
+
+async function callWebAppApi(action, payload = {}, method = "POST") {
+  if (!isWebAppConnected()) {
+    throw new Error("尚未連接 Google Apps Script Web App");
+  }
+  const baseUrl = appState.local.webAppUrl.trim();
+  const token = appState.local.webAppToken.trim();
+
+  let res;
+  if (method === "GET") {
+    const u = new URL(baseUrl);
+    u.searchParams.set("action", action);
+    u.searchParams.set("token", token);
+    res = await fetch(u.toString(), { method: "GET", redirect: "follow" });
+  } else {
+    // Use text/plain to avoid CORS preflight OPTIONS request on Apps Script
+    res = await fetch(baseUrl, {
+      method: "POST",
+      redirect: "follow",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ action, token, ...payload })
+    });
+  }
+
+  if (!res.ok) {
+    throw new Error(`Web App HTTP ${res.status}`);
+  }
+  const data = await res.json();
+  if (!data || data.ok === false) {
+    throw new Error(data?.error || "Web App 回傳錯誤");
+  }
+  return data;
+}
+
+let cloudSyncTimer = null;
+function schedulePrivateStateSync() {
+  if (!isWebAppConnected()) return;
+  clearTimeout(cloudSyncTimer);
+  cloudSyncTimer = setTimeout(() => {
+    syncPrivateStateToCloud(false).catch(() => {});
+  }, 700);
+}
+
+async function syncPrivateStateToCloud(showMessage = true) {
+  if (!isWebAppConnected()) return;
+  await callWebAppApi("savePrivateState", {
+    privateState: {
+      __replace: true,
+      statuses: appState.local.statuses,
+      notes: appState.local.notes,
+      fbCheckedByDate: appState.local.fbCheckedByDate,
+      customFbUrls: appState.local.customFbUrls
+    }
+  });
+  if (showMessage) showToast("已同步閱讀狀態與備註至私人雲端表");
+}
+
+async function pullLiveFromWebApp({ silent = false } = {}) {
+  const data = await callWebAppApi("getAll", {}, "GET");
+  if (Array.isArray(data.briefings) && data.briefings.length > 0) {
+    appState.briefings = data.briefings;
+    if (!appState.briefings.some((b) => b.date === appState.currentDate)) {
+      const sortedDesc = [...appState.briefings].sort((a, b) => b.date.localeCompare(a.date));
+      appState.currentDate = sortedDesc[0]?.date || "";
+    }
+  }
+  if (data.privateState) {
+    appState.local.statuses = { ...(data.privateState.statuses || {}), ...appState.local.statuses };
+    appState.local.notes = { ...(data.privateState.notes || {}), ...appState.local.notes };
+    appState.local.fbCheckedByDate = { ...(data.privateState.fbCheckedByDate || {}), ...appState.local.fbCheckedByDate };
+    appState.local.customFbUrls = { ...(data.privateState.customFbUrls || {}), ...appState.local.customFbUrls };
+    saveLocalState();
+  }
+  appState.liveSyncAt = new Date().toLocaleTimeString("zh-HK", { hour12: false, hour: "2-digit", minute: "2-digit" });
+  updateWebAppUI();
+  renderAll();
+  if (!silent) showToast(`已從 Google Sheet 即時同步最新資料（${appState.liveSyncAt}）`);
+}
+
+function updateWebAppUI() {
+  const openBtn = document.getElementById("openWebAppBtn");
+  const pullBtn = document.getElementById("livePullBtn");
+  const statusText = document.getElementById("webAppStatusText");
+  const openStandalone = document.getElementById("waOpenStandaloneLink");
+  const connected = isWebAppConnected();
+
+  if (openBtn) {
+    openBtn.textContent = connected ? "Web App 已連線" : "雲端 Web App";
+    openBtn.classList.toggle("btn-connected", connected);
+  }
+  if (pullBtn) {
+    pullBtn.classList.toggle("hidden", !connected);
+  }
+  if (statusText) {
+    statusText.textContent = connected
+      ? `已連線至 Google Apps Script Web App${appState.liveSyncAt ? `（最近即時拉取：${appState.liveSyncAt}）` : ""}`
+      : "尚未連線（目前使用 09:15 / 17:00 自動同步靜態資料 + 本機儲存）";
+  }
+  if (openStandalone) {
+    if (connected) {
+      openStandalone.href = appState.local.webAppUrl;
+      openStandalone.style.display = "inline-flex";
+    } else {
+      openStandalone.style.display = "none";
+    }
   }
 }
 
@@ -172,6 +287,7 @@ function setItemStatus(id, status) {
     appState.local.statuses[id] = status;
   }
   saveLocalState();
+  schedulePrivateStateSync();
   renderAll();
 }
 
@@ -282,6 +398,10 @@ function renderCard(item) {
     ? `<button type="button" class="btn btn-ghost btn-sm" data-action="delete-custom" data-id="${escapeHtml(item.id)}" title="刪除此筆本機快記">刪除</button>`
     : "";
 
+  const editSheetBtn = isWebAppConnected() && !item.isCustom
+    ? `<button type="button" class="btn btn-sm" data-action="edit-item" data-id="${escapeHtml(item.id)}">編輯 Sheet</button>`
+    : "";
+
   return `
     <article class="card status-${status}" data-card-id="${escapeHtml(item.id)}">
       <div class="card-meta">
@@ -302,6 +422,7 @@ function renderCard(item) {
           <button type="button" class="btn btn-sm" data-action="toggle-note" data-id="${escapeHtml(item.id)}">${noteText ? "備註 ✓" : "加備註"}</button>
           <button type="button" class="btn btn-sm" data-action="open-report" data-id="${escapeHtml(item.id)}">生成匯報</button>
           <button type="button" class="btn btn-sm" data-action="dl-xlsx" data-id="${escapeHtml(item.id)}">.xlsx</button>
+          ${editSheetBtn}
           ${customDeleteBtn}
           ${item.source_url ? `<a class="source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.source_name || "原文")} ↗</a>` : ""}
         </div>
@@ -521,11 +642,28 @@ function openReportModal(item) {
   document.getElementById("reportModal").classList.add("open");
 }
 
+function openEditModal(item) {
+  appState.editingItem = item;
+  document.getElementById("eiCompany").value = item.company || item.tag || item.topic || "";
+  document.getElementById("eiChangeType").value = item.change_type || "動態";
+  document.getElementById("eiTitle").value = item.title || "";
+  document.getElementById("eiPrice").value = item.price_mop || "";
+  document.getElementById("eiChannel").value = item.channel || item.source_name || "";
+  document.getElementById("eiDiff").value = item.diff_note || "";
+  document.getElementById("eiHighlights").value = (item.highlights || item.takeaways || []).join("\n");
+  document.getElementById("eiImpact").value = item.impact || item.apply_to_work || "";
+  document.getElementById("eiUrl").value = item.source_url || "";
+  document.getElementById("backdrop").classList.add("open");
+  document.getElementById("editItemModal").classList.add("open");
+}
+
 function closeAllOverlays() {
   document.getElementById("backdrop").classList.remove("open");
   document.getElementById("watchlistDrawer").classList.remove("open");
   document.getElementById("reportModal").classList.remove("open");
   document.getElementById("backupModal").classList.remove("open");
+  document.getElementById("webAppModal").classList.remove("open");
+  document.getElementById("editItemModal").classList.remove("open");
 }
 
 // --- Watchlist Drawer ---
@@ -657,6 +795,8 @@ function bindEvents() {
       renderAll();
     } else if (action === "open-report" && item) {
       openReportModal(item);
+    } else if (action === "edit-item" && item) {
+      openEditModal(item);
     } else if (action === "dl-xlsx" && item) {
       exportSingleIntelXlsx(item, {
         briefingDate: appState.currentDate,
@@ -679,6 +819,7 @@ function bindEvents() {
     if (ta.value.trim()) appState.local.notes[id] = ta.value;
     else delete appState.local.notes[id];
     saveLocalState();
+    schedulePrivateStateSync();
   });
 
   // Batch Excel Export
@@ -711,7 +852,141 @@ function bindEvents() {
   document.getElementById("closeWatchlistBtn").addEventListener("click", closeAllOverlays);
   document.getElementById("closeReportBtn").addEventListener("click", closeAllOverlays);
   document.getElementById("closeBackupBtn").addEventListener("click", closeAllOverlays);
+  document.getElementById("closeWebAppBtn").addEventListener("click", closeAllOverlays);
+  document.getElementById("closeEditItemBtn").addEventListener("click", closeAllOverlays);
   document.getElementById("backdrop").addEventListener("click", closeAllOverlays);
+
+  // Web App Connection Modal & Live Pull
+  document.getElementById("openWebAppBtn").addEventListener("click", () => {
+    document.getElementById("waUrlInput").value = appState.local.webAppUrl || "";
+    document.getElementById("waTokenInput").value = appState.local.webAppToken || "";
+    updateWebAppUI();
+    document.getElementById("backdrop").classList.add("open");
+    document.getElementById("webAppModal").classList.add("open");
+  });
+
+  document.getElementById("livePullBtn").addEventListener("click", async () => {
+    try {
+      showToast("正在從 Google Sheet 即時拉取...");
+      await pullLiveFromWebApp({ silent: false });
+    } catch (err) {
+      showToast(`即時拉取失敗：${err.message}`);
+    }
+  });
+
+  document.getElementById("waConnectBtn").addEventListener("click", async () => {
+    const url = document.getElementById("waUrlInput").value.trim();
+    const tok = document.getElementById("waTokenInput").value.trim();
+    if (!url || !tok) {
+      showToast("請填入 Web App URL 及存取密碼");
+      return;
+    }
+    const prevUrl = appState.local.webAppUrl;
+    const prevTok = appState.local.webAppToken;
+    appState.local.webAppUrl = url;
+    appState.local.webAppToken = tok;
+    try {
+      await callWebAppApi("ping", {}, "GET");
+      saveLocalState();
+      await pullLiveFromWebApp({ silent: true });
+      updateWebAppUI();
+      showToast("Web App 連線成功！已啟用 Google Sheet 即時雙向寫入");
+    } catch (err) {
+      appState.local.webAppUrl = prevUrl;
+      appState.local.webAppToken = prevTok;
+      showToast(`連線失敗：${err.message}`);
+    }
+  });
+
+  document.getElementById("waPullBtn").addEventListener("click", async () => {
+    try {
+      await pullLiveFromWebApp({ silent: false });
+    } catch (err) {
+      showToast(`拉取失敗：${err.message}`);
+    }
+  });
+
+  document.getElementById("waPushStateBtn").addEventListener("click", async () => {
+    try {
+      await syncPrivateStateToCloud(true);
+    } catch (err) {
+      showToast(`同步失敗：${err.message}`);
+    }
+  });
+
+  document.getElementById("waDisconnectBtn").addEventListener("click", () => {
+    appState.local.webAppUrl = "";
+    appState.local.webAppToken = "";
+    appState.liveSyncAt = "";
+    saveLocalState();
+    updateWebAppUI();
+    renderAll();
+    document.getElementById("waUrlInput").value = "";
+    document.getElementById("waTokenInput").value = "";
+    showToast("已中斷 Web App 連線，切回本機模式");
+  });
+
+  // Edit Item Modal (Write back to Google Sheet)
+  document.getElementById("editItemForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const orig = appState.editingItem;
+    if (!orig) return;
+    const bullets = document.getElementById("eiHighlights").value.trim().split(/\n+/).map((s) => s.trim()).filter(Boolean);
+    const updated = { ...orig };
+    const compVal = document.getElementById("eiCompany").value.trim();
+
+    if (orig.pillarKey === "telecom_ict") {
+      updated.company = compVal;
+      updated.change_type = document.getElementById("eiChangeType").value;
+      updated.price_mop = document.getElementById("eiPrice").value.trim();
+      updated.channel = document.getElementById("eiChannel").value.trim();
+      updated.diff_note = document.getElementById("eiDiff").value.trim();
+      updated.highlights = bullets;
+      updated.impact = document.getElementById("eiImpact").value.trim();
+    } else if (orig.pillarKey === "deep_learn") {
+      updated.topic = compVal;
+      updated.takeaways = bullets;
+      updated.apply_to_work = document.getElementById("eiImpact").value.trim();
+    } else {
+      updated.tag = compVal;
+      updated.highlights = bullets;
+      updated.impact = document.getElementById("eiImpact").value.trim();
+    }
+    updated.title = document.getElementById("eiTitle").value.trim();
+    updated.source_url = document.getElementById("eiUrl").value.trim();
+
+    try {
+      showToast("正在寫回 Google Sheet...");
+      await callWebAppApi("upsertItem", {
+        date: appState.currentDate,
+        pillarKey: orig.pillarKey,
+        item: updated
+      });
+      await pullLiveFromWebApp({ silent: true });
+      closeAllOverlays();
+      showToast("已寫回《MacauPulse_資料庫》Google Sheet");
+    } catch (err) {
+      showToast(`寫入失敗：${err.message}`);
+    }
+  });
+
+  document.getElementById("eiDeleteSheetBtn").addEventListener("click", async () => {
+    const orig = appState.editingItem;
+    if (!orig) return;
+    if (!window.confirm("確定要從 Google Sheet 永久刪除此則情報？")) return;
+    try {
+      await callWebAppApi("deleteItem", {
+        date: appState.currentDate,
+        pillarKey: orig.pillarKey,
+        id: orig.id
+      });
+      await pullLiveFromWebApp({ silent: true });
+      closeAllOverlays();
+      showToast("已從 Google Sheet 刪除");
+    } catch (err) {
+      showToast(`刪除失敗：${err.message}`);
+    }
+  });
 
   document.getElementById("watchlistContainer").addEventListener("change", (e) => {
     const cb = e.target.closest("input[data-watch-check]");
@@ -723,6 +998,7 @@ function bindEvents() {
     else set.delete(code);
     appState.local.fbCheckedByDate[dateKey] = Array.from(set);
     saveLocalState();
+    schedulePrivateStateSync();
     renderWatchlistDrawer();
   });
 
@@ -737,12 +1013,13 @@ function bindEvents() {
     if (nextUrl.trim()) appState.local.customFbUrls[code] = nextUrl.trim();
     else delete appState.local.customFbUrls[code];
     saveLocalState();
+    schedulePrivateStateSync();
     renderWatchlistDrawer();
     showToast("已更新專屬 Facebook 連結");
   });
 
-  // Quick Add Manual Record
-  document.getElementById("quickAddForm").addEventListener("submit", (e) => {
+  // Quick Add Manual Record (Local + Optional direct write to Google Sheet via Web App)
+  document.getElementById("quickAddForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const code = document.getElementById("qaCompany").value;
     const w = WATCHLIST.find((x) => x.code === code);
@@ -751,7 +1028,9 @@ function bindEvents() {
     if (!title || !highlightsRaw) return;
 
     const dateKey = appState.currentDate || new Date().toISOString().slice(0, 10);
-    const id = `${dateKey}-local-${Date.now()}`;
+    const syncToSheet = Boolean(document.getElementById("qaSyncToSheet")?.checked) && isWebAppConnected();
+    const id = `${dateKey}-${syncToSheet ? "web" : "local"}-${Date.now()}`;
+
     const newItem = {
       id,
       company: w ? w.name : code,
@@ -764,17 +1043,39 @@ function bindEvents() {
       diff_note: document.getElementById("qaDiff").value.trim(),
       price_mop: document.getElementById("qaPrice").value.trim(),
       highlights: highlightsRaw.split(/\n+/).map((s) => s.trim()).filter(Boolean),
-      impact: "手動巡查補充紀錄（可直接生成 Email 草案或匯出 .xlsx）。",
-      source_name: "手動快記來源",
+      impact: "手動巡查補充紀錄（已收錄至情報看板，可直接生成匯報）。",
+      source_name: syncToSheet ? "Web App 巡查寫入" : "手動快記來源",
       source_url: document.getElementById("qaUrl").value.trim(),
-      isCustom: true
+      isCustom: !syncToSheet
     };
+
+    appState.local.statuses[id] = "pending";
+
+    if (syncToSheet) {
+      try {
+        showToast("正在寫入 Google Sheet 資料庫...");
+        await callWebAppApi("upsertItem", { date: dateKey, pillarKey: "telecom_ict", item: newItem });
+        saveLocalState();
+        schedulePrivateStateSync();
+        await pullLiveFromWebApp({ silent: true });
+        e.target.reset();
+        document.getElementById("qaChannel").value = "Facebook / 官網";
+        closeAllOverlays();
+        appState.activePillar = "telecom_ict";
+        appState.activeStatus = "all";
+        renderAll();
+        showToast("已直接寫入《MacauPulse_資料庫》並標記「待匯報」");
+        return;
+      } catch (err) {
+        showToast(`寫入 Sheet 失敗，已暫存本機：${err.message}`);
+        newItem.isCustom = true;
+      }
+    }
 
     if (!Array.isArray(appState.local.customItems[dateKey])) {
       appState.local.customItems[dateKey] = [];
     }
     appState.local.customItems[dateKey].unshift(newItem);
-    appState.local.statuses[id] = "pending";
     saveLocalState();
 
     e.target.reset();
@@ -858,6 +1159,7 @@ function bindEvents() {
       appState.local = { ...appState.local, ...parsed };
       saveLocalState();
       applyTheme();
+      updateWebAppUI();
       renderAll();
       closeAllOverlays();
       showToast("已還原本機狀態");
@@ -869,6 +1171,7 @@ function bindEvents() {
 
 async function init() {
   applyTheme();
+  updateWebAppUI();
   bindEvents();
 
   if ("serviceWorker" in navigator) {
@@ -886,6 +1189,10 @@ async function init() {
   } catch (err) {
     document.getElementById("dailyBriefText").textContent = `載入情報資料失敗（${err.message}），請稍後重新整理。`;
     document.getElementById("feedRoot").innerHTML = `<div class="empty-state">無法讀取 <code>./data/briefings.json</code>，請檢查網路或同步狀態。</div>`;
+  }
+
+  if (isWebAppConnected()) {
+    pullLiveFromWebApp({ silent: true }).catch(() => {});
   }
 }
 

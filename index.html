@@ -39,6 +39,8 @@
           <select id="dateSelect" aria-label="選擇情報日期"></select>
           <button id="nextDateBtn" type="button" title="下一日">›</button>
         </div>
+        <button id="openWebAppBtn" class="btn" type="button">雲端 Web App</button>
+        <button id="livePullBtn" class="btn btn-ghost hidden" type="button" title="立即從 Google Sheet 拉取最新資料">↻ 即時拉取</button>
         <button id="openWatchlistBtn" class="btn" type="button">FB 巡查抽屜</button>
         <button id="exportBatchBtn" class="btn btn-primary" type="button">匯出 .xlsx</button>
         <button id="openBackupBtn" class="btn btn-ghost" type="button" title="本機狀態備份與還原">備份</button>
@@ -161,6 +163,10 @@
           <label for="qaUrl">貼文或官網連結（選填）</label>
           <input id="qaUrl" type="url" placeholder="https://..." />
         </div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;margin:8px 0 12px;cursor:pointer;">
+          <input id="qaSyncToSheet" type="checkbox" checked />
+          <span>同時寫入《MacauPulse_資料庫》Google Sheet（需先連接雲端 Web App）</span>
+        </label>
         <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">加入今日看板並標記「待匯報」</button>
       </form>
     </div>
@@ -192,6 +198,97 @@
     </div>
   </div>
 
+  <!-- Web App Two-Way Connection Modal -->
+  <div id="webAppModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="webAppModalTitle">
+    <div class="modal-header">
+      <h2 id="webAppModalTitle" class="modal-title">Google Apps Script Web App 雙向連線</h2>
+      <button id="closeWebAppBtn" class="btn btn-sm" type="button">關閉</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-top:0;font-size:13.5px;color:var(--ink-secondary);">
+        接通你的 Apps Script Web App 後，即可喺此 PWA <strong>即時讀取最新試算表</strong>、<strong>直接寫入／修改情報列到《MacauPulse_資料庫》</strong>，並將閱讀狀態與備註安全同步至你的私人 <code>MacauPulse_Private_State</code> 試算表。
+      </p>
+      <div id="webAppStatusBox" class="diff-strip" style="margin-bottom:12px;">
+        <span id="webAppStatusText">尚未連線（目前使用 09:15 / 17:00 自動同步靜態資料 + 本機儲存）</span>
+      </div>
+      <div class="form-field">
+        <label for="waUrlInput">Apps Script 網頁應用程式網址（Web App URL）</label>
+        <input id="waUrlInput" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+      </div>
+      <div class="form-field">
+        <label for="waTokenInput">存取密碼（API Token）</label>
+        <input id="waTokenInput" type="password" placeholder="輸入你喺 Apps Script 設定的存取密碼..." />
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <button id="waConnectBtn" class="btn btn-primary btn-sm" type="button">測試並儲存連線</button>
+        <button id="waPullBtn" class="btn btn-sm" type="button">立即從 Sheet 拉取最新</button>
+        <button id="waPushStateBtn" class="btn btn-sm" type="button">同步本機狀態到私人表</button>
+        <a id="waOpenStandaloneLink" class="btn btn-sm" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">打開獨立 Web App ↗</a>
+        <button id="waDisconnectBtn" class="btn btn-ghost btn-sm" type="button">中斷連線</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit / Write Back to Sheet Modal -->
+  <div id="editItemModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="editItemModalTitle">
+    <div class="modal-header">
+      <h2 id="editItemModalTitle" class="modal-title">編輯情報並寫回 Google Sheet</h2>
+      <button id="closeEditItemBtn" class="btn btn-sm" type="button">關閉</button>
+    </div>
+    <form id="editItemForm" class="modal-body">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="eiCompany">公司 / 標籤</label>
+          <input id="eiCompany" type="text" required />
+        </div>
+        <div class="form-field">
+          <label for="eiChangeType">變動類型</label>
+          <select id="eiChangeType">
+            <option value="新Plan">新Plan</option>
+            <option value="方案改動">方案改動</option>
+            <option value="活動預告">活動預告</option>
+            <option value="合作/中標">合作/中標</option>
+            <option value="動態">動態</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="eiTitle">標題</label>
+        <input id="eiTitle" type="text" required />
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="eiPrice">價格 / 優惠 (MOP)</label>
+          <input id="eiPrice" type="text" />
+        </div>
+        <div class="form-field">
+          <label for="eiChannel">發佈渠道</label>
+          <input id="eiChannel" type="text" />
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="eiDiff">舊 vs 新差異重點（Diff）</label>
+        <input id="eiDiff" type="text" />
+      </div>
+      <div class="form-field">
+        <label for="eiHighlights">重點內容（每行一點）</label>
+        <textarea id="eiHighlights" rows="4" required></textarea>
+      </div>
+      <div class="form-field">
+        <label for="eiImpact">市場影響 / 工作啟示</label>
+        <textarea id="eiImpact" rows="2"></textarea>
+      </div>
+      <div class="form-field">
+        <label for="eiUrl">來源連結</label>
+        <input id="eiUrl" type="url" />
+      </div>
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <button id="eiDeleteSheetBtn" class="btn btn-ghost btn-sm" type="button" style="color:var(--alert-ink);">從 Sheet 刪除此則</button>
+        <button class="btn btn-primary btn-sm" type="submit">儲存並寫回 Google Sheet</button>
+      </div>
+    </form>
+  </div>
+
   <!-- Local State Backup / Restore Modal -->
   <div id="backupModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
     <div class="modal-header">
@@ -200,7 +297,7 @@
     </div>
     <div class="modal-body">
       <p style="margin-top:0;font-size:13.5px;color:var(--ink-secondary);">
-        你的閱讀狀態（待匯報／已匯報／收藏）、個人備註、FB 自訂連結及手動快記皆僅儲存在本機瀏覽器 <code>localStorage</code>，絕不會寫入公開 Google Sheet。可在此匯出 JSON 備份或還原至另一部裝置。
+        你的閱讀狀態（待匯報／已匯報／收藏）、個人備註、FB 自訂連結及手動快記皆僅儲存在本機瀏覽器 <code>localStorage</code>（或經由 Web App 同步至你的私人 <code>MacauPulse_Private_State</code>），絕不會寫入公開 Google Sheet。
       </p>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
         <button id="exportStateFileBtn" class="btn btn-primary btn-sm" type="button">下載狀態備份檔 (.json)</button>

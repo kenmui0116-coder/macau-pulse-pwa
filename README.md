@@ -14,3 +14,4 @@
 2. **公開與本機嚴格隔離**：所有閱讀狀態（未讀／待匯報／已匯報／收藏）、個人備註及手動快記僅儲存在瀏覽器 `localStorage`（附一鍵 JSON 備份/還原）。
 3. **一鍵競品匯報工具**：任何動態皆可一鍵複製富文本 Email 草案（含 `#E2EFDA` 亮綠色標示表）及瀏覽器離線匯出 `.xlsx` 競品摘要表。
 4. **Facebook 快速巡查抽屜**：內置各監察公司官網及 FB 專頁捷徑（支援自訂專頁連結與每日巡查進度），快速補漏並納入匯報。
+5. **Google Apps Script Web App（選用雙向寫回）**：`apps-script/Code.gs` 與 `apps-script/WebApp.html` 可部署為獨立雲端 Web App，並與本 PWA 接通，支援即時拉取 Google Sheet、直接新增／修改試算表情報列，以及將個人狀態加密同步至私人試算表 `MacauPulse_Private_State`（見 `apps-script/SETUP_GUIDE.md`）。

@@ -287,6 +287,17 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   font-size: 12.5px;
 }
 
+.btn-connected {
+  border-color: var(--ok-border);
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  font-weight: 600;
+}
+
+.hidden {
+  display: none !important;
+}
+
 /* Main Container */
 .container {
   max-width: 1180px;

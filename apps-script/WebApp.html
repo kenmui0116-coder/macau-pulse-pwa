@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-MO">
+<head>
+  <meta charset="UTF-8" />
+  <title>MacauPulse Web App｜Google Sheet 雙向工作台</title>
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --surface: #FFFFFF;
+      --subtle: #F2F0EA;
+      --ink: #111827;
+      --muted: #6B7280;
+      --border: #E5E2D9;
+      --accent: #0F766E;
+      --accent-soft: #E6F4F1;
+      --warn: #B45309;
+      --warn-bg: #FFFBEB;
+      --ok: #047857;
+      --ok-bg: #ECFDF5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+    .header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .brand { font-size: 16px; font-weight: 700; color: var(--accent); }
+    .sub { font-size: 12px; color: var(--muted); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 20px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-family: inherit;
+      font-size: 13.5px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      background: var(--surface);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    .badge-warn { background: var(--warn-bg); color: var(--warn); }
+    .badge-ok { background: var(--ok-bg); color: var(--ok); }
+    .row-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    .hidden { display: none !important; }
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111827;
+      color: #FFFFFF;
+      padding: 9px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      z-index: 99;
+    }
+    @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div>
+      <div class="brand">MacauPulse Web App · Google Sheet 即時雙向工作台</div>
+      <div class="sub">可直接讀取、修改並新增公開情報至《MacauPulse_資料庫》，個人狀態則加密存於私人試算表</div>
+    </div>
+    <div id="topControls" class="hidden" style="display:flex;gap:8px;align-items:center;">
+      <select id="dateSelect" style="width:auto;"></select>
+      <button class="btn btn-sm" id="refreshBtn" type="button">重新整理</button>
+      <button class="btn btn-sm" id="lockBtn" type="button">鎖定</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Auth / First-time Setup Card -->
+    <section id="authCard" class="panel" style="max-width:460px;margin:40px auto;">
+      <h2 style="margin-top:0;font-size:17px;">
+        <? if (!tokenConfigured) { ?>
+          首次啟用：設定 Web App 存取密碼
+        <? } else { ?>
+          輸入存取密碼解鎖 Web App
+        <? } ?>
+      </h2>
+      <p style="font-size:13px;color:var(--muted);">
+        <? if (!tokenConfigured) { ?>
+          請設定一組至少 6 位元的存取密碼（Token）。GitHub Pages PWA 連線到此 Web App 時亦會使用同一組密碼。
+        <? } else { ?>
+          為保護 Google Sheet 寫入權限，請輸入你設定的存取密碼。
+        <? } ?>
+      </p>
+      <div style="margin-bottom:12px;">
+        <label for="tokenInput">存取密碼（Token）</label>
+        <input id="tokenInput" type="password" placeholder="輸入存取密碼..." />
+      </div>
+      <button id="authSubmitBtn" class="btn btn-primary" type="button" style="width:100%;justify-content:center;">
+        <? if (!tokenConfigured) { ?>設定密碼並進入工作台<? } else { ?>解鎖進入<? } ?>
+      </button>
+    </section>
+
+    <!-- Main App -->
+    <div id="appBody" class="hidden">
+      <section class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+          <strong>當日晨間總覽（daily_brief）</strong>
+          <button id="saveBriefBtn" class="btn btn-sm btn-primary" type="button">儲存總覽至 Sheet</button>
+        </div>
+        <textarea id="briefTextarea" rows="2"></textarea>
+      </section>
+
+      <section class="panel">
+        <h3 style="margin:0 0 12px;font-size:15px;">＋ 直接新增／寫入《MacauPulse_資料庫》</h3>
+        <form id="addForm">
+          <div class="grid-2">
+            <div>
+              <label for="fDate">日期（主鍵 YYYY-MM-DD）</label>
+              <input id="fDate" type="date" required />
+            </div>
+            <div>
+              <label for="fPillar">寫入板塊</label>
+              <select id="fPillar">
+                <option value="telecom_ict">板塊 1：電信 / SI / 雲巨頭</option>
+                <option value="macau_policy">板塊 2：澳門政策 / CTT</option>
+                <option value="gba_trends">板塊 3：港澳大灣區趨勢</option>
+                <option value="global_tech">板塊 4：全球科技與終端</option>
+                <option value="deep_learn">板塊 5：每日精選學習</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid-2" style="margin-top:10px;">
+            <div>
+              <label for="fCompany">公司 / 標籤</label>
+              <input id="fCompany" type="text" placeholder="例：CT（中國電信澳門） / MTel / 博維" required />
+            </div>
+            <div>
+              <label for="fChangeType">變動類型</label>
+              <select id="fChangeType">
+                <option value="新Plan">新Plan</option>
+                <option value="方案改動">方案改動</option>
+                <option value="活動預告">活動預告</option>
+                <option value="合作/中標">合作/中標</option>
+                <option value="動態">動態</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <label for="fTitle">標題</label>
+            <input id="fTitle" type="text" required placeholder="繁體中文標題" />
+          </div>
+          <div class="grid-2" style="margin-top:10px;">
+            <div>
+              <label for="fPrice">價格 / 優惠 (MOP)</label>
+              <input id="fPrice" type="text" placeholder="例：MOP 138 起" />
+            </div>
+            <div>
+              <label for="fDiff">舊 vs 新差異重點（Diff）</label>
+              <input id="fDiff" type="text" placeholder="例：月費不變，三地數據加至 40GB" />
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <label for="fHighlights">重點摘要（每行一點）</label>
+            <textarea id="fHighlights" rows="3" required></textarea>
+          </div>
+          <div class="grid-2" style="margin-top:10px;">
+            <div>
+              <label for="fImpact">市場影響分析</label>
+              <input id="fImpact" type="text" />
+            </div>
+            <div>
+              <label for="fUrl">原文 / 官網 / FB 連結</label>
+              <input id="fUrl" type="url" placeholder="https://..." />
+            </div>
+          </div>
+          <div style="margin-top:12px;">
+            <button class="btn btn-primary" type="submit">寫入 Google Sheet</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="listRoot"></section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const TOKEN_CONFIGURED = <?!= JSON.stringify(Boolean(tokenConfigured)) ?>;
+    const SESSION_KEY = "macaupulse_gas_token";
+    let token = sessionStorage.getItem(SESSION_KEY) || "";
+    let state = { briefings: [], privateState: { statuses: {}, notes: {} }, currentDate: "" };
+
+    function toast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__tt);
+      window.__tt = setTimeout(() => el.classList.add("hidden"), 2500);
+    }
+
+    function rpc(action, payload) {
+      return new Promise((resolve, reject) => {
+        google.script.run
+          .withSuccessHandler((res) => {
+            if (res && res.ok === false) reject(new Error(res.error || "操作失敗"));
+            else resolve(res);
+          })
+          .withFailureHandler((err) => reject(err))
+          .runWebAppRpc(action, Object.assign({ token }, payload || {}));
+      });
+    }
+
+    async function loadData() {
+      const res = await rpc("getAll", {});
+      state.briefings = (res.briefings || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+      state.privateState = res.privateState || { statuses: {}, notes: {} };
+      if (!state.currentDate && state.briefings.length) {
+        state.currentDate = state.briefings[0].date;
+      }
+      document.getElementById("fDate").value = state.currentDate || new Date().toISOString().slice(0, 10);
+      render();
+    }
+
+    function escapeHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+
+    function render() {
+      const sel = document.getElementById("dateSelect");
+      sel.innerHTML = state.briefings.map((b) => `<option value="${escapeHtml(b.date)}" ${b.date === state.currentDate ? "selected" : ""}>${escapeHtml(b.date)}</option>`).join("");
+      const cur = state.briefings.find((b) => b.date === state.currentDate);
+      document.getElementById("briefTextarea").value = cur ? (cur.daily_brief || "") : "";
+
+      const root = document.getElementById("listRoot");
+      if (!cur) {
+        root.innerHTML = '<div class="panel">尚無資料</div>';
+        return;
+      }
+      const sections = [
+        ["telecom_ict", "板塊 1｜電信 / SI / 雲巨頭"],
+        ["macau_policy", "板塊 2｜澳門政策 / CTT"],
+        ["gba_trends", "板塊 3｜港澳大灣區"],
+        ["global_tech", "板塊 4｜全球科技與終端"],
+        ["deep_learn", "板塊 5｜每日精選學習"]
+      ];
+      let html = "";
+      for (const [key, label] of sections) {
+        const arr = Array.isArray(cur[key]) ? cur[key] : [];
+        if (!arr.length) continue;
+        html += `<div class="panel"><h3 style="margin:0 0 10px;font-size:15px;">${label}（${arr.length}）</h3>`;
+        for (const it of arr) {
+          const st = (state.privateState.statuses || {})[it.id] || "unread";
+          const bullets = it.highlights || it.takeaways || [];
+          html += `
+            <div class="card">
+              <div style="margin-bottom:6px;">
+                <span class="badge">${escapeHtml(it.company || it.tag || it.topic || key)}</span>
+                ${it.change_type ? `<span class="badge badge-warn">${escapeHtml(it.change_type)}</span>` : ""}
+                <span class="badge badge-ok">狀態：${escapeHtml(st)}</span>
+              </div>
+              <div style="font-weight:700;margin-bottom:6px;">${escapeHtml(it.title)}</div>
+              ${it.diff_note ? `<div style="font-size:12.5px;color:var(--accent);margin-bottom:6px;">對比：${escapeHtml(it.diff_note)} ${it.price_mop ? `(${escapeHtml(it.price_mop)})` : ""}</div>` : ""}
+              <ul style="margin:0 0 8px;padding-left:18px;font-size:13.5px;">
+                ${bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
+              </ul>
+              <div class="row-actions">
+                <button class="btn btn-sm" type="button" onclick="setStatus('${escapeHtml(it.id)}','pending')">標記待匯報</button>
+                <button class="btn btn-sm" type="button" onclick="setStatus('${escapeHtml(it.id)}','reported')">標記已匯報</button>
+                <button class="btn btn-sm" type="button" onclick="delItem('${key}','${escapeHtml(it.id)}')">從 Sheet 刪除</button>
+                ${it.source_url ? `<a class="btn btn-sm" href="${escapeHtml(it.source_url)}" target="_blank">原文 ↗</a>` : ""}
+              </div>
+            </div>
+          `;
+        }
+        html += "</div>";
+      }
+      root.innerHTML = html;
+    }
+
+    window.setStatus = async function(id, status) {
+      state.privateState.statuses = state.privateState.statuses || {};
+      state.privateState.statuses[id] = status;
+      await rpc("savePrivateState", { privateState: { statuses: { [id]: status } } });
+      render();
+      toast("已同步狀態至私人雲端表");
+    };
+
+    window.delItem = async function(pillarKey, id) {
+      if (!confirm("確定從 Google Sheet 刪除此則情報？")) return;
+      await rpc("deleteItem", { date: state.currentDate, pillarKey, id });
+      await loadData();
+      toast("已從 Google Sheet 刪除");
+    };
+
+    document.getElementById("authSubmitBtn").addEventListener("click", async () => {
+      const val = document.getElementById("tokenInput").value.trim();
+      if (!val) return;
+      try {
+        if (!TOKEN_CONFIGURED) {
+          await rpc("initToken", { token: val });
+        }
+        token = val;
+        await loadData();
+        sessionStorage.setItem(SESSION_KEY, token);
+        document.getElementById("authCard").classList.add("hidden");
+        document.getElementById("appBody").classList.remove("hidden");
+        document.getElementById("topControls").classList.remove("hidden");
+        toast("已連線至 Google Sheet");
+      } catch (e) {
+        toast(e.message || "密碼驗證失敗");
+      }
+    });
+
+    document.getElementById("dateSelect").addEventListener("change", (e) => {
+      state.currentDate = e.target.value;
+      render();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", () => loadData().then(() => toast("已更新最新 Sheet 資料")));
+    document.getElementById("lockBtn").addEventListener("click", () => {
+      sessionStorage.removeItem(SESSION_KEY);
+      location.reload();
+    });
+
+    document.getElementById("saveBriefBtn").addEventListener("click", async () => {
+      await rpc("updateBrief", { date: state.currentDate, daily_brief: document.getElementById("briefTextarea").value.trim() });
+      await loadData();
+      toast("已儲存 daily_brief 至 Sheet");
+    });
+
+    document.getElementById("addForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const pillarKey = document.getElementById("fPillar").value;
+      const dateStr = document.getElementById("fDate").value;
+      const company = document.getElementById("fCompany").value.trim();
+      const bullets = document.getElementById("fHighlights").value.trim().split(/\n+/).map((s) => s.trim()).filter(Boolean);
+      const item = {
+        id: dateStr + "-web-" + Date.now(),
+        title: document.getElementById("fTitle").value.trim(),
+        source_name: "Web App 手動寫入",
+        source_url: document.getElementById("fUrl").value.trim()
+      };
+      if (pillarKey === "telecom_ict") {
+        item.company = company;
+        item.company_code = company.split(/[（(]/)[0].trim();
+        item.group = "Telecom";
+        item.change_type = document.getElementById("fChangeType").value;
+        item.launch_date = dateStr;
+        item.channel = "Web App / Facebook / 官網";
+        item.price_mop = document.getElementById("fPrice").value.trim();
+        item.diff_note = document.getElementById("fDiff").value.trim();
+        item.highlights = bullets;
+        item.impact = document.getElementById("fImpact").value.trim();
+      } else if (pillarKey === "deep_learn") {
+        item.topic = company;
+        item.reading_min = 3;
+        item.takeaways = bullets;
+        item.apply_to_work = document.getElementById("fImpact").value.trim();
+      } else {
+        item.tag = company;
+        item.highlights = bullets;
+        item.impact = document.getElementById("fImpact").value.trim();
+      }
+
+      await rpc("upsertItem", { date: dateStr, pillarKey, item });
+      state.currentDate = dateStr;
+      e.target.reset();
+      document.getElementById("fDate").value = dateStr;
+      await loadData();
+      toast("已直接寫入《MacauPulse_資料庫》");
+    });
+
+    if (token && TOKEN_CONFIGURED) {
+      loadData().then(() => {
+        document.getElementById("authCard").classList.add("hidden");
+        document.getElementById("appBody").classList.remove("hidden");
+        document.getElementById("topControls").classList.remove("hidden");
+      }).catch(() => sessionStorage.removeItem(SESSION_KEY));
+    }
+  </script>
+</body>
+</html>
