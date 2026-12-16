@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-MO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MacauPulse｜澳門科技與 ICT 每日情報站</title>
+  <meta name="description" content="澳門電信營運商、本地 SI/ICT、雲端巨頭活動與科技時事每日情報看板" />
+  <meta name="theme-color" content="#0F766E" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MacauPulse" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M4 18 H9 L12.5 8 L16.5 24 L20 13 L22.5 18 H28" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="28" cy="18" r="2" fill="#99F6E4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">MacauPulse</div>
+          <div class="brand-sub">澳門科技・電信・ICT 每日情報站</div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="date-nav" aria-label="日期切換">
+          <button id="prevDateBtn" type="button" title="上一日">‹</button>
+          <select id="dateSelect" aria-label="選擇情報日期"></select>
+          <button id="nextDateBtn" type="button" title="下一日">›</button>
+        </div>
+        <button id="openWatchlistBtn" class="btn" type="button">FB 巡查抽屜</button>
+        <button id="exportBatchBtn" class="btn btn-primary" type="button">匯出 .xlsx</button>
+        <button id="openBackupBtn" class="btn btn-ghost" type="button" title="本機狀態備份與還原">備份</button>
+        <button id="themeToggleBtn" class="btn btn-ghost" type="button" title="切換深淺模式">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="brief-banner" aria-label="每日總覽">
+      <div>
+        <div class="brief-kicker">
+          <span class="live-dot"></span>
+          <span id="briefDateLabel">載入中...</span>
+          <span>·</span>
+          <span>每日 09:15 / 17:00 零憑證同步</span>
+        </div>
+        <p id="dailyBriefText" class="brief-text">正在讀取最新情報資料...</p>
+      </div>
+      <div class="kpi-grid">
+        <button class="kpi-tile" type="button" data-kpi="telecom">
+          <div id="kpiTelecom" class="kpi-val accent">0</div>
+          <div class="kpi-label">電信/ICT 動態</div>
+        </button>
+        <button class="kpi-tile" type="button" data-kpi="pending">
+          <div id="kpiPending" class="kpi-val warn">0</div>
+          <div class="kpi-label">待匯報</div>
+        </button>
+        <button class="kpi-tile" type="button" data-kpi="reported">
+          <div id="kpiReported" class="kpi-val">0</div>
+          <div class="kpi-label">已匯報</div>
+        </button>
+        <button class="kpi-tile" type="button" data-kpi="saved">
+          <div id="kpiSaved" class="kpi-val">0</div>
+          <div class="kpi-label">收藏學習</div>
+        </button>
+      </div>
+    </section>
+
+    <section class="nav-panel" aria-label="板塊與篩選">
+      <div id="pillarTabs" class="pillar-tabs" role="tablist"></div>
+      <div class="filter-toolbar">
+        <div id="subFilters" class="chip-row"></div>
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜尋公司、Plan、關鍵字..." autocomplete="off" />
+        </div>
+      </div>
+      <div id="statusFilters" class="chip-row"></div>
+    </section>
+
+    <div id="feedRoot" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div>MacauPulse · 公開市場情報由 Gemini Deep Search 經 Google Sheet 零憑證同步；個人標記與備註僅儲存於本機瀏覽器。</div>
+    <div id="syncFooterMeta">資料版本：--</div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div id="backdrop" class="backdrop" aria-hidden="true"></div>
+
+  <!-- Watchlist & Facebook Quick-Check Drawer -->
+  <aside id="watchlistDrawer" class="drawer" aria-label="監察名單與 FB 巡查抽屜">
+    <div class="drawer-header">
+      <h2 class="drawer-title">FB 快速巡查 & 手動快記</h2>
+      <button id="closeWatchlistBtn" class="btn btn-sm" type="button">關閉</button>
+    </div>
+    <div class="drawer-body">
+      <div class="sweep-progress">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span>今日巡查進度（補查登入牆 FB 貼文）</span>
+          <strong id="sweepCounter">0 / 12</strong>
+        </div>
+        <div class="progress-bar"><div id="sweepFill" class="progress-fill" style="width:0%"></div></div>
+      </div>
+      <div id="watchlistContainer"></div>
+
+      <form id="quickAddForm" class="quick-form">
+        <h3 style="margin:0 0 10px;font-size:14.5px;">＋ 手動快記 FB / 官網新動態（存於本機，支援匯出）</h3>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="qaCompany">目標公司</label>
+            <select id="qaCompany" required></select>
+          </div>
+          <div class="form-field">
+            <label for="qaChangeType">變動類型</label>
+            <select id="qaChangeType">
+              <option value="新Plan">新Plan</option>
+              <option value="方案改動">方案改動</option>
+              <option value="活動預告">活動預告</option>
+              <option value="合作/中標">合作/中標</option>
+              <option value="動態">動態</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="qaTitle">標題</label>
+          <input id="qaTitle" type="text" placeholder="例：CT 推出聖誕 5G 跨境加量優惠" required />
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="qaPrice">價格 / 優惠 (MOP，選填)</label>
+            <input id="qaPrice" type="text" placeholder="例：MOP 158 / 月" />
+          </div>
+          <div class="form-field">
+            <label for="qaChannel">發佈渠道</label>
+            <input id="qaChannel" type="text" value="Facebook / 官網" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="qaDiff">舊 vs 新差異重點（選填）</label>
+          <input id="qaDiff" type="text" placeholder="例：月費不變但三地數據由 30GB 增至 50GB" />
+        </div>
+        <div class="form-field">
+          <label for="qaHighlights">重點內容（每行一點）</label>
+          <textarea id="qaHighlights" rows="3" placeholder="輸入 1–3 點重點，每行一條..." required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="qaUrl">貼文或官網連結（選填）</label>
+          <input id="qaUrl" type="url" placeholder="https://..." />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">加入今日看板並標記「待匯報」</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Competitor Update Email & Excel Modal -->
+  <div id="reportModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+    <div class="modal-header">
+      <h2 id="reportModalTitle" class="modal-title">競品匯報草稿（Email + .xlsx）</h2>
+      <button id="closeReportBtn" class="btn btn-sm" type="button">關閉</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-field">
+        <label for="emailSubjectInput">Email 主旨（Subject）</label>
+        <input id="emailSubjectInput" type="text" readonly />
+      </div>
+      <div class="form-field">
+        <label>Email 內文預覽（複製富文本可直接貼入 Outlook / Gmail）</label>
+        <div id="emailHtmlPreview" class="email-preview"></div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="copyRichEmailBtn" class="btn btn-primary btn-sm" type="button">複製富文本 Email</button>
+        <button id="copyPlainEmailBtn" class="btn btn-sm" type="button">複製純文字</button>
+        <button id="downloadSingleXlsxBtn" class="btn btn-sm" type="button">下載 .xlsx</button>
+      </div>
+      <button id="markReportedModalBtn" class="btn btn-sm" type="button">標記為已匯報 ✓</button>
+    </div>
+  </div>
+
+  <!-- Local State Backup / Restore Modal -->
+  <div id="backupModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
+    <div class="modal-header">
+      <h2 id="backupModalTitle" class="modal-title">本機狀態備份與跨裝置還原</h2>
+      <button id="closeBackupBtn" class="btn btn-sm" type="button">關閉</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-top:0;font-size:13.5px;color:var(--ink-secondary);">
+        你的閱讀狀態（待匯報／已匯報／收藏）、個人備註、FB 自訂連結及手動快記皆僅儲存在本機瀏覽器 <code>localStorage</code>，絕不會寫入公開 Google Sheet。可在此匯出 JSON 備份或還原至另一部裝置。
+      </p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <button id="exportStateFileBtn" class="btn btn-primary btn-sm" type="button">下載狀態備份檔 (.json)</button>
+        <button id="copyStateJsonBtn" class="btn btn-sm" type="button">複製 JSON 狀態碼</button>
+      </div>
+      <div class="form-field">
+        <label for="importStateTextarea">貼上 JSON 狀態碼以還原</label>
+        <textarea id="importStateTextarea" rows="5" placeholder='{"statuses":...}'></textarea>
+      </div>
+      <button id="importStateBtn" class="btn btn-sm" type="button">套用還原</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

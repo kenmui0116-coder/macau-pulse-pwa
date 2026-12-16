@@ -1,0 +1,40 @@
+name: Daily Sync from Google Sheet & Drive (MacauPulse)
+
+on:
+  schedule:
+    # Morning sync at 09:15 (Asia/Macau) -> UTC cron "15 1 * * *"
+    - cron: "15 1 * * *"
+    # Evening sync at 17:00 (Asia/Macau) -> UTC cron "0 9 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-daily-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run zero-secret Sheet & Drive sync
+        run: node scripts/sync-from-sheet.mjs
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "MacauPulse Sync Bot"
+          git config user.email "bot@daily-sync.local"
+          git add data/briefings.json
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            DATE_STR=$(TZ="Asia/Macau" date +"%Y.%m.%d")
+            git commit -m "chore(sync): daily sync data (${DATE_STR})"
+            git push
+          fi

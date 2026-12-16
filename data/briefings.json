@@ -1,0 +1,217 @@
+[
+  {
+    "date": "2026-12-16",
+    "daily_brief": "今日基準版上線：騰訊雲聯手 CPTTM 推出 WorkBuddy AI 認證課迅速滿額並加開 1 月班；天網聯手 Nyxlab 共建澳門 AI-SOC；郵電局更新電信範圍搬遷及和記退場監督安排，全球電信界則加速將本地機房轉型為邊緣 AI 算力節點。",
+    "alert_count": "5",
+    "telecom_ict": [
+      {
+        "id": "2026-12-16-t1",
+        "company": "MTel 電信",
+        "company_code": "MTel",
+        "group": "Telecom",
+        "change_type": "動態",
+        "title": "MTel 參與澳門新城 A 區共同管道火警聯合演習，展示基建運維投入",
+        "launch_date": "2026-12-15",
+        "channel": "本地媒體 / 新聞報道",
+        "diff_note": "首次收錄基準線（官網住宅光纖及最新優惠頁暫未見新月費調整）",
+        "highlights": [
+          "消防局聯同交通事務局、澳電、澳門自來水及 MTel 電信於 12 月 15 日在新城 A 區共同管道舉行約 1 小時聯合火警演習，共派 40 人參與。",
+          "演習驗證共同管道內監控預警與突發事故應急疏散協調機制，顯示 MTel 持續深耕新城 A 區固網基建落地。",
+          "同期 MTel 官網優惠專頁維持既有光纖寬頻推廣，建議密切留意 A 區經濟房屋入伙潮期間的住宅寬頻新 Plan。"
+        ],
+        "impact": "新城 A 區為澳門未來數年最大住宅與公用基建增量市場，MTel 積極參與共同管道聯防有助強化其固網可靠性形象，值得跟進其 A 區住戶寬頻推廣動向。",
+        "price_mop": "",
+        "source_name": "巴士的報（澳門事）",
+        "source_url": "https://www.bastillepost.com/hongkong/article/17401777-%E6%BE%B3%E9%96%80%E6%96%B0%E5%9F%8Ea%E5%8D%80%E5%85%B1%E5%90%8C%E7%AE%A1%E9%81%93%E8%81%AF%E5%90%88%E6%BC%94%E7%BF%92"
+      },
+      {
+        "id": "2026-12-16-t2",
+        "company": "騰訊雲（澳門）",
+        "company_code": "Tencent",
+        "group": "Cloud_Event",
+        "change_type": "活動預告",
+        "title": "騰訊雲 × 澳門生產力中心首期 WorkBuddy AI 智能體認證課滿額，1 月 21 日加開下期",
+        "launch_date": "2026-12-15",
+        "channel": "政府新聞 / CPTTM 官網 / 本地媒體",
+        "diff_note": "11 月簽署合作協議後首個落地培訓班已於 12/10–12/17 開課並爆滿；新公布 2027/01/21 下期招生",
+        "highlights": [
+          "生產力中心（CPTTM）與騰訊雲合辦首期「騰訊 WorkBuddy 效率智能體應用師認證課程」（12 月 10 至 17 日），20 個名額迅速額滿。",
+          "課程實戰教授 Prompt 工程、跨文件問答、RAG、MCP 及定時任務，並已納入澳門「2026–2029 年度持續進修發展計劃」。",
+          "下期課程將於 2027 年 1 月 21 日於數碼匯點（廠商會大廈 3 樓）開班，現已接受報名。"
+        ],
+        "impact": "騰訊雲藉助政府持續進修資助切入澳門職場 AI 智能體生態，快速培養本地企業種子用戶，後續極可能帶動企業級騰訊雲及 AI Agent 採購需求。",
+        "price_mop": "納入澳門持續進修發展計劃",
+        "source_name": "澳門特區政府入口網站 / 巴士的報",
+        "source_url": "https://www.gov.mo/zh-hant/news/1281689/"
+      },
+      {
+        "id": "2026-12-16-t3",
+        "company": "天網資訊科技（NetCraft）",
+        "company_code": "NetCraft",
+        "group": "SI_ICT",
+        "change_type": "合作/中標",
+        "title": "天網資訊科技聯手 Nyxlab 共建澳門 AI 驅動安全運營中心（SOC）",
+        "launch_date": "2026-12-16",
+        "channel": "本地媒體 / 官網",
+        "diff_note": "由傳統告警核查型資安服務，升級至分鐘級自動化偵測與 AI 紅隊威脅分析 SOC",
+        "highlights": [
+          "天網（NetCraft）與 Nyxlab 簽署戰略合作，結合澳門關鍵基建合規營運經驗與 AI 自動化威脅情報能力，建立 AI-SOC。",
+          "平台主打數分鐘內完成威脅初篩與取證，針對高度仿真 AI 釣魚電郵及員工不規範提交企業數據風險提供自動化過濾。",
+          "鎖定澳門政府部門、酒店綜合渡假村及銀行金融等大型政企客群。"
+        ],
+        "impact": "本地龍頭 SI 正加速將「傳統網安託管」升級為「AI-SOC 自動化防護」，對澳門政企 ICT 標案的技術門檻與報價結構均有示範作用。",
+        "price_mop": "",
+        "source_name": "濠江日報",
+        "source_url": "https://www.houkongdailynews.com/instantNews/151808"
+      },
+      {
+        "id": "2026-12-16-t4",
+        "company": "CT（中國電信澳門）",
+        "company_code": "CT",
+        "group": "Telecom",
+        "change_type": "動態",
+        "title": "CT 官網 5G 跨境月費基準線記錄（兩地通／三地通帶機 Plan）",
+        "launch_date": "2026-12-16",
+        "channel": "官方網站",
+        "diff_note": "建立首次監察基準線：5G 帶機月費 MOP 138 起；三地通 30GB 共享數據 MOP 198（24 個月合約）",
+        "highlights": [
+          "主打「一卡跨三地」澳珠跨境、琴澳生活與灣區通勤場景，5G 帶機計劃月費 MOP 138 起（24 個月合約）。",
+          "三地通帶機 5G 計劃參考價 MOP 198，包 30GB 三地共享數據及 500 分鐘三地通話。",
+          "後續 Gemini 每日 Deep Search 將以此作為基準線，追蹤任何減價、加量或新春／聖誕限定新 Plan。"
+        ],
+        "impact": "鎖定 CT 官網核心資費基準後，未來只要其官網或 Facebook 調整月費、送數據或推企業寬頻組合，看板即可即時標註新舊差異。",
+        "price_mop": "MOP 138 起 / MOP 198（30GB 三地共享）",
+        "source_name": "中國電信(澳門)官網",
+        "source_url": "https://www.1888.com.mo/"
+      },
+      {
+        "id": "2026-12-16-t5",
+        "company": "博維（BoardWare）",
+        "company_code": "BoardWare",
+        "group": "SI_ICT",
+        "change_type": "動態",
+        "title": "博維資訊系統（1204.HK）續獲重點科技企業認證並持續擴充澳門客戶與投標團隊",
+        "launch_date": "2026-12-14",
+        "channel": "公開招聘 / 經科局名單",
+        "diff_note": "12 月中旬發布客戶經理及投標拓展招聘，反映年尾至明年 Q1 政企 ICT 標案需求活躍",
+        "highlights": [
+          "博維於 12 月 14 日持續在本地平台招聘客戶經理，專責拓展新客戶、成本估算及準備報價與投標文件。",
+          "其「重點科技企業」認證有效期覆蓋 2026/11/24 至 2029/11/24，同時為阿里雲澳門渠道服務合作夥伴。",
+          "可重點留意其橫琴與澳門兩地 SOC 網安運維及 AI 企業方案投標動態。"
+        ],
+        "impact": "本地第一大上市 SI 持續擴充前端售前與投標人手，往往預示來季政府及綜合旅遊休閒企業有大型系統整合招標釋出。",
+        "price_mop": "",
+        "source_name": "JobsCall / 經科局認證名單",
+        "source_url": "https://www.boardware.com/"
+      }
+    ],
+    "macau_policy": [
+      {
+        "id": "2026-12-16-p1",
+        "tag": "CTT 郵電局",
+        "title": "郵電局（電信範圍）公布最新搬遷通知，並持續監督和記電話退場後續安排",
+        "highlights": [
+          "澳門郵電局電信專頁於 12 月 14 日更新「郵電局（電信範圍）搬遷通知」及年底假期特別服務安排。",
+          "電信監管最新消息重申持續監督和記電話退場後續安排，同時舉辦國家級數據安全專才培訓以強化本澳網絡安全防線。"
+        ],
+        "impact": "CTT 強化數據安全合規培訓與市場整併後監管，意味本地電信商與 SI 承接政企項目時，網安及數據合規要求將進一步提高。",
+        "source_name": "澳門郵電局（電信範圍）",
+        "source_url": "https://telecommunications.ctt.gov.mo/"
+      },
+      {
+        "id": "2026-12-16-p2",
+        "tag": "澳門科技認證",
+        "title": "經科局科技企業認證名單涵蓋多間本地核心 SI（含博維、光聯世紀等）",
+        "highlights": [
+          "經科局認證科技企業名單持續作為本澳政府與大型企業篩選合資格 ICT 供應商的重要指標。",
+          "光聯世紀（SD-WAN 及雲網安）與博維（重點科技企業）等均在列，凸顯澳門正推動政企智能組網與跨境專線升級。"
+        ],
+        "impact": "掌握經科局認證名單變動，可提早識別在澳門冒起的新進 ICT／雲服務對手。",
+        "source_name": "澳門經濟及科技發展局",
+        "source_url": "https://www.dsedt.gov.mo/pcet/zh-hant/ent_detail.jsp?id=12"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-12-16-g1",
+        "tag": "香港電訊 / 企業AI",
+        "title": "HKT「Tech Week 2026」調查：逾八成受訪企業計劃未來一年部署 AI 應用",
+        "highlights": [
+          "香港電訊企業方案報告顯示，逾 80% 受訪企業正籌備於未來 12 個月導入企業級 AI 與數碼轉型方案。",
+          "與此同時，香港 5G 市場競爭激烈，部分電訊商將 AI 訂閱服務（如 Perplexity Pro）納入月費贈品以拉升 ARPU 及差異化。"
+        ],
+        "impact": "香港電訊商「連線＋AI 權益捆綁」及 B2B 企業 AI 轉型打法，通常是澳門電信市場 3–6 個月後的產品風向標。",
+        "source_name": "HKT 企業方案 / HK01",
+        "source_url": "https://www.1010corporate.com/tc/news-updates/?category=press-release&tag=digital-transformation"
+      },
+      {
+        "id": "2026-12-16-g2",
+        "tag": "5G-A × AI 網絡",
+        "title": "中國電信加速 5G-A × AI 大上行商用網絡建設，CMHK 續推 5.5G 跨境增值組合",
+        "highlights": [
+          "中國電信推動 GigaUplink 大上行標準（泛在 20Mbps、峰值 1Gbps），為 Mobile AI、實時影像回傳與工業智能體提供底層支撐。",
+          "CMHK 官網則以 5.5G 月費配「優惠 7 選 2」（內地副號、雲盤、5G 新通話 AI 翻譯／字幕等）搶佔大灣區跨境客群。"
+        ],
+        "impact": "內地與香港母公司已將 5G-A 與 AI 通話／翻譯功能商品化，值得觀察 CT（澳門）與 CMHK 幾時將同類增值包引入澳門市場。",
+        "source_name": "中國電信集團 / CMHK 官網",
+        "source_url": "https://www.hk.chinamobile.com/tc/home/plan"
+      }
+    ],
+    "global_tech": [
+      {
+        "id": "2026-12-16-w1",
+        "tag": "AI-Native 電信",
+        "title": "SoftBank 發布「AI INNOVENDOR」品牌；Nvidia 攜手韓國 KT 與 Samsung 推進 AI-RAN",
+        "highlights": [
+          "SoftBank 於 12 月 15 日搶先 MWC 2027 推出「AI INNOVENDOR」品牌，將電信級 AI 基建向全球營運商輸出。",
+          "韓國 KT Corp 宣布在全國 3,500 個本地交換機房加裝邊緣 AI 算力設備，並與 Nvidia 測試用於工業機械人的「Micro AI Edge」與 AI-RAN。"
+        ],
+        "impact": "全球領先電信商正把「既有本地機房＋光纖網絡」改造成低延遲邊緣 AI 算力節點，成為傳統寬頻以外的新企業級收入引擎。",
+        "source_name": "TelecomTV / FF News",
+        "source_url": "https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-5-11-dec-2026-56872/"
+      },
+      {
+        "id": "2026-12-16-w2",
+        "tag": "終端硬件與 AI",
+        "title": "2026 AI 終端盤點：AI 眼鏡上半年出貨暴增 127%，但 AI PC 仍未成換機主因",
+        "highlights": [
+          "Omdia 數據顯示 2026 上半年全球 AI 智能眼鏡出貨達 420 萬副（按年大增 127%），Meta 亦於 12 月推出隨身 AI 裝置 Muse Charm。",
+          "然而 Omdia 調查指出，僅 9% 職場用戶因 AI 功能更換電腦，62% 仍因舊機變慢或損壞換機。"
+        ],
+        "impact": "消費者對「純硬件 AI 噱頭」趨於理性，但隨身語音／視覺 AI 穿戴設備增長迅猛，海外電信商已開始提前佈局 AI 眼鏡合約捆綁銷售。",
+        "source_name": "Business Standard / Omdia",
+        "source_url": "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "2026-12-16-l1",
+        "topic": "商業架構拆解｜端側 AI vs 雲端 AI",
+        "title": "On-Device AI（端側模型）如何重塑企業 AI 成本與數據私隱賣點",
+        "reading_min": 3,
+        "takeaways": [
+          "主流旗艦晶片（Apple / Qualcomm / Samsung / MediaTek）已普及 NPU，手機本地可運行 1B–10B 參數模型，做到毫秒級離線回應且單次查詢雲端成本為零。",
+          "對醫療、金融、法律及政企客戶而言，「敏感數據不出裝置」極具說服力；但受限於發熱、電量及模型容量，行業已形成『混合式架構』共識——高頻私密任務放端側、複雜推理交雲端。",
+          "在企業採購評估中，單算 API 月費（例如 1 萬用戶每日 30 次請求約需 9 萬美元/月）與混合部署 ROI 正在成為核心決策標準。"
+        ],
+        "apply_to_work": "觀察本地 SI（博維、天網）與雲巨頭（阿里、騰訊）向澳門銀行、政府及綜合渡假村推銷 AI 方案時，可特別留意佢哋點樣包裝「私有化／端雲混合＋數據合規」定價策略。",
+        "source_name": "Mean CEO Startup Analysis",
+        "source_url": "https://blog.mean.ceo/on-device-ai-news-december-2026/"
+      },
+      {
+        "id": "2026-12-16-l2",
+        "topic": "電信商業模式｜機房變現",
+        "title": "電信商為何把傳統電話交換機房改造成「分散式邊緣 AI 算力中心」？",
+        "reading_min": 3,
+        "takeaways": [
+          "全部企業數據回傳至大型集中式 AI 數據中心會造成骨幹網擁塞、延遲高及高昂傳輸成本。",
+          "傳統固網電信商（如韓國 KT、西班牙 Telefónica）手握現成供電與光纖直達的本地機房，透過分階段加裝 GPU 伺服器，能以較低資本開支提供『就近 AI 算力』。",
+          "SK Telecom 亦在 2026 年底取消獨立 AI/電信雙公司制，改為統一業務總管理架構，說明 AI 必須與核心電信銷售管道深度融合才能變現。"
+        ],
+        "apply_to_work": "分析澳門本地營運商或企業 ICT 方案時，可從「機房/專線資產 × 企業 AI 託管」嘅角度切入，而不止比較純頻寬單價。",
+        "source_name": "TelecomTV Weekly Analysis",
+        "source_url": "https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-5-11-dec-2026-56872/"
+      }
+    ]
+  }
+]
