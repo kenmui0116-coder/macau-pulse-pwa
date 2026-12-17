@@ -914,7 +914,7 @@
   },
   {
     "date": "2026-12-08",
-    "daily_brief": "文化體育局聯同六大博企公布「樂動濠江」澳門國際音樂文化嘉年華於澳門戶外表演區舉行，加上銀河娛樂呈獻回歸 27 周年音樂會，年底演藝盛事排期密集。",
+    "daily_brief": "中國電信‧香港 AI 智算中心於將軍澳工業邨揭幕，規劃「十五五」期間在港斥資逾百億元人民幣建智能算力與國際海纜樞紐；澳門方面，六大博企聯手文體局預告「樂動濠江」音樂嘉年華。",
     "alert_count": "0",
     "telecom_ict": [],
     "macau_policy": [
@@ -932,7 +932,21 @@
         "source_url": "https://www.waou.com.mo/2026/12/08/%E6%BE%B3%E9%96%80%E5%9C%8B%E9%9A%9B%E9%9F%B3%E6%A8%82%E6%96%87%E5%8C%96%E5%98%89%E5%B9%B4%E8%8F%AF%E5%91%A8%E4%BA%94%E5%91%A8%E5%85%AD%E6%88%B6%E5%A4%96%E8%A1%A8%E6%BC%94%E5%8D%80%E8%88%89%E8%A1%8C/"
       }
     ],
-    "gba_trends": [],
+    "gba_trends": [
+      {
+        "id": "2026-12-08-g1",
+        "tag": "中國電信 / 香港 AI 智算中心",
+        "launch_date": "2026-12-08",
+        "title": "中國電信‧香港 AI 智算中心揭幕，規劃「十五五」在港斥資逾百億人民幣建算力與海纜樞紐",
+        "highlights": [
+          "中國電信‧香港 AI 智算中心於將軍澳工業邨揭幕，為中國電信在海外首個自建大型高密度計算數據中心，多個國際通訊與算力項目同步啟動。",
+          "中國電信集團副總經理劉穎表示，規劃於「十五五」期間在港投入逾百億元人民幣，打造智能算力、國際海纜與數智服務樞紐。"
+        ],
+        "impact": "競爭對手母公司（中國電信）重金在港建成高密度 AI 智算與國際海纜樞紐，將顯著強化 CT（澳門）未來向澳門政企及博企輸出跨境算力與國際專線的集團協同優勢。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/08/c598799.html"
+      }
+    ],
     "global_tech": [],
     "deep_learn": []
   },
@@ -1186,7 +1200,7 @@
   },
   {
     "date": "2026-12-16",
-    "daily_brief": "今日重點更新：騰訊雲×CPTTM WorkBuddy AI 認證課爆滿並加開 1 月班、天網聯手 Nyxlab 共建澳門 AI-SOC；保安司長陳子勁強調以科技賦能智慧通關與反電訊詐騙；香港網安威脅情報按年升 17% 並擬修例罰款外判商，Deloitte 預測 2027 年 AI 網安支出將飆升 45%–50%。",
+    "daily_brief": "今日重點：騰訊雲×CPTTM AI 認證課滿額加班、天網共建 AI-SOC、銀娛密集辦年底招聘日、文體局公布除夕倒數活動；保安司長強調科技賦能智慧通關與反詐；香港樂齡科技博覽開幕、網安威脅情報升 17%；全球 Samsung×KDDI 深化 AI 網絡合作，Bain 揭僅 9% 企業全面重塑組織取 AI 回報。",
     "alert_count": "6",
     "telecom_ict": [
       {
@@ -1347,6 +1361,32 @@
         "impact": "澳門保安體系持續加碼智慧通關、反電訊詐騙與應急預警系統建設，對本地電信商的反詐協作機制及政企 AI 安防標案帶來直接需求。",
         "source_name": "澳廣視 TDM",
         "source_url": "https://www.tdm.com.mo/zh-hant/news-detail/1273359?category=all&isvideo=false"
+      },
+      {
+        "id": "2026-12-16-p4",
+        "tag": "澳門大型盛事 / 除夕倒數",
+        "launch_date": "2026-12-16",
+        "title": "文化體育局公布 2026 澳門及氹仔除夕倒數活動，攜手居民旅客迎新年",
+        "highlights": [
+          "文化體育局於 12 月 16 日公布澳門及氹仔兩區除夕倒數活動安排，延續跨年大型群眾演藝盛事。",
+          "配合 12 月澳門國際光影節與六大博企節慶活動，料將推高年底最後一週訪澳旅客與酒店入住率。"
+        ],
+        "impact": "跨年倒數活動為全澳流動網絡瞬間峰值流量最大考驗之一，需提前做好西灣湖及氹仔龍環葡韻等熱點 5G 擴容與應急通信保障。",
+        "source_name": "澳門特區政府入口網站 / 澳廣視 TDM",
+        "source_url": "https://www.gov.mo/zh-hant/news/1289601/"
+      },
+      {
+        "id": "2026-12-16-p5",
+        "tag": "六大博企 / 年底營運",
+        "launch_date": "2026-12-16",
+        "title": "銀河娛樂集團 12 月密集舉辦度假城、星際及酒店會展營運專場招聘日",
+        "highlights": [
+          "銀河娛樂集團於 12 月 16、17 及 29 日在新口岸銀娛就業中心密集舉辦度假城服務、綜合娛樂（星際）及酒店與會展營運招聘日。",
+          "反映年底至明年農曆新年旺季前，大型綜合渡假村及會展場館前線營運人手需求保持暢旺。"
+        ],
+        "impact": "博企持續為會展與渡假城營運補人手，側面印證 2027 年 Q1 澳門大型會議與演藝排期依然飽滿。",
+        "source_name": "JobsCall 澳門",
+        "source_url": "https://www.jobscall.me/job/galaxy-mo"
       }
     ],
     "gba_trends": [
@@ -1399,6 +1439,19 @@
         "impact": "橫琴集成電路與科創企業落地加快，帶動澳琴兩地企業跨境專線、研發雲端協作及園區 ICT 基建長線需求。",
         "source_name": "澳門日報",
         "source_url": "https://www.macaodaily.com/content/202612/16/c634264.html"
+      },
+      {
+        "id": "2026-12-16-g5",
+        "tag": "香港大型展會 / 銀髮經濟",
+        "launch_date": "2026-12-16",
+        "title": "全港最大型「樂齡科技博覽暨高峰會 2026」於 12 月 17–20 日灣仔會展開幕，聚焦銀髮經濟",
+        "highlights": [
+          "由香港特區政府與香港社會服務聯會合辦之「樂齡科技博覽暨高峰會 2026」（GIES）於 12 月 17 至 20 日假香港會展中心舉行，由政務司副司長卓永興主禮。",
+          "12 月 18 日同場舉辦「銀髮高峰會」，重點展示遠程照護服務、樂齡科技租賃、大學創科及智慧康復方案。"
+        ],
+        "impact": "港澳同面對人口老化挑戰，遠程醫療、居家跌倒偵測與 5G/光纖智慧養老終端正成為大灣區電信商與政企的新興垂直賽道。",
+        "source_name": "經濟日報 / Media OutReach",
+        "source_url": "https://money.udn.com/money/story/12987/9943990"
       }
     ],
     "global_tech": [
@@ -1438,6 +1491,19 @@
         "impact": "全球監管機構因 AI 攻擊而大幅擴大強制網安覆蓋面，將直接推升託管式 AI-SOC 與合規審計的企業級剛性開支。",
         "source_name": "The News International",
         "source_url": "https://www.thenews.com.pk/latest/1427845-france-passes-cybersecurity-bill-covering-15000-organizations-after-ai-hacking-attempts"
+      },
+      {
+        "id": "2026-12-16-w4",
+        "tag": "AI-RAN / 日本電訊",
+        "launch_date": "2026-12-16",
+        "title": "Samsung 與日本 KDDI 深化戰略合作，推進 AI 驅動 5G SA 網絡演進與 Open RAN",
+        "highlights": [
+          "Samsung 與日本電訊巨頭 KDDI 宣布深化戰略合作，繼在日本商用 5G SA 網絡成功完成 AI 網絡優化測試後，全面推進 AI 驅動網絡演進與 Open RAN／XDU 部署。",
+          "展現亞太領先電信營運商正將 AI 自動調優從單點測試推向全網商業化架構。"
+        ],
+        "impact": "繼 SoftBank 與韓國 KT 後，KDDI 亦全面押注 AI-RAN 網絡自動化，進一步確立亞太電信商以 AI 降低運維能耗與提升網絡體驗的主流路線。",
+        "source_name": "Samsung Global Newsroom",
+        "source_url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
       }
     ],
     "deep_learn": [
@@ -1483,6 +1549,141 @@
         "apply_to_work": "規劃 2027 年澳門政企 ICT 產品線與資本開支時，應優先聚焦「託管式 AI 網安服務」及低成本軟件化 AI for RAN 優化，對重資產邊緣算力機櫃須嚴控 ROI 並防範記憶體漲價推高設備成本。",
         "source_name": "Deloitte Center for TMT (TMT Predictions 2027)",
         "source_url": "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions.html"
+      },
+      {
+        "id": "2026-12-16-l4",
+        "topic": "公司管理與統計數據｜Bain 2026 企業 AI 組織重塑調查",
+        "launch_date": "2026-12-16",
+        "title": "Bain 全球調查：僅 9% 企業真正重塑組織釋放 AI 回報，69% 盯緊授權費卻僅 26% 考核員工 AI 判斷力",
+        "reading_min": 3,
+        "takeaways": [
+          "Bain & Company 於 12 月 16 日發布全球調查指出，全面重新設計工作流、人才結構與營運模式的企業在營收、效率、速度及競爭優勢均大幅領先，但全球僅 9% 企業做到這一步。",
+          "管理盲區顯著：高達 69% 企業密切監控 AI 軟件授權成本，卻只有 26% 評估員工對 AI 輸出的判斷力與監督品質，導致企業忽略「人類專業沉澱」這項核心隱性 ROI。",
+          "調查同時警告，初階職位工作內容正被 AI 快速改寫，若企業只削減初級崗位而缺乏新人才階梯設計，數年後將面臨中層主管斷層。"
+        ],
+        "apply_to_work": "在公司推動 AI 工具導入時，管理指標應從「買咗幾多 License／用咗幾多次」升級為「流程重塑幅度＋員工 AI 質檢判斷力培訓＋初階員工進階培養機制」。",
+        "source_name": "Bain & Company",
+        "source_url": "https://www.bain.com/about/media-center/press-releases/2026/po-survey-on-ai-and-the-workforce/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "daily_brief": "珠琴召開 2026 聯席會議簽署八方信用體系並發布「一程多站」旅遊線路；澳門新城 A 區 B1 教育用地招標，論壇倡發揮平台優勢助低空經濟標準出海；全球 Google 發布網安專用模型 Gemini Titanium，McKinsey 拆解電訊商 KPN 等五企 AI 實戰變現。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "2026-12-17-p1",
+        "tag": "低空經濟 / 科創論壇",
+        "launch_date": "2026-12-17",
+        "title": "澳門低空經濟論壇：專家倡藉國際賽事經驗切入無人機競速，發揮平台優勢助低空「標準」出海",
+        "highlights": [
+          "「青少年科創培育與產業論壇——低空新機遇，踐行夢飛翔」探討低空經濟在澳門的落地路徑，指出無人機高階應用須與城市規劃結合。",
+          "創業者與學者建議澳門結合格蘭披治大賽車等成熟國際賽事營運經驗發展無人機競速，並利用澳門平台優勢推動中國低空經濟標準對外輸出。"
+        ],
+        "impact": "低空經濟被列為國家戰略部署，澳門若落地無人機賽事及低空試點，將帶動 5G-A 通感一體化（ISAC）網絡覆蓋與低空監管通訊基建需求。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/17/c634418.html"
+      },
+      {
+        "id": "2026-12-17-p2",
+        "tag": "新城 A 區基建",
+        "launch_date": "2026-12-17",
+        "title": "公共建設局就新城 A 區（東區-2）教育用地 B1 地段上蓋工程第二區公開招標",
+        "highlights": [
+          "特區政府持續完善新城 A 區公共設施，公共建設局於 12 月 17 日就東區-2 教育用地 B1 地段上蓋工程第二區展開公開招標。",
+          "繼 12 月 15 日 A3 至 B1 行人天橋開標後，新城 A 區教育與民生基建密集推進。"
+        ],
+        "impact": "新城 A 區學校及社區設施陸續招標興建，預示未來 2–3 年該區將湧現智慧校園、光纖專線及住宅寬頻剛性裝機潮。",
+        "source_name": "澳門特區政府入口網站",
+        "source_url": "https://www.gov.mo/zh-hant/news/1289665/"
+      },
+      {
+        "id": "2026-12-17-p3",
+        "tag": "澳門旅遊 / 夜經濟",
+        "launch_date": "2026-12-17",
+        "title": "澳門各界探討平衡旅遊與社區承載力，推動「過客」轉化「過夜客」促夜經濟",
+        "highlights": [
+          "澳門日報專題探討本澳旅遊結構轉型，聚焦如何在平衡社區承載力的前提下，把高比例不過夜旅客轉化為過夜客以拉動夜間經濟。",
+          "呼應澳門全年訪客量提早破 4,000 萬人次但博彩毛收入增速放緩的市場現況。"
+        ],
+        "impact": "引客留宿與夜經濟成為 2027 年旅遊與六大博企共同命題，帶動酒店數碼化體驗、智慧商圈與跨境流量漫遊黏性需求。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/17/c634330.html"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "2026-12-17-g1",
+        "tag": "珠琴協同 / 橫琴合作區",
+        "launch_date": "2026-12-17",
+        "title": "珠琴召開 2026 聯席會議，簽署珠琴瓊八方社會信用體系協議並發布「一程多站」線路",
+        "highlights": [
+          "珠海市人民政府與橫琴深合區執委會召開 2026 年聯席會議，由澳門經財司司長兼執委會主任吳惠嫻與珠海市長吳澤桐共同主持。",
+          "會上舉行「珠琴瓊八方社會信用體系建設戰略合作協議」簽約及「一程多站」精品旅遊線路發布儀式，聚焦促進澳門經濟適度多元發展。"
+        ],
+        "impact": "珠琴瓊信用體系聯通與「一程多站」旅遊合作升級，有助降低澳門企業跨境展業合規成本並擴大澳琴文旅商貿聯動。",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/17/c634329.html"
+      },
+      {
+        "id": "2026-12-17-g2",
+        "tag": "商業航天 / 衛星部署",
+        "launch_date": "2026-12-17",
+        "title": "力箭一號海上發射再次成功創年內七連勝，首次低傾角入軌加速衛星部署",
+        "highlights": [
+          "力箭一號遙十六運載火箭於山東日照近海成功點火升空，為該型火箭首次低傾角軌道發射及第二次海上機動發射，2026 年累計七次發射全勝。",
+          "低傾角入軌可節約推進劑、釋放運力並大幅縮短衛星在軌部署節奏。"
+        ],
+        "impact": "中國商業航天高頻海上發射成熟，將加速低軌通訊衛星星座組網進度，中長線影響衛星直連手機與應急備援通訊市場格局。",
+        "source_name": "澳門日報 / 新華社",
+        "source_url": "https://www.macaodaily.com/wap/content/202612/17/c634461.html"
+      }
+    ],
+    "global_tech": [
+      {
+        "id": "2026-12-17-w1",
+        "tag": "AI 網安模型 / 零日漏洞",
+        "launch_date": "2026-12-17",
+        "title": "Google 發布網安專用模型 Gemini Titanium，15 分鐘攻破 370 小時代理遺漏漏洞",
+        "highlights": [
+          "Google 於 Fairwind Beacon 平台推出專用網絡安全模型 Gemini Titanium，首方測試顯示其 15 分鐘內即找出傳統代理逾 370 小時未發現的關鍵繞過漏洞，自主滲透基準達 76.19%，蜂群模式 4 小時發現量增 3.29 倍。",
+          "業界預料隨著逾百個零日漏洞進入揭露週期，前沿 AI 實驗室已正式將網安模型列為獨立受控產品線。"
+        ],
+        "impact": "前沿 AI 漏洞挖掘速度呈倍數躍升，企業傳統季度滲透測試已難應對，將迫使金融、博企與電信商加速採購自動化 AI 攻防演練與 AI-SOC。",
+        "source_name": "AI Weekly",
+        "source_url": "https://aiweekly.co/alerts/google-debuts-gemini-titanium-cyber-model-on-fairwind-beacon"
+      },
+      {
+        "id": "2026-12-17-w2",
+        "tag": "全球網安應變 / 攻擊窗口",
+        "launch_date": "2026-12-17",
+        "title": "Sophos 警告網安事故應變陷入「大流行式超載」，AI 令漏洞修補至實戰攻擊縮短至 24 小時",
+        "highlights": [
+          "Sophos 報告指全球資安事故應變（IR）人手嚴重超負荷；以 AI 輔助發現的 NemesIIS（CVE-2026-142748）為例，微軟 12 月 8 日修補當天即現 PoC，翌晨已出現大規模攻擊。",
+          "絕大多數入侵並非新奇零日技術，而是黑客與 AI 代理高速掃描已知未修補漏洞及暴露於互聯網的服務。"
+        ],
+        "impact": "漏洞利用窗口壓縮至隔夜，企業必須從「事後救火」轉向事前 MDR 託管偵測、暴露面盤點與即時修補 SLA，利好託管網安服務定價權。",
+        "source_name": "Sophos Security Blog",
+        "source_url": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "2026-12-17-l1",
+        "topic": "應用與落地｜McKinsey 2026 五大企業 AI 變現實戰",
+        "launch_date": "2026-12-17",
+        "title": "McKinsey 拆解電訊商 KPN、Blackstone 等五企 AI 落地：如何跨過「工具試用」直達財務回報",
+        "reading_min": 4,
+        "takeaways": [
+          "荷蘭電訊商 KPN 打造客戶服務 Agentic AI 引擎時，CIO Paul Bosch 強調關鍵不在技術本身，而在於如何同步規模化員工思維與組織運作流程。",
+          "財務與效率數據具體可衡量：Blackstone 法務與合規 AI 轉型以「人為本」兼顧監管信任，預計提升審閱效率逾 30%、於 2027 年實現 500 萬美元年化成本節省；Sonar 軟件建置階段開發者效率提升 50%–80%，並指乾淨架構與技術債治理才是 AI 智能體低成本運行的前提。",
+          "Reckitt 則以 AI 重塑收益增長管理（RGM），讓品牌、商業與品類主管首度共享同一套實時數據視角與策略模擬，而非單純堆砌報表儀表板。"
+        ],
+        "apply_to_work": "推動電信客服 Agentic AI、商業定價分析或合規審閱落地時，可借鏡 KPN 與 Reckitt 的做法：先統一商業與營運數據口徑，並設定明確的審閱提效百分比或年化節省目標。",
+        "source_name": "McKinsey & Company",
+        "source_url": "https://www.mckinsey.com/about-us/new-at-mckinsey-blog/how-five-companies-captured-greater-value-from-ai-in-2026"
       }
     ]
   }
