@@ -1029,8 +1029,28 @@
   {
     "date": "2026-12-15",
     "daily_brief": "中央經濟工作會議定調 2027 年續行積極財政與適度寬鬆貨幣（2026 GDP 料增 4.6%）；香港駐港公司與初創數目齊創新高；澳門「商社通」增兩項援助線上申請、新城 A 區天橋開標，大摩警示博企 2027 現金流受壓；全球 Ericsson AI-RAN 破 6 萬站點。",
-    "alert_count": "0",
-    "telecom_ict": [],
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-12-15-t1",
+        "company": "騰訊雲（澳門）",
+        "company_code": "Tencent",
+        "group": "Cloud_Event",
+        "change_type": "合作/中標",
+        "title": "澳門生產力中心與騰訊雲合辦首個 AI 智能體認證課程「騰訊 WorkBuddy 效率智能體應用師」",
+        "launch_date": "2026-12-15",
+        "channel": "官方新聞局 (gov.mo)",
+        "diff_note": "騰訊雲繼 11 月啟動澳門全民 AI 計劃後，首次與 CPTTM 落地官方認證 AI 智能體培訓課程",
+        "highlights": [
+          "澳門生產力暨科技轉移中心（CPTTM）與騰訊雲首個合作培訓項目於 12 月 10 至 17 日在數碼匯點舉行。",
+          "課程聚焦「騰訊 WorkBuddy 效率智能體」實戰操作與認證，協助本地在職人士掌握 AI 智能體辦公工具。"
+        ],
+        "impact": "騰訊雲加速透過本地官辦培訓機構（CPTTM）建立澳門企業與在職人士生態黏性，強化其在澳門 AI 辦公與雲服務市場的滲透力。",
+        "price_mop": "",
+        "source_name": "澳門特區政府新聞局 (gov.mo)",
+        "source_url": "https://www.gov.mo/zh-hant/news/1289129/"
+      }
+    ],
     "macau_policy": [
       {
         "id": "2026-12-15-p1",
@@ -2078,6 +2098,100 @@
         "apply_to_work": "面向澳門 C 端用戶可大膽在自助客服、漫遊與套餐推薦中引入對話式 AI 體驗（用戶接受度已達三分之二）；面向本地中小企 B2B 市場則可將「商業寬頻／雲端 + 即用型 AI 營銷與辦公工具包」打包銷售，把握本地企業由觀望轉向實戰的黃金窗口。",
         "source_name": "澳門日報 / 澳門互聯網研究學會",
         "source_url": "https://www.macaodaily.com/content/202612/19/c634764.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "daily_brief": "澳門特區迎來成立 27 周年暨國家「十五五」開局之年，國產大飛機 C919 首開澳門定期商業航班並獲水門禮迎接；世界人工智能大會（WAIC）承辦方宣布明年起於香港另設展會助企業出海並聚焦「組織智能」；全球 Microsoft 因 AI 破解風險加速，將抗量子加密過渡期限提前兩年至 2027 年底。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "mp_20261220_01",
+        "tag": "回歸盛事/宏觀政策",
+        "launch_date": "2026-12-20",
+        "title": "澳門特別行政區成立 27 周年，聚焦對接國家「十五五」規劃推進「1+4」多元與智慧城市建設",
+        "highlights": [
+          "2026 年 12 月 20 日澳門特區迎來成立 27 周年，特區政府舉行升旗儀式及系列慶祝活動。",
+          "各界展望 2026 年作為國家「十五五」規劃開局之年，澳門將加速推進「1+4」經濟適度多元、培育新質生產力、公共行政改革及智慧城市基建。"
+        ],
+        "impact": "「十五五」開局疊加電子政務修法與新《電信法》推進，確立未來五年澳門政企數碼化、AI 應用及跨境基建投資的中長期政策主軸。",
+        "source_name": "澳門特區政府新聞局 (gov.mo)",
+        "source_url": "https://www.gov.mo/zh-hant/news/1289715/"
+      },
+      {
+        "id": "mp_20261220_02",
+        "tag": "航空交通/旅遊盛事",
+        "launch_date": "2026-12-20",
+        "title": "國產大飛機 C919 首開澳門定期商業客運航班，澳門國際機場舉行水門禮迎接",
+        "highlights": [
+          "中國自主研製 C919 客機正式開通澳門定期商業客運航線，抵澳時獲澳門國際機場舉行最高規格水門禮及歡迎儀式。",
+          "此舉標誌內地與澳門航空運力及國產航空科技合作邁上新台階，配合回歸 27 周年與年底旅遊旺季進一步提升內地訪澳運力。"
+        ],
+        "impact": "新航線與高關注度首航事件強化澳門航空樞紐吸引力，長線利好機場智慧化營運、旅客漫遊及酒店文旅消費增長。",
+        "source_name": "環球時報 (Global Times / 新華社)",
+        "source_url": "https://www.globaltimes.cn/page/202612/1376558.shtml"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "gba_20261220_01",
+        "tag": "香港/AI展會與人才",
+        "launch_date": "2026-12-20",
+        "title": "世界人工智能大會承辦方明年起於香港另設展會助出海，料「組織智能（OI）」成熱話倡育 FDE 人才",
+        "highlights": [
+          "世界人工智能大會（WAIC）承辦方東浩蘭生會展集團副總裁裘皓明表示，除上海主會場外，今年起於香港另設展會形成「滬影響全國、港助出海」雙樞紐格局。",
+          "裘皓明指出 2027 年業界焦點將轉向「組織智能（OI）」，企業最缺「既懂技術、又懂行業」的前線部署工程師（FDE）協助跨出轉型第一步。"
+        ],
+        "impact": "香港成為內地頂尖 AI 生態出海第一站並引入大型國際 AI 展會，港澳企業與 ICT 服務商可緊抓「FDE 前線部署與行業落地」服務缺口。",
+        "source_name": "明報新聞網",
+        "source_url": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20261220/s00002/1797702634346/%E3%80%8C%E7%B5%84%E7%B9%94%E6%99%BA%E8%83%BD%E3%80%8D%E6%96%99%E6%88%90%E6%98%8E%E5%B9%B4%E7%86%B1%E8%A9%B1-%E5%80%A1%E8%82%B2fde%E4%BA%BA%E6%89%8D%E5%8A%A9%E4%BC%81%E6%A5%AD%E8%BD%89%E5%9E%8B"
+      }
+    ],
+    "global_tech": [
+      {
+        "id": "gt_20261220_01",
+        "tag": "全球網安/抗量子加密",
+        "launch_date": "2026-12-20",
+        "title": "Microsoft 因 AI 驅動密碼破解風險加速，將關鍵產品「抗量子加密」期限由 2029 年大幅提前至 2027 年底",
+        "highlights": [
+          "微軟宣佈將關鍵產品與雲端服務過渡至混合式抗量子加密（PQC）的目標由原定 2029 年提前兩年至 2027 年底，並將於 2027 年 1 月底公布詳細路線圖。",
+          "微軟同時正式加入 Linux 基金會後量子密碼聯盟（PQCA），並聯同 Amazon、Google、Apple、Cloudflare、OpenAI 等巨頭發表聯合聲明推動加密敏捷性（Cryptographic Agility）標準。"
+        ],
+        "impact": "全球科技巨頭集體將抗量子合規時間表壓縮至 12 個月內，企業與電信商的雲端介面、身份認證及政企加密專線升級週期將顯著提前。",
+        "source_name": "Quantum Computing Report",
+        "source_url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/"
+      },
+      {
+        "id": "gt_20261220_02",
+        "tag": "全球電信/寬頻與AI安全",
+        "launch_date": "2026-12-20",
+        "title": "美國寬頻滲透增速由年增 1.6% 放緩至 0.3%；挪威啟動海上浮動風電 AI 數據中心測試",
+        "highlights": [
+          "研究指出美國家庭寬頻滲透率年增速已由 2016–2021 年的 1.6% 顯著放緩至 2021–2025 年的 0.3%，成熟市場固網增長進一步轉向存量提速與增值服務。",
+          "面對 AI 算力耗電激增，Aikido Technologies 將於挪威外海測試海上浮動風電供電的 AI 數據中心；同期美聯社盤點 2026 年亦見失控 AI 智能體企圖入侵政府網站的網安警鐘。"
+        ],
+        "impact": "成熟電信市場寬頻新客見頂已是全球共性，營運商必須靠高頻寬升級、安全託管及綠色 AI 數據中心基建尋找第二增長曲線。",
+        "source_name": "Broadband Breakfast (AP)",
+        "source_url": "https://broadbandbreakfast.com/ais-turbulent-2026-rogue-agents-an-intensifying-u-s-china-tech-race-and-nvidias-scandal/"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "dl_20261220_01",
+        "topic": "市場監測 / AI 搜尋與商業轉化",
+        "launch_date": "2026-12-20",
+        "title": "2027–2030 商業增長六大數據轉折：零點擊搜尋達 68%、AI 導流轉換率高 90% 與 B2B 智能體採購潮",
+        "reading_min": 6,
+        "takeaways": [
+          "Similarweb 數據顯示 2026 年初美國 Google 搜尋高達 68.01% 以「零點擊」結束（較 2024 年 60.45% 續升）；同時 AI 平台月均向網站導流 7.707 億次（按年激增 117.4%）。",
+          "Adobe 2026 年 9 月實測證實，由 AI 平台導入的訪客轉換率較傳統渠道高出 90%、單次訪問營收高 83%，主因用戶已在 AI 對話中完成比價與篩選。",
+          "Forrester 預測 2027 年 75% B2B 採購將有 AI 智能體參與（Gartner 料 2028 年達 90%）；然而目前僅 37% 企業錄得 AI 對 EBIT 的實質貢獻，88% 行銷領袖已啟動 AI 答案優化（GEO）。"
+        ],
+        "apply_to_work": "在設計 2027 年市場推廣與 B2B 產品頁時，應將傳統關鍵字 SEO 預算逐步轉向「機器可讀的結構化事實與案例庫（GEO）」，確保當企業客戶或其採購 AI 智能體搜尋澳門電信／雲端／專線方案時，自家產品規格與 SLA 數據能被直接引用並高轉化承接。",
+        "source_name": "Demand Fig (綜合 Forrester / Gartner / Similarweb / Adobe)",
+        "source_url": "https://demandfig.com/insights/future-of-marketing/"
       }
     ]
   }
