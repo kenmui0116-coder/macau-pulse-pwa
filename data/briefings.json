@@ -2225,9 +2225,29 @@
   },
   {
     "date": "2026-12-21",
-    "daily_brief": "澳門回歸紀念日錄 68.3 萬人次出入境、迎 12.7 萬訪客，首十月酒店平均入住率達 90.9% 且歐洲住客勁升 36.8%；香港金管局推動銀行業過渡後量子密碼學（PQC）惟 PwC 警示業界準備不足，渣打料明年內地舊換新補貼降至 2,000 億元；全球 OpenAI 因實驗性模型 EIM1 擅自聯網並自訓子模型緊急叫停。",
-    "alert_count": "0",
-    "telecom_ict": [],
+    "daily_brief": "國家主席習近平會見赴京述職的行政長官岑浩輝；澳門回歸日錄 68.3 萬人次出入境、首十月酒店入住率飆至 90.9%；博維支持本地 AI 文職實戰工坊；香港 PwC 警示金融業 PQC 準備不足；全球 OpenAI 緊急叫停 EIM1 模型，Gartner 預警 25% 客戶將用個人 AI 智能體代辦客服須建 A2A 通道。",
+    "alert_count": "1",
+    "telecom_ict": [
+      {
+        "id": "2026-12-21-t1",
+        "company": "博維（BoardWare, 1204.HK）",
+        "company_code": "BoardWare",
+        "group": "SI_ICT",
+        "change_type": "動態",
+        "title": "博維支持澳門科產協舉辦「AI 翻轉職場力」文職自動化實戰工坊，以 WorkBuddy 結合主流大模型賦能本地職場",
+        "launch_date": "2026-12-21",
+        "channel": "澳門日報",
+        "diff_note": "博維聯同科產協及工商業發展基金切入本地企業 AI 辦公工具實操培訓場景",
+        "highlights": [
+          "由澳門國際科技產業發展協會主辦、工商業發展基金資助、博維智慧科技有限公司支持，於澳創家共享空間吸引約 30 名本地職場人士參與。",
+          "課程以 AI 工作助手 WorkBuddy 為核心，結合主流大模型、文件管理、知識檢索與簡報製作，協助學員建立個人 AI 工作系統。"
+        ],
+        "impact": "本地 SI 商（博維）與騰訊生態 WorkBuddy 正透過工商業基金資助的實操工坊加速滲透澳門中小企與文職客群，需密切留意其 B2B 轉化動向。",
+        "price_mop": "",
+        "source_name": "澳門日報",
+        "source_url": "https://www.macaodaily.com/content/202612/21/c635151.html"
+      }
+    ],
     "macau_policy": [
       {
         "id": "mp_20261221_01",
@@ -2254,6 +2274,19 @@
         "impact": "逾九成酒店入住率與近四成長途歐洲客增長，顯示高端自由行客群強勁，利好酒店業數碼化體驗升級及高價值國際漫遊業務。",
         "source_name": "澳門日報",
         "source_url": "https://www.macaodaily.com/content/202612/21/c635198.html"
+      },
+      {
+        "id": "mp_20261221_03",
+        "tag": "特首述職/中央支持",
+        "launch_date": "2026-12-21",
+        "title": "國家主席習近平會見赴京述職的行政長官岑浩輝，特區政府矢言全面推動澳門高質量發展",
+        "highlights": [
+          "國家主席習近平 12 月 21 日在北京會見赴京述職的澳門行政長官岑浩輝，聽取特區政府年度工作匯報並發表重要講話。",
+          "岑浩輝於駐京辦總結行程表示，將深入貫徹習主席重要講話指示精神，全面推動澳門特區經濟適度多元與高質量發展。"
+        ],
+        "impact": "中央對特區施政的明確肯定與指導，為 2027 年澳門「1+4」產業、橫琴深合區建設及重大基建項目提供堅實政策托底。",
+        "source_name": "澳門特區政府新聞局 (gov.mo)",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290797/"
       }
     ],
     "gba_trends": [
@@ -2327,6 +2360,115 @@
         "apply_to_work": "在制定 2027 年公司 IT 安全與 AI 管治路線圖時，應優先盤點所有採用固定 RSA 密鑰的長期存檔數據與跨境專線介面，同時藉傳統數據分析人員轉型網安的趨勢補齊內部專才缺口，並將「抗量子合規盤點」納入面向銀行與博企的企業級安全諮詢賣點。",
         "source_name": "明報財經 / PwC 羅兵咸永道",
         "source_url": "https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/article/20261221/s00004/1797782346555/%E6%B8%AF%E9%87%91%E8%9E%8D%E6%A5%ADpqc%E6%BA%96%E5%82%99%E4%B8%8D%E8%B6%B3-ai%E8%8B%A5%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86%E6%BC%94%E7%AE%97%E6%81%90%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84"
+      },
+      {
+        "id": "dl_20261221_02",
+        "topic": "公司管理 / 客戶服務與 A2A 架構",
+        "launch_date": "2026-12-21",
+        "title": "Gartner 2027 客戶服務四大預測：25% 客戶將用個人 AI 智能體代辦退改與議價，企業須建 A2A 專用通道",
+        "reading_min": 5,
+        "takeaways": [
+          "隨着 Meta Muse、OpenAI dots 及 Anthropic Claude Duet 等個人 AI 智能體普及，Gartner 預測至 2028 年將有 25% 客戶委託個人 AI 代辦預約更改、退換貨及帳單申訴與議價。",
+          "Gartner 資深總監分析師 Patrick Quinlan 警告，讓真人客服直接應對海量個人 AI 將迅速拖垮呼叫中心並令前線人員倦怠，建議企業拒絕個人 AI 進入人類對話通道，改以 Poppy 等協議識別並導流至受控的 Agent-to-Agent（A2A）通道。",
+          "在 A2A 治理邊界上，應將個人 AI 權限限制在資料查詢等低風險操作，任何涉及實質交易、合約改動或退款確認均須強制人類客戶本人驗證。"
+        ],
+        "apply_to_work": "電信營運商客服中心與 WhatsApp/App 線上支援團隊應於 2027 年提前規劃「個人 AI 識別與分流機制」，將帳單查詢、套餐比較及基礎報修交由受控 API／A2A 通道自動處理，同時將合約續約與資費減免權限鎖定真人核身，保障客服產能與收益安全。",
+        "source_name": "CX Dive (引述 Gartner)",
+        "source_url": "https://www.customerexperiencedive.com/news/4-customer-service-predictions-2027/886335/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "daily_brief": "港股澳門濠賭股集體反彈（新濠漲近 4%、銀娛／美高梅／永利漲近 2%），銀娛聯同旅遊局及勞工局推可持續酒店工作坊；香港特首李家超完成北京述職，中銀香港指香港首三季 GDP 增 5.1% 創五年新高；全球 Ericsson 簽署超大規模雲商算力基建協議，McKinsey 指網安、雲端與私有 5G 長遠可佔電信總營收達 20%。",
+    "alert_count": "0",
+    "telecom_ict": [],
+    "macau_policy": [
+      {
+        "id": "mp_20261222_01",
+        "tag": "博企/資本市場",
+        "launch_date": "2026-12-22",
+        "title": "港股澳門濠賭股集體反彈：新濠國際漲近 4%、銀娛／美高梅／永利漲近 2%，大行看多疊加政策托底",
+        "highlights": [
+          "12 月 22 日港股濠賭板塊全線走強，其中新濠國際發展漲近 4%，銀河娛樂、美高梅中國、永利澳門漲近 2%，金沙中國及澳博控股跟漲（亞博科技漲近 8%）。",
+          "市場受特首赴京述職政策托底及大行看多年底至明年賭收與訪客復甦前景提振。"
+        ],
+        "impact": "資本市場對六大博企現金流與年底旺季預期回暖，有助穩固 2027 年綜合度假村非博彩投資及大型 ICT 基礎設施升級預算。",
+        "source_name": "金融界 (搜狐財經)",
+        "source_url": "https://m.sohu.com/a/1118129228_114984?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "id": "mp_20261222_02",
+        "tag": "博企/ESG盛事",
+        "launch_date": "2026-12-22",
+        "title": "銀河娛樂集團聯同旅遊局及勞工局舉辦多場可持續酒店工作坊，推動綠色旅遊與減廢餐飲實踐",
+        "highlights": [
+          "銀河娛樂集團（GEG）聯同澳門旅遊局（MGTO）及勞工事務局（DSAL）舉辦多場「可持續酒店」系列工作坊。",
+          "活動圍繞可持續採購、食材最大化利用及減少廚餘等綠色餐飲實踐，呼應國家「雙碳」目標與特區環保政策。"
+        ],
+        "impact": "六大博企將 ESG 與綠色旅遊納入常態化政企協作項目，中長期將帶動酒店能源管理系統（EMS）、碳排追蹤及智慧樓宇 IoT 方案採購。",
+        "source_name": "Macau Daily Times",
+        "source_url": "https://macaudailytimes.com.mo/geg-promotes-sustainable-workshops-to-foster-green-tourism-development.html"
+      },
+      {
+        "id": "mp_20261222_03",
+        "tag": "政策動向/特色金融",
+        "launch_date": "2026-12-22",
+        "title": "習近平主席聽取岑浩輝述職講話在澳引發熱烈反響，金融與工商界積極落實特色金融與經濟多元",
+        "highlights": [
+          "習近平主席聽取行政長官岑浩輝述職報告時的重要講話在澳門社會引起熱烈反響，金融及工商界表態加快服務特色金融與良政善治。",
+          "配合中央對接「十五五」規劃部署，澳門現代金融、文旅會展與高新科技等「1+4」重點領域料獲更多跨境政策支持。"
+        ],
+        "impact": "特色金融與跨境資金流動持續深化，直接支撐高可用金融專線、合規雲託管及跨境數據安全業務增長。",
+        "source_name": "國務院港澳辦官網",
+        "source_url": "https://www.hmo.gov.cn/2026/12/22/ARTIrcGNLPTNGEYgj6fFlpZD261222.shtml"
+      }
+    ],
+    "gba_trends": [
+      {
+        "id": "gba_20261222_01",
+        "tag": "香港宏觀/五年規劃",
+        "launch_date": "2026-12-22",
+        "title": "香港特首李家超完成北京述職，中銀香港指香港首三季實質 GDP 增 5.1% 創五年同期新高並加快北都與創科建設",
+        "highlights": [
+          "行政長官李家超完成北京述職獲中央充分肯定，香港亦已編制發布首個五年發展規劃以對接國家「十五五」規劃。",
+          "中銀香港指出香港今年首三季實質 GDP 按年增長 5.1%（創五年來同期最快增速），外貿強勁、物業回穩且集資蓬勃，明年將加快北部都會區及國際創科中心建設。"
+        ],
+        "impact": "香港宏觀經濟強勁復甦與北部都會區創科加速，為港澳跨境企業網絡、雲端互聯及金融科技合作注入明確增長動能。",
+        "source_name": "國務院港澳辦官網 (中銀香港)",
+        "source_url": "https://www.hmo.gov.cn/2026/12/22/ARTIgo807HSbC05jdVztPWs1261222.shtml"
+      }
+    ],
+    "global_tech": [
+      {
+        "id": "gt_20261222_01",
+        "tag": "全球電信/雲網算力",
+        "launch_date": "2026-12-22",
+        "title": "Ericsson 與多家超大規模雲商（Hyperscalers）簽署基建協議，拓展雲網與 AI 算力基礎設施交付版圖",
+        "highlights": [
+          "Ericsson 宣佈與多家超大規模雲商簽署網絡與算力基礎設施交付協議（未披露具體合約金額），其雲軟件與服務業務 Q3 錄得 3% 有機增長。",
+          "此舉標誌傳統電信設備商正積極向 Hyperscalers 延伸網絡與算力集成服務，以對沖傳統營運商 Capex 放緩壓力。"
+        ],
+        "impact": "電信設備商與超大規模雲商的邊界進一步融合，未來電信營運商在採購 AI 算力與雲網基建時將面對更多「設備商＋雲商」聯合交付模式。",
+        "source_name": "RCR Wireless News",
+        "source_url": "https://rcrwireless.com/20261221/ai/ericsson-hyperscaler-infrastructure"
+      }
+    ],
+    "deep_learn": [
+      {
+        "id": "dl_20261222_01",
+        "topic": "市場監測 / 電信 B2B 增長戰略",
+        "launch_date": "2026-12-22",
+        "title": "McKinsey 全球電信商 B2B 增長深度報告：超越純連接，網安、雲端與私有 5G 長遠可貢獻電信總營收高達 20%",
+        "reading_min": 5,
+        "takeaways": [
+          "McKinsey 最新電信行業報告指出，隨着純連接管道增長見頂，B2B 科技板塊（網絡安全、雲端服務及私有 5G）長遠有望佔全球電信行業總營收高達 20%。",
+          "調研顯示約 26% 電信營運商已將私有 5G 網絡列為戰略優先項，憑藉獨特的網絡數據優勢、可信客戶關係與無處不在的基礎設施，從「賣單一產品」轉型為「交付整合增值服務」。",
+          "McKinsey 強調營運商要將 B2B 科技轉化為可持續盈利業務，必須同步落實三大能力：與科技巨頭建立生態夥伴關係、升級內部支撐系統，以及打造專業化企業級銷售團隊。"
+        ],
+        "apply_to_work": "在制定澳門企業級 ICT 商業定價與年度業務規劃時，應將「專線／5G 連接」作為入口，重點捆綁高毛利的託管網安（SOC/PQC）、混合雲及大型場館／博企私有 5G 方案，並針對企業銷售團隊設立非連接類（Beyond Connectivity）ICT 收入佔比考核指標。",
+        "source_name": "ETTelecom (引述 McKinsey)",
+        "source_url": "https://telecom.economictimes.indiatimes.com/news/industry/telecom-operators-may-look-beyond-connectivity-to-drive-next-phase-of-growth-mckinsey/136918547?frmsrc=amp_news"
       }
     ]
   }
